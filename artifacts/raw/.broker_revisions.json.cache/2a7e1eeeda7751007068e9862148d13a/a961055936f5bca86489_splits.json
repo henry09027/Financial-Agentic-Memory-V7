@@ -1,0 +1,90 @@
+{
+  "status": "ok",
+  "records": [
+    {
+      "ticker": "ORCL",
+      "yahoo_symbol": "ORCL",
+      "cik": "0001341439",
+      "entity_name": "Oracle Corporation",
+      "date": "1987-03-25",
+      "ratio": 2.0
+    },
+    {
+      "ticker": "ORCL",
+      "yahoo_symbol": "ORCL",
+      "cik": "0001341439",
+      "entity_name": "Oracle Corporation",
+      "date": "1987-12-21",
+      "ratio": 2.0
+    },
+    {
+      "ticker": "ORCL",
+      "yahoo_symbol": "ORCL",
+      "cik": "0001341439",
+      "entity_name": "Oracle Corporation",
+      "date": "1989-07-03",
+      "ratio": 2.0
+    },
+    {
+      "ticker": "ORCL",
+      "yahoo_symbol": "ORCL",
+      "cik": "0001341439",
+      "entity_name": "Oracle Corporation",
+      "date": "1993-11-09",
+      "ratio": 2.0
+    },
+    {
+      "ticker": "ORCL",
+      "yahoo_symbol": "ORCL",
+      "cik": "0001341439",
+      "entity_name": "Oracle Corporation",
+      "date": "1995-02-23",
+      "ratio": 1.5
+    },
+    {
+      "ticker": "ORCL",
+      "yahoo_symbol": "ORCL",
+      "cik": "0001341439",
+      "entity_name": "Oracle Corporation",
+      "date": "1996-04-17",
+      "ratio": 1.5
+    },
+    {
+      "ticker": "ORCL",
+      "yahoo_symbol": "ORCL",
+      "cik": "0001341439",
+      "entity_name": "Oracle Corporation",
+      "date": "1997-08-18",
+      "ratio": 1.5
+    },
+    {
+      "ticker": "ORCL",
+      "yahoo_symbol": "ORCL",
+      "cik": "0001341439",
+      "entity_name": "Oracle Corporation",
+      "date": "1999-03-01",
+      "ratio": 1.5
+    },
+    {
+      "ticker": "ORCL",
+      "yahoo_symbol": "ORCL",
+      "cik": "0001341439",
+      "entity_name": "Oracle Corporation",
+      "date": "2000-01-19",
+      "ratio": 2.0
+    },
+    {
+      "ticker": "ORCL",
+      "yahoo_symbol": "ORCL",
+      "cik": "0001341439",
+      "entity_name": "Oracle Corporation",
+      "date": "2000-10-13",
+      "ratio": 2.0
+    }
+  ],
+  "missing_fields": [],
+  "empty_reason": null,
+  "attempts_used": 1,
+  "retrieved_at": "2026-11-27T16:17:25.948953+00:00",
+  "error": null
+}

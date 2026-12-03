@@ -1,0 +1,42 @@
+{
+  "status": "ok",
+  "records": [
+    {
+      "ticker": "AON",
+      "yahoo_symbol": "AON",
+      "cik": "0000315293",
+      "entity_name": "Aon plc",
+      "date": "1987-05-27",
+      "ratio": 2.0
+    },
+    {
+      "ticker": "AON",
+      "yahoo_symbol": "AON",
+      "cik": "0000315293",
+      "entity_name": "Aon plc",
+      "date": "1994-05-17",
+      "ratio": 1.5
+    },
+    {
+      "ticker": "AON",
+      "yahoo_symbol": "AON",
+      "cik": "0000315293",
+      "entity_name": "Aon plc",
+      "date": "1997-05-15",
+      "ratio": 1.5
+    },
+    {
+      "ticker": "AON",
+      "yahoo_symbol": "AON",
+      "cik": "0000315293",
+      "entity_name": "Aon plc",
+      "date": "1999-05-18",
+      "ratio": 1.5
+    }
+  ],
+  "missing_fields": [],
+  "empty_reason": null,
+  "attempts_used": 1,
+  "retrieved_at": "2026-11-27T15:56:44.969432+00:00",
+  "error": null
+}

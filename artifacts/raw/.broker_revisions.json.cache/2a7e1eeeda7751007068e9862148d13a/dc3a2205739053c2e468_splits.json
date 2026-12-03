@@ -1,0 +1,34 @@
+{
+  "status": "ok",
+  "records": [
+    {
+      "ticker": "GWW",
+      "yahoo_symbol": "GWW",
+      "cik": "0000277135",
+      "entity_name": "W. W. Grainger",
+      "date": "1985-06-10",
+      "ratio": 2.0
+    },
+    {
+      "ticker": "GWW",
+      "yahoo_symbol": "GWW",
+      "cik": "0000277135",
+      "entity_name": "W. W. Grainger",
+      "date": "1991-06-10",
+      "ratio": 2.0
+    },
+    {
+      "ticker": "GWW",
+      "yahoo_symbol": "GWW",
+      "cik": "0000277135",
+      "entity_name": "W. W. Grainger",
+      "date": "1998-06-15",
+      "ratio": 2.0
+    }
+  ],
+  "missing_fields": [],
+  "empty_reason": null,
+  "attempts_used": 1,
+  "retrieved_at": "2026-11-27T16:09:14.441638+00:00",
+  "error": null
+}

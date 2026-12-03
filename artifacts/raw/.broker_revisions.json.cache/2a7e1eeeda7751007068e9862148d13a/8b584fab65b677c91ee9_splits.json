@@ -1,0 +1,74 @@
+{
+  "status": "ok",
+  "records": [
+    {
+      "ticker": "SCHW",
+      "yahoo_symbol": "SCHW",
+      "cik": "0000316709",
+      "entity_name": "Charles Schwab Corporation",
+      "date": "1991-12-03",
+      "ratio": 1.5
+    },
+    {
+      "ticker": "SCHW",
+      "yahoo_symbol": "SCHW",
+      "cik": "0000316709",
+      "entity_name": "Charles Schwab Corporation",
+      "date": "1993-06-02",
+      "ratio": 1.5
+    },
+    {
+      "ticker": "SCHW",
+      "yahoo_symbol": "SCHW",
+      "cik": "0000316709",
+      "entity_name": "Charles Schwab Corporation",
+      "date": "1995-03-02",
+      "ratio": 1.5
+    },
+    {
+      "ticker": "SCHW",
+      "yahoo_symbol": "SCHW",
+      "cik": "0000316709",
+      "entity_name": "Charles Schwab Corporation",
+      "date": "1995-09-05",
+      "ratio": 2.0
+    },
+    {
+      "ticker": "SCHW",
+      "yahoo_symbol": "SCHW",
+      "cik": "0000316709",
+      "entity_name": "Charles Schwab Corporation",
+      "date": "1997-09-16",
+      "ratio": 1.5
+    },
+    {
+      "ticker": "SCHW",
+      "yahoo_symbol": "SCHW",
+      "cik": "0000316709",
+      "entity_name": "Charles Schwab Corporation",
+      "date": "1998-12-14",
+      "ratio": 1.5
+    },
+    {
+      "ticker": "SCHW",
+      "yahoo_symbol": "SCHW",
+      "cik": "0000316709",
+      "entity_name": "Charles Schwab Corporation",
+      "date": "1999-07-02",
+      "ratio": 2.0
+    },
+    {
+      "ticker": "SCHW",
+      "yahoo_symbol": "SCHW",
+      "cik": "0000316709",
+      "entity_name": "Charles Schwab Corporation",
+      "date": "2000-05-31",
+      "ratio": 1.5
+    }
+  ],
+  "missing_fields": [],
+  "empty_reason": null,
+  "attempts_used": 1,
+  "retrieved_at": "2026-11-27T16:21:19.572588+00:00",
+  "error": null
+}

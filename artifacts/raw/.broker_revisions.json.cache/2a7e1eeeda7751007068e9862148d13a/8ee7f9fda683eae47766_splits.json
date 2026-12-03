@@ -1,0 +1,34 @@
+{
+  "status": "ok",
+  "records": [
+    {
+      "ticker": "MU",
+      "yahoo_symbol": "MU",
+      "cik": "0000723125",
+      "entity_name": "Micron Technology",
+      "date": "1994-04-19",
+      "ratio": 2.5
+    },
+    {
+      "ticker": "MU",
+      "yahoo_symbol": "MU",
+      "cik": "0000723125",
+      "entity_name": "Micron Technology",
+      "date": "1995-05-23",
+      "ratio": 2.0
+    },
+    {
+      "ticker": "MU",
+      "yahoo_symbol": "MU",
+      "cik": "0000723125",
+      "entity_name": "Micron Technology",
+      "date": "2000-05-02",
+      "ratio": 2.0
+    }
+  ],
+  "missing_fields": [],
+  "empty_reason": null,
+  "attempts_used": 1,
+  "retrieved_at": "2026-11-27T16:15:29.905361+00:00",
+  "error": null
+}

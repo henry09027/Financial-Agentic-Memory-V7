@@ -1,0 +1,18 @@
+{
+  "status": "ok",
+  "records": [
+    {
+      "ticker": "ECHO",
+      "yahoo_symbol": "ECHO",
+      "cik": "0001415404",
+      "entity_name": "EchoStar",
+      "date": "2019-09-11",
+      "ratio": 1.234
+    }
+  ],
+  "missing_fields": [],
+  "empty_reason": null,
+  "attempts_used": 1,
+  "retrieved_at": "2026-11-27T16:03:48.466516+00:00",
+  "error": null
+}

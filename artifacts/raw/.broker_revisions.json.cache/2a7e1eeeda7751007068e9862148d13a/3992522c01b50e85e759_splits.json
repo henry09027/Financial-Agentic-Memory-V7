@@ -1,0 +1,58 @@
+{
+  "status": "ok",
+  "records": [
+    {
+      "ticker": "AXP",
+      "yahoo_symbol": "AXP",
+      "cik": "0000004962",
+      "entity_name": "American Express",
+      "date": "1983-02-11",
+      "ratio": 1.3333333333333333
+    },
+    {
+      "ticker": "AXP",
+      "yahoo_symbol": "AXP",
+      "cik": "0000004962",
+      "entity_name": "American Express",
+      "date": "1983-08-11",
+      "ratio": 1.5
+    },
+    {
+      "ticker": "AXP",
+      "yahoo_symbol": "AXP",
+      "cik": "0000004962",
+      "entity_name": "American Express",
+      "date": "1987-05-11",
+      "ratio": 2.0
+    },
+    {
+      "ticker": "AXP",
+      "yahoo_symbol": "AXP",
+      "cik": "0000004962",
+      "entity_name": "American Express",
+      "date": "1994-05-31",
+      "ratio": 1.13314447592068
+    },
+    {
+      "ticker": "AXP",
+      "yahoo_symbol": "AXP",
+      "cik": "0000004962",
+      "entity_name": "American Express",
+      "date": "2000-05-11",
+      "ratio": 3.0
+    },
+    {
+      "ticker": "AXP",
+      "yahoo_symbol": "AXP",
+      "cik": "0000004962",
+      "entity_name": "American Express",
+      "date": "2005-10-03",
+      "ratio": 1.1424654404204273
+    }
+  ],
+  "missing_fields": [],
+  "empty_reason": null,
+  "attempts_used": 1,
+  "retrieved_at": "2026-11-27T15:57:26.982150+00:00",
+  "error": null
+}

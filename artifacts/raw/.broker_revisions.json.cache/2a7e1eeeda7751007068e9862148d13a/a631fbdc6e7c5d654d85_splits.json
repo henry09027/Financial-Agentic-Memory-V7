@@ -1,0 +1,42 @@
+{
+  "status": "ok",
+  "records": [
+    {
+      "ticker": "EMR",
+      "yahoo_symbol": "EMR",
+      "cik": "0000032604",
+      "entity_name": "Emerson Electric",
+      "date": "1973-08-21",
+      "ratio": 2.0
+    },
+    {
+      "ticker": "EMR",
+      "yahoo_symbol": "EMR",
+      "cik": "0000032604",
+      "entity_name": "Emerson Electric",
+      "date": "1987-09-11",
+      "ratio": 3.0
+    },
+    {
+      "ticker": "EMR",
+      "yahoo_symbol": "EMR",
+      "cik": "0000032604",
+      "entity_name": "Emerson Electric",
+      "date": "1997-03-11",
+      "ratio": 2.0
+    },
+    {
+      "ticker": "EMR",
+      "yahoo_symbol": "EMR",
+      "cik": "0000032604",
+      "entity_name": "Emerson Electric",
+      "date": "2006-12-12",
+      "ratio": 2.0
+    }
+  ],
+  "missing_fields": [],
+  "empty_reason": null,
+  "attempts_used": 1,
+  "retrieved_at": "2026-11-27T16:04:15.756659+00:00",
+  "error": null
+}

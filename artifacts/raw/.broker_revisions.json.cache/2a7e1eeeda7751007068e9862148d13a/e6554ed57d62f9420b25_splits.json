@@ -1,0 +1,18 @@
+{
+  "status": "ok",
+  "records": [
+    {
+      "ticker": "IBKR",
+      "yahoo_symbol": "IBKR",
+      "cik": "0001381197",
+      "entity_name": "Interactive Brokers",
+      "date": "2025-06-18",
+      "ratio": 4.0
+    }
+  ],
+  "missing_fields": [],
+  "empty_reason": null,
+  "attempts_used": 1,
+  "retrieved_at": "2026-11-27T16:10:11.755845+00:00",
+  "error": null
+}

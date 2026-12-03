@@ -1,0 +1,58 @@
+{
+  "status": "ok",
+  "records": [
+    {
+      "ticker": "MKC",
+      "yahoo_symbol": "MKC",
+      "cik": "0000063754",
+      "entity_name": "McCormick & Company",
+      "date": "1977-03-22",
+      "ratio": 2.0
+    },
+    {
+      "ticker": "MKC",
+      "yahoo_symbol": "MKC",
+      "cik": "0000063754",
+      "entity_name": "McCormick & Company",
+      "date": "1988-04-28",
+      "ratio": 2.0
+    },
+    {
+      "ticker": "MKC",
+      "yahoo_symbol": "MKC",
+      "cik": "0000063754",
+      "entity_name": "McCormick & Company",
+      "date": "1990-01-22",
+      "ratio": 2.0
+    },
+    {
+      "ticker": "MKC",
+      "yahoo_symbol": "MKC",
+      "cik": "0000063754",
+      "entity_name": "McCormick & Company",
+      "date": "1992-01-21",
+      "ratio": 2.0
+    },
+    {
+      "ticker": "MKC",
+      "yahoo_symbol": "MKC",
+      "cik": "0000063754",
+      "entity_name": "McCormick & Company",
+      "date": "2002-04-09",
+      "ratio": 2.0
+    },
+    {
+      "ticker": "MKC",
+      "yahoo_symbol": "MKC",
+      "cik": "0000063754",
+      "entity_name": "McCormick & Company",
+      "date": "2020-12-01",
+      "ratio": 2.0
+    }
+  ],
+  "missing_fields": [],
+  "empty_reason": null,
+  "attempts_used": 1,
+  "retrieved_at": "2026-11-27T16:14:22.730553+00:00",
+  "error": null
+}

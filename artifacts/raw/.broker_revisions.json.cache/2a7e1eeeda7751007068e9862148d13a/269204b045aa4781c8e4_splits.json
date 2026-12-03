@@ -1,0 +1,50 @@
+{
+  "status": "ok",
+  "records": [
+    {
+      "ticker": "MAR",
+      "yahoo_symbol": "MAR",
+      "cik": "0001048286",
+      "entity_name": "Marriott International",
+      "date": "2006-06-12",
+      "ratio": 2.0
+    },
+    {
+      "ticker": "MAR",
+      "yahoo_symbol": "MAR",
+      "cik": "0001048286",
+      "entity_name": "Marriott International",
+      "date": "2009-06-23",
+      "ratio": 1.004
+    },
+    {
+      "ticker": "MAR",
+      "yahoo_symbol": "MAR",
+      "cik": "0001048286",
+      "entity_name": "Marriott International",
+      "date": "2009-08-18",
+      "ratio": 1.004
+    },
+    {
+      "ticker": "MAR",
+      "yahoo_symbol": "MAR",
+      "cik": "0001048286",
+      "entity_name": "Marriott International",
+      "date": "2009-11-17",
+      "ratio": 1.003
+    },
+    {
+      "ticker": "MAR",
+      "yahoo_symbol": "MAR",
+      "cik": "0001048286",
+      "entity_name": "Marriott International",
+      "date": "2011-11-22",
+      "ratio": 1.061
+    }
+  ],
+  "missing_fields": [],
+  "empty_reason": null,
+  "attempts_used": 1,
+  "retrieved_at": "2026-11-27T16:13:40.775474+00:00",
+  "error": null
+}

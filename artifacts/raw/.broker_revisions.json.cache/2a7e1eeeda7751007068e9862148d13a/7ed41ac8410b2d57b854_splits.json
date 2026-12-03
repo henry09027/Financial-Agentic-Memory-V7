@@ -1,0 +1,50 @@
+{
+  "status": "ok",
+  "records": [
+    {
+      "ticker": "IP",
+      "yahoo_symbol": "IP",
+      "cik": "0000051434",
+      "entity_name": "International Paper",
+      "date": "1962-11-19",
+      "ratio": 1.02
+    },
+    {
+      "ticker": "IP",
+      "yahoo_symbol": "IP",
+      "cik": "0000051434",
+      "entity_name": "International Paper",
+      "date": "1987-05-20",
+      "ratio": 2.0
+    },
+    {
+      "ticker": "IP",
+      "yahoo_symbol": "IP",
+      "cik": "0000051434",
+      "entity_name": "International Paper",
+      "date": "1995-09-18",
+      "ratio": 2.0
+    },
+    {
+      "ticker": "IP",
+      "yahoo_symbol": "IP",
+      "cik": "0000051434",
+      "entity_name": "International Paper",
+      "date": "2014-07-02",
+      "ratio": 1.014
+    },
+    {
+      "ticker": "IP",
+      "yahoo_symbol": "IP",
+      "cik": "0000051434",
+      "entity_name": "International Paper",
+      "date": "2021-10-01",
+      "ratio": 1.056
+    }
+  ],
+  "missing_fields": [],
+  "empty_reason": null,
+  "attempts_used": 1,
+  "retrieved_at": "2026-11-27T16:10:59.386735+00:00",
+  "error": null
+}

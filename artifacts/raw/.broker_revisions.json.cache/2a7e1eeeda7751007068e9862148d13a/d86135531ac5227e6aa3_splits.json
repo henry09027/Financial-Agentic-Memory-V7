@@ -1,0 +1,26 @@
+{
+  "status": "ok",
+  "records": [
+    {
+      "ticker": "EL",
+      "yahoo_symbol": "EL",
+      "cik": "0001001250",
+      "entity_name": "Estée Lauder Companies (The)",
+      "date": "1999-06-03",
+      "ratio": 2.0
+    },
+    {
+      "ticker": "EL",
+      "yahoo_symbol": "EL",
+      "cik": "0001001250",
+      "entity_name": "Estée Lauder Companies (The)",
+      "date": "2012-01-23",
+      "ratio": 2.0
+    }
+  ],
+  "missing_fields": [],
+  "empty_reason": null,
+  "attempts_used": 1,
+  "retrieved_at": "2026-11-27T16:04:04.246843+00:00",
+  "error": null
+}

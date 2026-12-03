@@ -1,0 +1,82 @@
+{
+  "status": "ok",
+  "records": [
+    {
+      "ticker": "FAST",
+      "yahoo_symbol": "FAST",
+      "cik": "0000815556",
+      "entity_name": "Fastenal",
+      "date": "1988-09-19",
+      "ratio": 1.5
+    },
+    {
+      "ticker": "FAST",
+      "yahoo_symbol": "FAST",
+      "cik": "0000815556",
+      "entity_name": "Fastenal",
+      "date": "1990-02-26",
+      "ratio": 2.0
+    },
+    {
+      "ticker": "FAST",
+      "yahoo_symbol": "FAST",
+      "cik": "0000815556",
+      "entity_name": "Fastenal",
+      "date": "1992-03-31",
+      "ratio": 2.0
+    },
+    {
+      "ticker": "FAST",
+      "yahoo_symbol": "FAST",
+      "cik": "0000815556",
+      "entity_name": "Fastenal",
+      "date": "1995-03-30",
+      "ratio": 2.0
+    },
+    {
+      "ticker": "FAST",
+      "yahoo_symbol": "FAST",
+      "cik": "0000815556",
+      "entity_name": "Fastenal",
+      "date": "2002-05-13",
+      "ratio": 2.0
+    },
+    {
+      "ticker": "FAST",
+      "yahoo_symbol": "FAST",
+      "cik": "0000815556",
+      "entity_name": "Fastenal",
+      "date": "2005-11-14",
+      "ratio": 2.0
+    },
+    {
+      "ticker": "FAST",
+      "yahoo_symbol": "FAST",
+      "cik": "0000815556",
+      "entity_name": "Fastenal",
+      "date": "2011-05-23",
+      "ratio": 2.0
+    },
+    {
+      "ticker": "FAST",
+      "yahoo_symbol": "FAST",
+      "cik": "0000815556",
+      "entity_name": "Fastenal",
+      "date": "2019-05-23",
+      "ratio": 2.0
+    },
+    {
+      "ticker": "FAST",
+      "yahoo_symbol": "FAST",
+      "cik": "0000815556",
+      "entity_name": "Fastenal",
+      "date": "2025-05-22",
+      "ratio": 2.0
+    }
+  ],
+  "missing_fields": [],
+  "empty_reason": null,
+  "attempts_used": 1,
+  "retrieved_at": "2026-11-27T16:06:41.250592+00:00",
+  "error": null
+}

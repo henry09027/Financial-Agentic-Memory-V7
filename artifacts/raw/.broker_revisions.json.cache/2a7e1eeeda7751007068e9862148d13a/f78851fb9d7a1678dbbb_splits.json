@@ -1,0 +1,50 @@
+{
+  "status": "ok",
+  "records": [
+    {
+      "ticker": "CAT",
+      "yahoo_symbol": "CAT",
+      "cik": "0000018230",
+      "entity_name": "Caterpillar Inc.",
+      "date": "1964-07-06",
+      "ratio": 2.0
+    },
+    {
+      "ticker": "CAT",
+      "yahoo_symbol": "CAT",
+      "cik": "0000018230",
+      "entity_name": "Caterpillar Inc.",
+      "date": "1976-07-26",
+      "ratio": 1.5
+    },
+    {
+      "ticker": "CAT",
+      "yahoo_symbol": "CAT",
+      "cik": "0000018230",
+      "entity_name": "Caterpillar Inc.",
+      "date": "1994-09-06",
+      "ratio": 2.0
+    },
+    {
+      "ticker": "CAT",
+      "yahoo_symbol": "CAT",
+      "cik": "0000018230",
+      "entity_name": "Caterpillar Inc.",
+      "date": "1997-07-14",
+      "ratio": 2.0
+    },
+    {
+      "ticker": "CAT",
+      "yahoo_symbol": "CAT",
+      "cik": "0000018230",
+      "entity_name": "Caterpillar Inc.",
+      "date": "2005-07-14",
+      "ratio": 2.0
+    }
+  ],
+  "missing_fields": [],
+  "empty_reason": null,
+  "attempts_used": 1,
+  "retrieved_at": "2026-11-27T15:59:14.011787+00:00",
+  "error": null
+}

@@ -1,0 +1,26 @@
+{
+  "status": "ok",
+  "records": [
+    {
+      "ticker": "VRSN",
+      "yahoo_symbol": "VRSN",
+      "cik": "0001014473",
+      "entity_name": "Verisign",
+      "date": "1999-06-01",
+      "ratio": 2.0
+    },
+    {
+      "ticker": "VRSN",
+      "yahoo_symbol": "VRSN",
+      "cik": "0001014473",
+      "entity_name": "Verisign",
+      "date": "1999-12-07",
+      "ratio": 2.0
+    }
+  ],
+  "missing_fields": [],
+  "empty_reason": null,
+  "attempts_used": 1,
+  "retrieved_at": "2026-11-27T16:26:23.821682+00:00",
+  "error": null
+}

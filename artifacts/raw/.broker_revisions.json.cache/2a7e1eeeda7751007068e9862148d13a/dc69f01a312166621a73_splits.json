@@ -1,0 +1,50 @@
+{
+  "status": "ok",
+  "records": [
+    {
+      "ticker": "GIS",
+      "yahoo_symbol": "GIS",
+      "cik": "0000040704",
+      "entity_name": "General Mills",
+      "date": "1986-11-10",
+      "ratio": 2.0
+    },
+    {
+      "ticker": "GIS",
+      "yahoo_symbol": "GIS",
+      "cik": "0000040704",
+      "entity_name": "General Mills",
+      "date": "1990-11-08",
+      "ratio": 2.0
+    },
+    {
+      "ticker": "GIS",
+      "yahoo_symbol": "GIS",
+      "cik": "0000040704",
+      "entity_name": "General Mills",
+      "date": "1995-05-30",
+      "ratio": 1.2099213551119177
+    },
+    {
+      "ticker": "GIS",
+      "yahoo_symbol": "GIS",
+      "cik": "0000040704",
+      "entity_name": "General Mills",
+      "date": "1999-11-09",
+      "ratio": 2.0
+    },
+    {
+      "ticker": "GIS",
+      "yahoo_symbol": "GIS",
+      "cik": "0000040704",
+      "entity_name": "General Mills",
+      "date": "2010-06-09",
+      "ratio": 2.0
+    }
+  ],
+  "missing_fields": [],
+  "empty_reason": null,
+  "attempts_used": 1,
+  "retrieved_at": "2026-11-27T16:08:29.503051+00:00",
+  "error": null
+}

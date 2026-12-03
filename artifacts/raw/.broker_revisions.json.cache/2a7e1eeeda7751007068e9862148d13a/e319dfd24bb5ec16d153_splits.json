@@ -1,0 +1,58 @@
+{
+  "status": "ok",
+  "records": [
+    {
+      "ticker": "SHW",
+      "yahoo_symbol": "SHW",
+      "cik": "0000089800",
+      "entity_name": "Sherwin-Williams",
+      "date": "1981-03-31",
+      "ratio": 2.0
+    },
+    {
+      "ticker": "SHW",
+      "yahoo_symbol": "SHW",
+      "cik": "0000089800",
+      "entity_name": "Sherwin-Williams",
+      "date": "1983-03-31",
+      "ratio": 2.0
+    },
+    {
+      "ticker": "SHW",
+      "yahoo_symbol": "SHW",
+      "cik": "0000089800",
+      "entity_name": "Sherwin-Williams",
+      "date": "1986-04-01",
+      "ratio": 2.0
+    },
+    {
+      "ticker": "SHW",
+      "yahoo_symbol": "SHW",
+      "cik": "0000089800",
+      "entity_name": "Sherwin-Williams",
+      "date": "1991-04-01",
+      "ratio": 2.0
+    },
+    {
+      "ticker": "SHW",
+      "yahoo_symbol": "SHW",
+      "cik": "0000089800",
+      "entity_name": "Sherwin-Williams",
+      "date": "1997-03-31",
+      "ratio": 2.0
+    },
+    {
+      "ticker": "SHW",
+      "yahoo_symbol": "SHW",
+      "cik": "0000089800",
+      "entity_name": "Sherwin-Williams",
+      "date": "2021-04-01",
+      "ratio": 3.0
+    }
+  ],
+  "missing_fields": [],
+  "empty_reason": null,
+  "attempts_used": 1,
+  "retrieved_at": "2026-11-27T16:21:21.660633+00:00",
+  "error": null
+}

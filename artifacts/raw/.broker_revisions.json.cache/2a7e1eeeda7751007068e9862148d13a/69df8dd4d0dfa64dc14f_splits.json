@@ -1,0 +1,74 @@
+{
+  "status": "ok",
+  "records": [
+    {
+      "ticker": "SYY",
+      "yahoo_symbol": "SYY",
+      "cik": "0000096021",
+      "entity_name": "Sysco",
+      "date": "1979-06-22",
+      "ratio": 1.5
+    },
+    {
+      "ticker": "SYY",
+      "yahoo_symbol": "SYY",
+      "cik": "0000096021",
+      "entity_name": "Sysco",
+      "date": "1980-12-23",
+      "ratio": 1.5
+    },
+    {
+      "ticker": "SYY",
+      "yahoo_symbol": "SYY",
+      "cik": "0000096021",
+      "entity_name": "Sysco",
+      "date": "1982-06-28",
+      "ratio": 2.0
+    },
+    {
+      "ticker": "SYY",
+      "yahoo_symbol": "SYY",
+      "cik": "0000096021",
+      "entity_name": "Sysco",
+      "date": "1986-03-31",
+      "ratio": 2.0
+    },
+    {
+      "ticker": "SYY",
+      "yahoo_symbol": "SYY",
+      "cik": "0000096021",
+      "entity_name": "Sysco",
+      "date": "1989-10-18",
+      "ratio": 2.0
+    },
+    {
+      "ticker": "SYY",
+      "yahoo_symbol": "SYY",
+      "cik": "0000096021",
+      "entity_name": "Sysco",
+      "date": "1992-06-22",
+      "ratio": 2.0
+    },
+    {
+      "ticker": "SYY",
+      "yahoo_symbol": "SYY",
+      "cik": "0000096021",
+      "entity_name": "Sysco",
+      "date": "1998-03-23",
+      "ratio": 2.0
+    },
+    {
+      "ticker": "SYY",
+      "yahoo_symbol": "SYY",
+      "cik": "0000096021",
+      "entity_name": "Sysco",
+      "date": "2000-12-18",
+      "ratio": 2.0
+    }
+  ],
+  "missing_fields": [],
+  "empty_reason": null,
+  "attempts_used": 1,
+  "retrieved_at": "2026-11-27T16:22:53.054733+00:00",
+  "error": null
+}

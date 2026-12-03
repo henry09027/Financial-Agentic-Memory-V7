@@ -1,0 +1,66 @@
+{
+  "status": "ok",
+  "records": [
+    {
+      "ticker": "J",
+      "yahoo_symbol": "J",
+      "cik": "0000052988",
+      "entity_name": "Jacobs Solutions",
+      "date": "1981-03-17",
+      "ratio": 1.5
+    },
+    {
+      "ticker": "J",
+      "yahoo_symbol": "J",
+      "cik": "0000052988",
+      "entity_name": "Jacobs Solutions",
+      "date": "1990-04-03",
+      "ratio": 2.0
+    },
+    {
+      "ticker": "J",
+      "yahoo_symbol": "J",
+      "cik": "0000052988",
+      "entity_name": "Jacobs Solutions",
+      "date": "1991-05-29",
+      "ratio": 2.0
+    },
+    {
+      "ticker": "J",
+      "yahoo_symbol": "J",
+      "cik": "0000052988",
+      "entity_name": "Jacobs Solutions",
+      "date": "2002-04-02",
+      "ratio": 2.0
+    },
+    {
+      "ticker": "J",
+      "yahoo_symbol": "J",
+      "cik": "0000052988",
+      "entity_name": "Jacobs Solutions",
+      "date": "2007-03-16",
+      "ratio": 2.0
+    },
+    {
+      "ticker": "J",
+      "yahoo_symbol": "J",
+      "cik": "0000052988",
+      "entity_name": "Jacobs Solutions",
+      "date": "2024-09-30",
+      "ratio": 1.197
+    },
+    {
+      "ticker": "J",
+      "yahoo_symbol": "J",
+      "cik": "0000052988",
+      "entity_name": "Jacobs Solutions",
+      "date": "2025-05-16",
+      "ratio": 1.01
+    }
+  ],
+  "missing_fields": [],
+  "empty_reason": null,
+  "attempts_used": 1,
+  "retrieved_at": "2026-11-27T16:11:25.206939+00:00",
+  "error": null
+}

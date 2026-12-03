@@ -1,0 +1,42 @@
+{
+  "status": "ok",
+  "records": [
+    {
+      "ticker": "CVS",
+      "yahoo_symbol": "CVS",
+      "cik": "0000064803",
+      "entity_name": "CVS Health",
+      "date": "1983-05-03",
+      "ratio": 2.0
+    },
+    {
+      "ticker": "CVS",
+      "yahoo_symbol": "CVS",
+      "cik": "0000064803",
+      "entity_name": "CVS Health",
+      "date": "1989-03-15",
+      "ratio": 2.0
+    },
+    {
+      "ticker": "CVS",
+      "yahoo_symbol": "CVS",
+      "cik": "0000064803",
+      "entity_name": "CVS Health",
+      "date": "1998-06-16",
+      "ratio": 2.0
+    },
+    {
+      "ticker": "CVS",
+      "yahoo_symbol": "CVS",
+      "cik": "0000064803",
+      "entity_name": "CVS Health",
+      "date": "2005-06-07",
+      "ratio": 2.0
+    }
+  ],
+  "missing_fields": [],
+  "empty_reason": null,
+  "attempts_used": 1,
+  "retrieved_at": "2026-11-27T16:02:19.921576+00:00",
+  "error": null
+}

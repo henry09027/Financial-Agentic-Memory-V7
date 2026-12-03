@@ -1,0 +1,18 @@
+{
+  "status": "ok",
+  "records": [
+    {
+      "ticker": "EQIX",
+      "yahoo_symbol": "EQIX",
+      "cik": "0001101239",
+      "entity_name": "Equinix",
+      "date": "2002-12-31",
+      "ratio": 0.03125
+    }
+  ],
+  "missing_fields": [],
+  "empty_reason": null,
+  "attempts_used": 1,
+  "retrieved_at": "2026-11-27T16:04:38.242567+00:00",
+  "error": null
+}

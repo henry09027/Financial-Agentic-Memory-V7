@@ -1,0 +1,50 @@
+{
+  "status": "ok",
+  "records": [
+    {
+      "ticker": "EFX",
+      "yahoo_symbol": "EFX",
+      "cik": "0000033185",
+      "entity_name": "Equifax",
+      "date": "1982-09-16",
+      "ratio": 2.0
+    },
+    {
+      "ticker": "EFX",
+      "yahoo_symbol": "EFX",
+      "cik": "0000033185",
+      "entity_name": "Equifax",
+      "date": "1985-03-21",
+      "ratio": 1.5
+    },
+    {
+      "ticker": "EFX",
+      "yahoo_symbol": "EFX",
+      "cik": "0000033185",
+      "entity_name": "Equifax",
+      "date": "1986-03-27",
+      "ratio": 2.0
+    },
+    {
+      "ticker": "EFX",
+      "yahoo_symbol": "EFX",
+      "cik": "0000033185",
+      "entity_name": "Equifax",
+      "date": "1989-12-19",
+      "ratio": 2.0
+    },
+    {
+      "ticker": "EFX",
+      "yahoo_symbol": "EFX",
+      "cik": "0000033185",
+      "entity_name": "Equifax",
+      "date": "1995-12-18",
+      "ratio": 2.0
+    }
+  ],
+  "missing_fields": [],
+  "empty_reason": null,
+  "attempts_used": 1,
+  "retrieved_at": "2026-11-27T16:03:55.634674+00:00",
+  "error": null
+}

@@ -1,0 +1,26 @@
+{
+  "status": "ok",
+  "records": [
+    {
+      "ticker": "IFF",
+      "yahoo_symbol": "IFF",
+      "cik": "0000051253",
+      "entity_name": "International Flavors & Fragrances",
+      "date": "1974-12-17",
+      "ratio": 1.02
+    },
+    {
+      "ticker": "IFF",
+      "yahoo_symbol": "IFF",
+      "cik": "0000051253",
+      "entity_name": "International Flavors & Fragrances",
+      "date": "1994-01-20",
+      "ratio": 3.0
+    }
+  ],
+  "missing_fields": [],
+  "empty_reason": null,
+  "attempts_used": 1,
+  "retrieved_at": "2026-11-27T16:10:34.770214+00:00",
+  "error": null
+}

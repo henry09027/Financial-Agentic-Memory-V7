@@ -1,0 +1,18 @@
+{
+  "status": "ok",
+  "records": [
+    {
+      "ticker": "ALL",
+      "yahoo_symbol": "ALL",
+      "cik": "0000899051",
+      "entity_name": "Allstate",
+      "date": "1998-07-02",
+      "ratio": 2.0
+    }
+  ],
+  "missing_fields": [],
+  "empty_reason": null,
+  "attempts_used": 1,
+  "retrieved_at": "2026-11-27T15:55:59.488879+00:00",
+  "error": null
+}

@@ -1,0 +1,50 @@
+{
+  "status": "ok",
+  "records": [
+    {
+      "ticker": "IRM",
+      "yahoo_symbol": "IRM",
+      "cik": "0001020569",
+      "entity_name": "Iron Mountain",
+      "date": "1998-08-03",
+      "ratio": 1.5
+    },
+    {
+      "ticker": "IRM",
+      "yahoo_symbol": "IRM",
+      "cik": "0001020569",
+      "entity_name": "Iron Mountain",
+      "date": "2002-01-02",
+      "ratio": 1.5
+    },
+    {
+      "ticker": "IRM",
+      "yahoo_symbol": "IRM",
+      "cik": "0001020569",
+      "entity_name": "Iron Mountain",
+      "date": "2004-07-01",
+      "ratio": 1.5
+    },
+    {
+      "ticker": "IRM",
+      "yahoo_symbol": "IRM",
+      "cik": "0001020569",
+      "entity_name": "Iron Mountain",
+      "date": "2007-01-03",
+      "ratio": 1.5
+    },
+    {
+      "ticker": "IRM",
+      "yahoo_symbol": "IRM",
+      "cik": "0001020569",
+      "entity_name": "Iron Mountain",
+      "date": "2014-09-26",
+      "ratio": 1.082
+    }
+  ],
+  "missing_fields": [],
+  "empty_reason": null,
+  "attempts_used": 1,
+  "retrieved_at": "2026-11-27T16:11:05.236255+00:00",
+  "error": null
+}

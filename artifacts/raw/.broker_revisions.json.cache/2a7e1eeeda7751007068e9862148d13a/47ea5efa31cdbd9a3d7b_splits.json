@@ -1,0 +1,42 @@
+{
+  "status": "ok",
+  "records": [
+    {
+      "ticker": "DE",
+      "yahoo_symbol": "DE",
+      "cik": "0000315189",
+      "entity_name": "Deere & Company",
+      "date": "1972-09-22",
+      "ratio": 2.0
+    },
+    {
+      "ticker": "DE",
+      "yahoo_symbol": "DE",
+      "cik": "0000315189",
+      "entity_name": "Deere & Company",
+      "date": "1976-09-22",
+      "ratio": 2.0
+    },
+    {
+      "ticker": "DE",
+      "yahoo_symbol": "DE",
+      "cik": "0000315189",
+      "entity_name": "Deere & Company",
+      "date": "1995-11-29",
+      "ratio": 3.0
+    },
+    {
+      "ticker": "DE",
+      "yahoo_symbol": "DE",
+      "cik": "0000315189",
+      "entity_name": "Deere & Company",
+      "date": "2007-12-04",
+      "ratio": 2.0
+    }
+  ],
+  "missing_fields": [],
+  "empty_reason": null,
+  "attempts_used": 1,
+  "retrieved_at": "2026-11-27T16:02:43.922265+00:00",
+  "error": null
+}

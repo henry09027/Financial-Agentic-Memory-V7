@@ -1,0 +1,58 @@
+{
+  "status": "ok",
+  "records": [
+    {
+      "ticker": "APA",
+      "yahoo_symbol": "APA",
+      "cik": "0001841666",
+      "entity_name": "APA Corporation",
+      "date": "1979-05-15",
+      "ratio": 1.3333333333333333
+    },
+    {
+      "ticker": "APA",
+      "yahoo_symbol": "APA",
+      "cik": "0001841666",
+      "entity_name": "APA Corporation",
+      "date": "1980-05-15",
+      "ratio": 1.5
+    },
+    {
+      "ticker": "APA",
+      "yahoo_symbol": "APA",
+      "cik": "0001841666",
+      "entity_name": "APA Corporation",
+      "date": "1981-02-20",
+      "ratio": 1.5
+    },
+    {
+      "ticker": "APA",
+      "yahoo_symbol": "APA",
+      "cik": "0001841666",
+      "entity_name": "APA Corporation",
+      "date": "2001-12-27",
+      "ratio": 1.1
+    },
+    {
+      "ticker": "APA",
+      "yahoo_symbol": "APA",
+      "cik": "0001841666",
+      "entity_name": "APA Corporation",
+      "date": "2003-03-10",
+      "ratio": 1.05
+    },
+    {
+      "ticker": "APA",
+      "yahoo_symbol": "APA",
+      "cik": "0001841666",
+      "entity_name": "APA Corporation",
+      "date": "2004-01-15",
+      "ratio": 2.0
+    }
+  ],
+  "missing_fields": [],
+  "empty_reason": null,
+  "attempts_used": 1,
+  "retrieved_at": "2026-11-27T15:56:49.102488+00:00",
+  "error": null
+}

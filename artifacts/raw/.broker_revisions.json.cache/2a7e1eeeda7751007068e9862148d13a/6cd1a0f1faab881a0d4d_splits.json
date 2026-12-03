@@ -1,0 +1,66 @@
+{
+  "status": "ok",
+  "records": [
+    {
+      "ticker": "MNST",
+      "yahoo_symbol": "MNST",
+      "cik": "0000865752",
+      "entity_name": "Monster Beverage",
+      "date": "1988-02-29",
+      "ratio": 0.02
+    },
+    {
+      "ticker": "MNST",
+      "yahoo_symbol": "MNST",
+      "cik": "0000865752",
+      "entity_name": "Monster Beverage",
+      "date": "2005-08-09",
+      "ratio": 2.0
+    },
+    {
+      "ticker": "MNST",
+      "yahoo_symbol": "MNST",
+      "cik": "0000865752",
+      "entity_name": "Monster Beverage",
+      "date": "2006-07-10",
+      "ratio": 4.0
+    },
+    {
+      "ticker": "MNST",
+      "yahoo_symbol": "MNST",
+      "cik": "0000865752",
+      "entity_name": "Monster Beverage",
+      "date": "2012-02-16",
+      "ratio": 2.0
+    },
+    {
+      "ticker": "MNST",
+      "yahoo_symbol": "MNST",
+      "cik": "0000865752",
+      "entity_name": "Monster Beverage",
+      "date": "2016-11-10",
+      "ratio": 3.0
+    },
+    {
+      "ticker": "MNST",
+      "yahoo_symbol": "MNST",
+      "cik": "0000865752",
+      "entity_name": "Monster Beverage",
+      "date": "2023-03-28",
+      "ratio": 2.0
+    },
+    {
+      "ticker": "MNST",
+      "yahoo_symbol": "MNST",
+      "cik": "0000865752",
+      "entity_name": "Monster Beverage",
+      "date": "2026-08-11",
+      "ratio": 2.0
+    }
+  ],
+  "missing_fields": [],
+  "empty_reason": null,
+  "attempts_used": 1,
+  "retrieved_at": "2026-11-27T16:14:32.333898+00:00",
+  "error": null
+}

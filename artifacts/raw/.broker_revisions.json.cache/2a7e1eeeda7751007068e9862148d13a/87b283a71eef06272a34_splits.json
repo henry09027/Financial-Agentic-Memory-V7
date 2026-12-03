@@ -1,0 +1,42 @@
+{
+  "status": "ok",
+  "records": [
+    {
+      "ticker": "WEC",
+      "yahoo_symbol": "WEC",
+      "cik": "0000783325",
+      "entity_name": "WEC Energy Group",
+      "date": "1982-07-28",
+      "ratio": 1.5
+    },
+    {
+      "ticker": "WEC",
+      "yahoo_symbol": "WEC",
+      "cik": "0000783325",
+      "entity_name": "WEC Energy Group",
+      "date": "1987-07-01",
+      "ratio": 2.0
+    },
+    {
+      "ticker": "WEC",
+      "yahoo_symbol": "WEC",
+      "cik": "0000783325",
+      "entity_name": "WEC Energy Group",
+      "date": "1992-07-01",
+      "ratio": 1.5
+    },
+    {
+      "ticker": "WEC",
+      "yahoo_symbol": "WEC",
+      "cik": "0000783325",
+      "entity_name": "WEC Energy Group",
+      "date": "2011-03-02",
+      "ratio": 2.0
+    }
+  ],
+  "missing_fields": [],
+  "empty_reason": null,
+  "attempts_used": 1,
+  "retrieved_at": "2026-11-27T16:27:09.153023+00:00",
+  "error": null
+}

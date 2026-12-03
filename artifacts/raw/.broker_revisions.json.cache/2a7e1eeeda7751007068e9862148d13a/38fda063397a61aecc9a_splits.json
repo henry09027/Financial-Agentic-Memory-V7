@@ -1,0 +1,42 @@
+{
+  "status": "ok",
+  "records": [
+    {
+      "ticker": "IEX",
+      "yahoo_symbol": "IEX",
+      "cik": "0000832101",
+      "entity_name": "IDEX Corporation",
+      "date": "1995-02-01",
+      "ratio": 1.5
+    },
+    {
+      "ticker": "IEX",
+      "yahoo_symbol": "IEX",
+      "cik": "0000832101",
+      "entity_name": "IDEX Corporation",
+      "date": "1997-02-03",
+      "ratio": 1.5
+    },
+    {
+      "ticker": "IEX",
+      "yahoo_symbol": "IEX",
+      "cik": "0000832101",
+      "entity_name": "IDEX Corporation",
+      "date": "2004-06-01",
+      "ratio": 1.5
+    },
+    {
+      "ticker": "IEX",
+      "yahoo_symbol": "IEX",
+      "cik": "0000832101",
+      "entity_name": "IDEX Corporation",
+      "date": "2007-05-22",
+      "ratio": 1.5
+    }
+  ],
+  "missing_fields": [],
+  "empty_reason": null,
+  "attempts_used": 1,
+  "retrieved_at": "2026-11-27T16:10:26.663063+00:00",
+  "error": null
+}

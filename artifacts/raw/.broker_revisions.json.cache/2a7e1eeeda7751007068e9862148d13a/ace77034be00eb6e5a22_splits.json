@@ -1,0 +1,26 @@
+{
+  "status": "ok",
+  "records": [
+    {
+      "ticker": "XEL",
+      "yahoo_symbol": "XEL",
+      "cik": "0000072903",
+      "entity_name": "Xcel Energy",
+      "date": "1986-06-16",
+      "ratio": 2.0
+    },
+    {
+      "ticker": "XEL",
+      "yahoo_symbol": "XEL",
+      "cik": "0000072903",
+      "entity_name": "Xcel Energy",
+      "date": "1998-06-02",
+      "ratio": 2.0
+    }
+  ],
+  "missing_fields": [],
+  "empty_reason": null,
+  "attempts_used": 1,
+  "retrieved_at": "2026-11-27T16:28:08.356099+00:00",
+  "error": null
+}

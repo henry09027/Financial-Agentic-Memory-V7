@@ -1,0 +1,18 @@
+{
+  "status": "ok",
+  "records": [
+    {
+      "ticker": "SMCI",
+      "yahoo_symbol": "SMCI",
+      "cik": "0001375365",
+      "entity_name": "Supermicro",
+      "date": "2024-10-01",
+      "ratio": 10.0
+    }
+  ],
+  "missing_fields": [],
+  "empty_reason": null,
+  "attempts_used": 1,
+  "retrieved_at": "2026-11-27T16:21:29.393999+00:00",
+  "error": null
+}

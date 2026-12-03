@@ -1,0 +1,18 @@
+{
+  "status": "ok",
+  "records": [
+    {
+      "ticker": "SNDK",
+      "yahoo_symbol": "SNDK",
+      "cik": "0002023554",
+      "entity_name": "Sandisk",
+      "date": "2026-11-20",
+      "ratio": 8.0
+    }
+  ],
+  "missing_fields": [],
+  "empty_reason": null,
+  "attempts_used": 1,
+  "retrieved_at": "2026-11-27T16:21:37.760551+00:00",
+  "error": null
+}

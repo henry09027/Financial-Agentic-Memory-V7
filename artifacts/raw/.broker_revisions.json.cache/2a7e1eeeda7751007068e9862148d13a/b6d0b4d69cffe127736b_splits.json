@@ -1,0 +1,42 @@
+{
+  "status": "ok",
+  "records": [
+    {
+      "ticker": "STZ",
+      "yahoo_symbol": "STZ",
+      "cik": "0000016918",
+      "entity_name": "Constellation Brands",
+      "date": "1992-07-21",
+      "ratio": 1.5
+    },
+    {
+      "ticker": "STZ",
+      "yahoo_symbol": "STZ",
+      "cik": "0000016918",
+      "entity_name": "Constellation Brands",
+      "date": "2001-05-15",
+      "ratio": 2.0
+    },
+    {
+      "ticker": "STZ",
+      "yahoo_symbol": "STZ",
+      "cik": "0000016918",
+      "entity_name": "Constellation Brands",
+      "date": "2002-05-14",
+      "ratio": 2.0
+    },
+    {
+      "ticker": "STZ",
+      "yahoo_symbol": "STZ",
+      "cik": "0000016918",
+      "entity_name": "Constellation Brands",
+      "date": "2005-05-16",
+      "ratio": 2.0
+    }
+  ],
+  "missing_fields": [],
+  "empty_reason": null,
+  "attempts_used": 1,
+  "retrieved_at": "2026-11-27T16:22:30.690529+00:00",
+  "error": null
+}

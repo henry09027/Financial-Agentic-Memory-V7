@@ -1,0 +1,34 @@
+{
+  "status": "ok",
+  "records": [
+    {
+      "ticker": "CLX",
+      "yahoo_symbol": "CLX",
+      "cik": "0000021076",
+      "entity_name": "Clorox",
+      "date": "1987-06-02",
+      "ratio": 2.0
+    },
+    {
+      "ticker": "CLX",
+      "yahoo_symbol": "CLX",
+      "cik": "0000021076",
+      "entity_name": "Clorox",
+      "date": "1997-09-03",
+      "ratio": 2.0
+    },
+    {
+      "ticker": "CLX",
+      "yahoo_symbol": "CLX",
+      "cik": "0000021076",
+      "entity_name": "Clorox",
+      "date": "1999-08-24",
+      "ratio": 2.0
+    }
+  ],
+  "missing_fields": [],
+  "empty_reason": null,
+  "attempts_used": 1,
+  "retrieved_at": "2026-11-27T16:00:21.322046+00:00",
+  "error": null
+}

@@ -1,0 +1,26 @@
+{
+  "status": "ok",
+  "records": [
+    {
+      "ticker": "GOOGL",
+      "yahoo_symbol": "GOOGL",
+      "cik": "0001652044",
+      "entity_name": "Alphabet Inc. (Class A)",
+      "date": "2014-04-03",
+      "ratio": 1.998
+    },
+    {
+      "ticker": "GOOGL",
+      "yahoo_symbol": "GOOGL",
+      "cik": "0001652044",
+      "entity_name": "Alphabet Inc. (Class A)",
+      "date": "2022-07-18",
+      "ratio": 20.0
+    }
+  ],
+  "missing_fields": [],
+  "empty_reason": null,
+  "attempts_used": 1,
+  "retrieved_at": "2026-11-27T16:08:42.611305+00:00",
+  "error": null
+}

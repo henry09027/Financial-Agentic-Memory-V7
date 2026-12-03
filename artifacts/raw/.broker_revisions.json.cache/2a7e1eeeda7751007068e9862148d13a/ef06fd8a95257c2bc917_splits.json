@@ -1,0 +1,58 @@
+{
+  "status": "ok",
+  "records": [
+    {
+      "ticker": "VZ",
+      "yahoo_symbol": "VZ",
+      "cik": "0000732712",
+      "entity_name": "Verizon",
+      "date": "1986-04-18",
+      "ratio": 2.0
+    },
+    {
+      "ticker": "VZ",
+      "yahoo_symbol": "VZ",
+      "cik": "0000732712",
+      "entity_name": "Verizon",
+      "date": "1990-05-02",
+      "ratio": 2.0
+    },
+    {
+      "ticker": "VZ",
+      "yahoo_symbol": "VZ",
+      "cik": "0000732712",
+      "entity_name": "Verizon",
+      "date": "1998-06-30",
+      "ratio": 2.0
+    },
+    {
+      "ticker": "VZ",
+      "yahoo_symbol": "VZ",
+      "cik": "0000732712",
+      "entity_name": "Verizon",
+      "date": "2006-11-20",
+      "ratio": 1.038055099964706
+    },
+    {
+      "ticker": "VZ",
+      "yahoo_symbol": "VZ",
+      "cik": "0000732712",
+      "entity_name": "Verizon",
+      "date": "2008-04-01",
+      "ratio": 1.0046515366145252
+    },
+    {
+      "ticker": "VZ",
+      "yahoo_symbol": "VZ",
+      "cik": "0000732712",
+      "entity_name": "Verizon",
+      "date": "2010-07-02",
+      "ratio": 1.0662242546825904
+    }
+  ],
+  "missing_fields": [],
+  "empty_reason": null,
+  "attempts_used": 1,
+  "retrieved_at": "2026-11-27T16:26:55.939891+00:00",
+  "error": null
+}

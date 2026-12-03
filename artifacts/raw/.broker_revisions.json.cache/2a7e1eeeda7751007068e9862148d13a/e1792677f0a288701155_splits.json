@@ -1,0 +1,34 @@
+{
+  "status": "ok",
+  "records": [
+    {
+      "ticker": "SNA",
+      "yahoo_symbol": "SNA",
+      "cik": "0000091440",
+      "entity_name": "Snap-on",
+      "date": "1979-05-14",
+      "ratio": 2.0
+    },
+    {
+      "ticker": "SNA",
+      "yahoo_symbol": "SNA",
+      "cik": "0000091440",
+      "entity_name": "Snap-on",
+      "date": "1986-07-28",
+      "ratio": 2.0
+    },
+    {
+      "ticker": "SNA",
+      "yahoo_symbol": "SNA",
+      "cik": "0000091440",
+      "entity_name": "Snap-on",
+      "date": "1996-09-11",
+      "ratio": 1.5
+    }
+  ],
+  "missing_fields": [],
+  "empty_reason": null,
+  "attempts_used": 1,
+  "retrieved_at": "2026-11-27T16:21:31.742761+00:00",
+  "error": null
+}

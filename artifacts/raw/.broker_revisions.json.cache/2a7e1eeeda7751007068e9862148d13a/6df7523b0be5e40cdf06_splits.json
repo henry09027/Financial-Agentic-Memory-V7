@@ -1,0 +1,26 @@
+{
+  "status": "ok",
+  "records": [
+    {
+      "ticker": "CIEN",
+      "yahoo_symbol": "CIEN",
+      "cik": "0000936395",
+      "entity_name": "Ciena",
+      "date": "2000-09-19",
+      "ratio": 2.0
+    },
+    {
+      "ticker": "CIEN",
+      "yahoo_symbol": "CIEN",
+      "cik": "0000936395",
+      "entity_name": "Ciena",
+      "date": "2006-09-25",
+      "ratio": 0.14285714285714285
+    }
+  ],
+  "missing_fields": [],
+  "empty_reason": null,
+  "attempts_used": 1,
+  "retrieved_at": "2026-11-27T16:00:08.530825+00:00",
+  "error": null
+}

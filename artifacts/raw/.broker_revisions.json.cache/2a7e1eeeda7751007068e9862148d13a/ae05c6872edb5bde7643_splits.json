@@ -1,0 +1,42 @@
+{
+  "status": "ok",
+  "records": [
+    {
+      "ticker": "CASY",
+      "yahoo_symbol": "CASY",
+      "cik": "0000726958",
+      "entity_name": "Casey's",
+      "date": "1985-06-25",
+      "ratio": 1.5
+    },
+    {
+      "ticker": "CASY",
+      "yahoo_symbol": "CASY",
+      "cik": "0000726958",
+      "entity_name": "Casey's",
+      "date": "1986-08-05",
+      "ratio": 2.0
+    },
+    {
+      "ticker": "CASY",
+      "yahoo_symbol": "CASY",
+      "cik": "0000726958",
+      "entity_name": "Casey's",
+      "date": "1994-02-16",
+      "ratio": 2.0
+    },
+    {
+      "ticker": "CASY",
+      "yahoo_symbol": "CASY",
+      "cik": "0000726958",
+      "entity_name": "Casey's",
+      "date": "1998-02-17",
+      "ratio": 2.0
+    }
+  ],
+  "missing_fields": [],
+  "empty_reason": null,
+  "attempts_used": 1,
+  "retrieved_at": "2026-11-27T15:59:10.275991+00:00",
+  "error": null
+}

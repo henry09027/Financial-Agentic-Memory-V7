@@ -1,0 +1,66 @@
+{
+  "status": "ok",
+  "records": [
+    {
+      "ticker": "APH",
+      "yahoo_symbol": "APH",
+      "cik": "0000820313",
+      "entity_name": "Amphenol",
+      "date": "2000-04-26",
+      "ratio": 2.0
+    },
+    {
+      "ticker": "APH",
+      "yahoo_symbol": "APH",
+      "cik": "0000820313",
+      "entity_name": "Amphenol",
+      "date": "2004-03-30",
+      "ratio": 2.0
+    },
+    {
+      "ticker": "APH",
+      "yahoo_symbol": "APH",
+      "cik": "0000820313",
+      "entity_name": "Amphenol",
+      "date": "2007-04-02",
+      "ratio": 2.0
+    },
+    {
+      "ticker": "APH",
+      "yahoo_symbol": "APH",
+      "cik": "0000820313",
+      "entity_name": "Amphenol",
+      "date": "2014-10-10",
+      "ratio": 2.0
+    },
+    {
+      "ticker": "APH",
+      "yahoo_symbol": "APH",
+      "cik": "0000820313",
+      "entity_name": "Amphenol",
+      "date": "2021-03-05",
+      "ratio": 2.0
+    },
+    {
+      "ticker": "APH",
+      "yahoo_symbol": "APH",
+      "cik": "0000820313",
+      "entity_name": "Amphenol",
+      "date": "2024-06-12",
+      "ratio": 2.0
+    },
+    {
+      "ticker": "APH",
+      "yahoo_symbol": "APH",
+      "cik": "0000820313",
+      "entity_name": "Amphenol",
+      "date": "2026-09-03",
+      "ratio": 2.0
+    }
+  ],
+  "missing_fields": [],
+  "empty_reason": null,
+  "attempts_used": 1,
+  "retrieved_at": "2026-11-27T15:56:57.127352+00:00",
+  "error": null
+}

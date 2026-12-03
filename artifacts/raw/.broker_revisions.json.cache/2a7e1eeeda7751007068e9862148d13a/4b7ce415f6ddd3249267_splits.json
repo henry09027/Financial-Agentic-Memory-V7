@@ -1,0 +1,74 @@
+{
+  "status": "ok",
+  "records": [
+    {
+      "ticker": "DIS",
+      "yahoo_symbol": "DIS",
+      "cik": "0001744489",
+      "entity_name": "Walt Disney Company (The)",
+      "date": "1962-12-18",
+      "ratio": 1.03
+    },
+    {
+      "ticker": "DIS",
+      "yahoo_symbol": "DIS",
+      "cik": "0001744489",
+      "entity_name": "Walt Disney Company (The)",
+      "date": "1967-11-16",
+      "ratio": 2.0
+    },
+    {
+      "ticker": "DIS",
+      "yahoo_symbol": "DIS",
+      "cik": "0001744489",
+      "entity_name": "Walt Disney Company (The)",
+      "date": "1971-03-01",
+      "ratio": 2.0
+    },
+    {
+      "ticker": "DIS",
+      "yahoo_symbol": "DIS",
+      "cik": "0001744489",
+      "entity_name": "Walt Disney Company (The)",
+      "date": "1973-01-16",
+      "ratio": 2.0
+    },
+    {
+      "ticker": "DIS",
+      "yahoo_symbol": "DIS",
+      "cik": "0001744489",
+      "entity_name": "Walt Disney Company (The)",
+      "date": "1986-03-06",
+      "ratio": 4.0
+    },
+    {
+      "ticker": "DIS",
+      "yahoo_symbol": "DIS",
+      "cik": "0001744489",
+      "entity_name": "Walt Disney Company (The)",
+      "date": "1992-05-18",
+      "ratio": 4.0
+    },
+    {
+      "ticker": "DIS",
+      "yahoo_symbol": "DIS",
+      "cik": "0001744489",
+      "entity_name": "Walt Disney Company (The)",
+      "date": "1998-07-10",
+      "ratio": 3.0
+    },
+    {
+      "ticker": "DIS",
+      "yahoo_symbol": "DIS",
+      "cik": "0001744489",
+      "entity_name": "Walt Disney Company (The)",
+      "date": "2007-06-13",
+      "ratio": 1.0136847440446022
+    }
+  ],
+  "missing_fields": [],
+  "empty_reason": null,
+  "attempts_used": 1,
+  "retrieved_at": "2026-11-27T16:03:03.109978+00:00",
+  "error": null
+}

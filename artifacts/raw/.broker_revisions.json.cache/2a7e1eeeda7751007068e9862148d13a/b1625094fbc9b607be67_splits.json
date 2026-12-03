@@ -1,0 +1,66 @@
+{
+  "status": "ok",
+  "records": [
+    {
+      "ticker": "ABT",
+      "yahoo_symbol": "ABT",
+      "cik": "0000001800",
+      "entity_name": "Abbott Laboratories",
+      "date": "1981-06-01",
+      "ratio": 2.0
+    },
+    {
+      "ticker": "ABT",
+      "yahoo_symbol": "ABT",
+      "cik": "0000001800",
+      "entity_name": "Abbott Laboratories",
+      "date": "1986-06-02",
+      "ratio": 2.0
+    },
+    {
+      "ticker": "ABT",
+      "yahoo_symbol": "ABT",
+      "cik": "0000001800",
+      "entity_name": "Abbott Laboratories",
+      "date": "1990-06-01",
+      "ratio": 2.0
+    },
+    {
+      "ticker": "ABT",
+      "yahoo_symbol": "ABT",
+      "cik": "0000001800",
+      "entity_name": "Abbott Laboratories",
+      "date": "1992-06-01",
+      "ratio": 2.0
+    },
+    {
+      "ticker": "ABT",
+      "yahoo_symbol": "ABT",
+      "cik": "0000001800",
+      "entity_name": "Abbott Laboratories",
+      "date": "1998-06-01",
+      "ratio": 2.0
+    },
+    {
+      "ticker": "ABT",
+      "yahoo_symbol": "ABT",
+      "cik": "0000001800",
+      "entity_name": "Abbott Laboratories",
+      "date": "2004-05-03",
+      "ratio": 1.0688328345446771
+    },
+    {
+      "ticker": "ABT",
+      "yahoo_symbol": "ABT",
+      "cik": "0000001800",
+      "entity_name": "Abbott Laboratories",
+      "date": "2013-01-02",
+      "ratio": 2.084201750729471
+    }
+  ],
+  "missing_fields": [],
+  "empty_reason": null,
+  "attempts_used": 1,
+  "retrieved_at": "2026-11-27T15:54:29.505377+00:00",
+  "error": null
+}

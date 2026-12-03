@@ -1,0 +1,50 @@
+{
+  "status": "ok",
+  "records": [
+    {
+      "ticker": "TFC",
+      "yahoo_symbol": "TFC",
+      "cik": "0000092230",
+      "entity_name": "Truist Financial",
+      "date": "1983-07-01",
+      "ratio": 1.25
+    },
+    {
+      "ticker": "TFC",
+      "yahoo_symbol": "TFC",
+      "cik": "0000092230",
+      "entity_name": "Truist Financial",
+      "date": "1985-04-29",
+      "ratio": 2.0
+    },
+    {
+      "ticker": "TFC",
+      "yahoo_symbol": "TFC",
+      "cik": "0000092230",
+      "entity_name": "Truist Financial",
+      "date": "1987-06-23",
+      "ratio": 1.5
+    },
+    {
+      "ticker": "TFC",
+      "yahoo_symbol": "TFC",
+      "cik": "0000092230",
+      "entity_name": "Truist Financial",
+      "date": "1989-07-03",
+      "ratio": 1.5
+    },
+    {
+      "ticker": "TFC",
+      "yahoo_symbol": "TFC",
+      "cik": "0000092230",
+      "entity_name": "Truist Financial",
+      "date": "1998-08-04",
+      "ratio": 2.0
+    }
+  ],
+  "missing_fields": [],
+  "empty_reason": null,
+  "attempts_used": 1,
+  "retrieved_at": "2026-11-27T16:23:29.359458+00:00",
+  "error": null
+}

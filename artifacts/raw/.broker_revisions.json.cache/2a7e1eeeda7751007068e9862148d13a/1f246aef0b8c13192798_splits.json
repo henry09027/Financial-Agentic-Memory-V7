@@ -1,0 +1,18 @@
+{
+  "status": "ok",
+  "records": [
+    {
+      "ticker": "ICE",
+      "yahoo_symbol": "ICE",
+      "cik": "0001571949",
+      "entity_name": "Intercontinental Exchange",
+      "date": "2016-11-04",
+      "ratio": 5.0
+    }
+  ],
+  "missing_fields": [],
+  "empty_reason": null,
+  "attempts_used": 1,
+  "retrieved_at": "2026-11-27T16:10:20.111662+00:00",
+  "error": null
+}

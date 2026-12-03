@@ -1,0 +1,90 @@
+{
+  "status": "ok",
+  "records": [
+    {
+      "ticker": "WRB",
+      "yahoo_symbol": "WRB",
+      "cik": "0000011544",
+      "entity_name": "W. R. Berkley Corporation",
+      "date": "1986-06-19",
+      "ratio": 1.5
+    },
+    {
+      "ticker": "WRB",
+      "yahoo_symbol": "WRB",
+      "cik": "0000011544",
+      "entity_name": "W. R. Berkley Corporation",
+      "date": "1991-05-06",
+      "ratio": 1.5
+    },
+    {
+      "ticker": "WRB",
+      "yahoo_symbol": "WRB",
+      "cik": "0000011544",
+      "entity_name": "W. R. Berkley Corporation",
+      "date": "1997-09-19",
+      "ratio": 1.5
+    },
+    {
+      "ticker": "WRB",
+      "yahoo_symbol": "WRB",
+      "cik": "0000011544",
+      "entity_name": "W. R. Berkley Corporation",
+      "date": "2002-07-03",
+      "ratio": 1.5
+    },
+    {
+      "ticker": "WRB",
+      "yahoo_symbol": "WRB",
+      "cik": "0000011544",
+      "entity_name": "W. R. Berkley Corporation",
+      "date": "2003-08-28",
+      "ratio": 1.5
+    },
+    {
+      "ticker": "WRB",
+      "yahoo_symbol": "WRB",
+      "cik": "0000011544",
+      "entity_name": "W. R. Berkley Corporation",
+      "date": "2005-04-11",
+      "ratio": 1.5
+    },
+    {
+      "ticker": "WRB",
+      "yahoo_symbol": "WRB",
+      "cik": "0000011544",
+      "entity_name": "W. R. Berkley Corporation",
+      "date": "2006-04-05",
+      "ratio": 1.5
+    },
+    {
+      "ticker": "WRB",
+      "yahoo_symbol": "WRB",
+      "cik": "0000011544",
+      "entity_name": "W. R. Berkley Corporation",
+      "date": "2019-04-03",
+      "ratio": 1.5
+    },
+    {
+      "ticker": "WRB",
+      "yahoo_symbol": "WRB",
+      "cik": "0000011544",
+      "entity_name": "W. R. Berkley Corporation",
+      "date": "2022-03-24",
+      "ratio": 1.5
+    },
+    {
+      "ticker": "WRB",
+      "yahoo_symbol": "WRB",
+      "cik": "0000011544",
+      "entity_name": "W. R. Berkley Corporation",
+      "date": "2024-07-11",
+      "ratio": 1.5
+    }
+  ],
+  "missing_fields": [],
+  "empty_reason": null,
+  "attempts_used": 1,
+  "retrieved_at": "2026-11-27T16:27:45.633810+00:00",
+  "error": null
+}

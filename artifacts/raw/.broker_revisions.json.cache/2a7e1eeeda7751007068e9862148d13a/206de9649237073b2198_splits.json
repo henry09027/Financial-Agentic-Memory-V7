@@ -1,0 +1,18 @@
+{
+  "status": "ok",
+  "records": [
+    {
+      "ticker": "GRMN",
+      "yahoo_symbol": "GRMN",
+      "cik": "0001121788",
+      "entity_name": "Garmin",
+      "date": "2006-08-16",
+      "ratio": 2.0
+    }
+  ],
+  "missing_fields": [],
+  "empty_reason": null,
+  "attempts_used": 1,
+  "retrieved_at": "2026-11-27T16:09:10.267303+00:00",
+  "error": null
+}

@@ -1,0 +1,58 @@
+{
+  "status": "ok",
+  "records": [
+    {
+      "ticker": "SBUX",
+      "yahoo_symbol": "SBUX",
+      "cik": "0000829224",
+      "entity_name": "Starbucks",
+      "date": "1993-09-30",
+      "ratio": 2.0
+    },
+    {
+      "ticker": "SBUX",
+      "yahoo_symbol": "SBUX",
+      "cik": "0000829224",
+      "entity_name": "Starbucks",
+      "date": "1995-12-04",
+      "ratio": 2.0
+    },
+    {
+      "ticker": "SBUX",
+      "yahoo_symbol": "SBUX",
+      "cik": "0000829224",
+      "entity_name": "Starbucks",
+      "date": "1999-03-22",
+      "ratio": 2.0
+    },
+    {
+      "ticker": "SBUX",
+      "yahoo_symbol": "SBUX",
+      "cik": "0000829224",
+      "entity_name": "Starbucks",
+      "date": "2001-04-30",
+      "ratio": 2.0
+    },
+    {
+      "ticker": "SBUX",
+      "yahoo_symbol": "SBUX",
+      "cik": "0000829224",
+      "entity_name": "Starbucks",
+      "date": "2005-10-24",
+      "ratio": 2.0
+    },
+    {
+      "ticker": "SBUX",
+      "yahoo_symbol": "SBUX",
+      "cik": "0000829224",
+      "entity_name": "Starbucks",
+      "date": "2015-04-09",
+      "ratio": 2.0
+    }
+  ],
+  "missing_fields": [],
+  "empty_reason": null,
+  "attempts_used": 1,
+  "retrieved_at": "2026-11-27T16:21:17.511150+00:00",
+  "error": null
+}

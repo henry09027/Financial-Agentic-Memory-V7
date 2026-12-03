@@ -1,0 +1,50 @@
+{
+  "status": "ok",
+  "records": [
+    {
+      "ticker": "NTRS",
+      "yahoo_symbol": "NTRS",
+      "cik": "0000073124",
+      "entity_name": "Northern Trust",
+      "date": "1986-05-01",
+      "ratio": 3.0
+    },
+    {
+      "ticker": "NTRS",
+      "yahoo_symbol": "NTRS",
+      "cik": "0000073124",
+      "entity_name": "Northern Trust",
+      "date": "1990-05-01",
+      "ratio": 2.0
+    },
+    {
+      "ticker": "NTRS",
+      "yahoo_symbol": "NTRS",
+      "cik": "0000073124",
+      "entity_name": "Northern Trust",
+      "date": "1992-12-10",
+      "ratio": 1.5
+    },
+    {
+      "ticker": "NTRS",
+      "yahoo_symbol": "NTRS",
+      "cik": "0000073124",
+      "entity_name": "Northern Trust",
+      "date": "1996-12-10",
+      "ratio": 2.0
+    },
+    {
+      "ticker": "NTRS",
+      "yahoo_symbol": "NTRS",
+      "cik": "0000073124",
+      "entity_name": "Northern Trust",
+      "date": "1999-12-10",
+      "ratio": 2.0
+    }
+  ],
+  "missing_fields": [],
+  "empty_reason": null,
+  "attempts_used": 1,
+  "retrieved_at": "2026-11-27T16:16:28.720101+00:00",
+  "error": null
+}

@@ -1,0 +1,50 @@
+{
+  "status": "ok",
+  "records": [
+    {
+      "ticker": "UNH",
+      "yahoo_symbol": "UNH",
+      "cik": "0000731766",
+      "entity_name": "UnitedHealth Group",
+      "date": "1992-09-16",
+      "ratio": 2.0
+    },
+    {
+      "ticker": "UNH",
+      "yahoo_symbol": "UNH",
+      "cik": "0000731766",
+      "entity_name": "UnitedHealth Group",
+      "date": "1994-03-11",
+      "ratio": 2.0
+    },
+    {
+      "ticker": "UNH",
+      "yahoo_symbol": "UNH",
+      "cik": "0000731766",
+      "entity_name": "UnitedHealth Group",
+      "date": "2000-12-26",
+      "ratio": 2.0
+    },
+    {
+      "ticker": "UNH",
+      "yahoo_symbol": "UNH",
+      "cik": "0000731766",
+      "entity_name": "UnitedHealth Group",
+      "date": "2003-06-19",
+      "ratio": 2.0
+    },
+    {
+      "ticker": "UNH",
+      "yahoo_symbol": "UNH",
+      "cik": "0000731766",
+      "entity_name": "UnitedHealth Group",
+      "date": "2005-05-31",
+      "ratio": 2.0
+    }
+  ],
+  "missing_fields": [],
+  "empty_reason": null,
+  "attempts_used": 1,
+  "retrieved_at": "2026-11-27T16:25:35.231895+00:00",
+  "error": null
+}

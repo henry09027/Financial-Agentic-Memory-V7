@@ -1,0 +1,58 @@
+{
+  "status": "ok",
+  "records": [
+    {
+      "ticker": "CTAS",
+      "yahoo_symbol": "CTAS",
+      "cik": "0000723254",
+      "entity_name": "Cintas",
+      "date": "1987-04-03",
+      "ratio": 2.0
+    },
+    {
+      "ticker": "CTAS",
+      "yahoo_symbol": "CTAS",
+      "cik": "0000723254",
+      "entity_name": "Cintas",
+      "date": "1991-04-03",
+      "ratio": 1.5
+    },
+    {
+      "ticker": "CTAS",
+      "yahoo_symbol": "CTAS",
+      "cik": "0000723254",
+      "entity_name": "Cintas",
+      "date": "1992-04-03",
+      "ratio": 2.0
+    },
+    {
+      "ticker": "CTAS",
+      "yahoo_symbol": "CTAS",
+      "cik": "0000723254",
+      "entity_name": "Cintas",
+      "date": "1997-11-19",
+      "ratio": 2.0
+    },
+    {
+      "ticker": "CTAS",
+      "yahoo_symbol": "CTAS",
+      "cik": "0000723254",
+      "entity_name": "Cintas",
+      "date": "2000-03-08",
+      "ratio": 1.5
+    },
+    {
+      "ticker": "CTAS",
+      "yahoo_symbol": "CTAS",
+      "cik": "0000723254",
+      "entity_name": "Cintas",
+      "date": "2024-09-12",
+      "ratio": 4.0
+    }
+  ],
+  "missing_fields": [],
+  "empty_reason": null,
+  "attempts_used": 1,
+  "retrieved_at": "2026-11-27T16:02:05.517020+00:00",
+  "error": null
+}

@@ -1,0 +1,42 @@
+{
+  "status": "ok",
+  "records": [
+    {
+      "ticker": "VTRS",
+      "yahoo_symbol": "VTRS",
+      "cik": "0001792044",
+      "entity_name": "Viatris",
+      "date": "1992-08-03",
+      "ratio": 2.0
+    },
+    {
+      "ticker": "VTRS",
+      "yahoo_symbol": "VTRS",
+      "cik": "0001792044",
+      "entity_name": "Viatris",
+      "date": "1995-08-16",
+      "ratio": 1.5
+    },
+    {
+      "ticker": "VTRS",
+      "yahoo_symbol": "VTRS",
+      "cik": "0001792044",
+      "entity_name": "Viatris",
+      "date": "2003-01-28",
+      "ratio": 1.5
+    },
+    {
+      "ticker": "VTRS",
+      "yahoo_symbol": "VTRS",
+      "cik": "0001792044",
+      "entity_name": "Viatris",
+      "date": "2003-10-09",
+      "ratio": 1.5
+    }
+  ],
+  "missing_fields": [],
+  "empty_reason": null,
+  "attempts_used": 1,
+  "retrieved_at": "2026-11-27T16:26:51.852589+00:00",
+  "error": null
+}

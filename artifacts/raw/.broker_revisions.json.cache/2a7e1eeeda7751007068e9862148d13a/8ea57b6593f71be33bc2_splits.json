@@ -1,0 +1,74 @@
+{
+  "status": "ok",
+  "records": [
+    {
+      "ticker": "BBY",
+      "yahoo_symbol": "BBY",
+      "cik": "0000764478",
+      "entity_name": "Best Buy",
+      "date": "1986-04-01",
+      "ratio": 2.0
+    },
+    {
+      "ticker": "BBY",
+      "yahoo_symbol": "BBY",
+      "cik": "0000764478",
+      "entity_name": "Best Buy",
+      "date": "1987-02-23",
+      "ratio": 1.5
+    },
+    {
+      "ticker": "BBY",
+      "yahoo_symbol": "BBY",
+      "cik": "0000764478",
+      "entity_name": "Best Buy",
+      "date": "1993-09-02",
+      "ratio": 1.5
+    },
+    {
+      "ticker": "BBY",
+      "yahoo_symbol": "BBY",
+      "cik": "0000764478",
+      "entity_name": "Best Buy",
+      "date": "1994-04-29",
+      "ratio": 2.0
+    },
+    {
+      "ticker": "BBY",
+      "yahoo_symbol": "BBY",
+      "cik": "0000764478",
+      "entity_name": "Best Buy",
+      "date": "1998-05-27",
+      "ratio": 2.0
+    },
+    {
+      "ticker": "BBY",
+      "yahoo_symbol": "BBY",
+      "cik": "0000764478",
+      "entity_name": "Best Buy",
+      "date": "1999-03-19",
+      "ratio": 2.0
+    },
+    {
+      "ticker": "BBY",
+      "yahoo_symbol": "BBY",
+      "cik": "0000764478",
+      "entity_name": "Best Buy",
+      "date": "2002-05-13",
+      "ratio": 1.5
+    },
+    {
+      "ticker": "BBY",
+      "yahoo_symbol": "BBY",
+      "cik": "0000764478",
+      "entity_name": "Best Buy",
+      "date": "2005-08-04",
+      "ratio": 1.5
+    }
+  ],
+  "missing_fields": [],
+  "empty_reason": null,
+  "attempts_used": 1,
+  "retrieved_at": "2026-11-27T15:57:38.795029+00:00",
+  "error": null
+}

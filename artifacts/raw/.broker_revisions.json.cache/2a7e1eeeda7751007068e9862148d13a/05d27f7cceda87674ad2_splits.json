@@ -1,0 +1,18 @@
+{
+  "status": "ok",
+  "records": [
+    {
+      "ticker": "MOS",
+      "yahoo_symbol": "MOS",
+      "cik": "0001285785",
+      "entity_name": "Mosaic Company (The)",
+      "date": "1995-12-01",
+      "ratio": 2.0
+    }
+  ],
+  "missing_fields": [],
+  "empty_reason": null,
+  "attempts_used": 1,
+  "retrieved_at": "2026-11-27T16:14:36.395252+00:00",
+  "error": null
+}

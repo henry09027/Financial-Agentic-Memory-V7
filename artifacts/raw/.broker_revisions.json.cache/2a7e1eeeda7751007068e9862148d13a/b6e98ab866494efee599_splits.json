@@ -1,0 +1,90 @@
+{
+  "status": "ok",
+  "records": [
+    {
+      "ticker": "BEN",
+      "yahoo_symbol": "BEN",
+      "cik": "0000038777",
+      "entity_name": "Franklin Resources",
+      "date": "1984-04-13",
+      "ratio": 1.25
+    },
+    {
+      "ticker": "BEN",
+      "yahoo_symbol": "BEN",
+      "cik": "0000038777",
+      "entity_name": "Franklin Resources",
+      "date": "1985-04-02",
+      "ratio": 2.0
+    },
+    {
+      "ticker": "BEN",
+      "yahoo_symbol": "BEN",
+      "cik": "0000038777",
+      "entity_name": "Franklin Resources",
+      "date": "1986-01-23",
+      "ratio": 2.0
+    },
+    {
+      "ticker": "BEN",
+      "yahoo_symbol": "BEN",
+      "cik": "0000038777",
+      "entity_name": "Franklin Resources",
+      "date": "1986-10-27",
+      "ratio": 1.5
+    },
+    {
+      "ticker": "BEN",
+      "yahoo_symbol": "BEN",
+      "cik": "0000038777",
+      "entity_name": "Franklin Resources",
+      "date": "1987-07-15",
+      "ratio": 1.25
+    },
+    {
+      "ticker": "BEN",
+      "yahoo_symbol": "BEN",
+      "cik": "0000038777",
+      "entity_name": "Franklin Resources",
+      "date": "1990-01-16",
+      "ratio": 1.5
+    },
+    {
+      "ticker": "BEN",
+      "yahoo_symbol": "BEN",
+      "cik": "0000038777",
+      "entity_name": "Franklin Resources",
+      "date": "1992-04-15",
+      "ratio": 2.0
+    },
+    {
+      "ticker": "BEN",
+      "yahoo_symbol": "BEN",
+      "cik": "0000038777",
+      "entity_name": "Franklin Resources",
+      "date": "1997-01-15",
+      "ratio": 1.5
+    },
+    {
+      "ticker": "BEN",
+      "yahoo_symbol": "BEN",
+      "cik": "0000038777",
+      "entity_name": "Franklin Resources",
+      "date": "1998-01-16",
+      "ratio": 2.0
+    },
+    {
+      "ticker": "BEN",
+      "yahoo_symbol": "BEN",
+      "cik": "0000038777",
+      "entity_name": "Franklin Resources",
+      "date": "2013-07-26",
+      "ratio": 3.0
+    }
+  ],
+  "missing_fields": [],
+  "empty_reason": null,
+  "attempts_used": 1,
+  "retrieved_at": "2026-11-27T15:57:47.037822+00:00",
+  "error": null
+}

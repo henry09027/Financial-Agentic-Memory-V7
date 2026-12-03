@@ -1,0 +1,26 @@
+{
+  "status": "ok",
+  "records": [
+    {
+      "ticker": "LNT",
+      "yahoo_symbol": "LNT",
+      "cik": "0000352541",
+      "entity_name": "Alliant Energy",
+      "date": "1988-09-26",
+      "ratio": 2.0
+    },
+    {
+      "ticker": "LNT",
+      "yahoo_symbol": "LNT",
+      "cik": "0000352541",
+      "entity_name": "Alliant Energy",
+      "date": "2016-05-20",
+      "ratio": 2.0
+    }
+  ],
+  "missing_fields": [],
+  "empty_reason": null,
+  "attempts_used": 1,
+  "retrieved_at": "2026-11-27T16:13:04.715528+00:00",
+  "error": null
+}

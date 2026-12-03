@@ -1,0 +1,26 @@
+{
+  "status": "ok",
+  "records": [
+    {
+      "ticker": "BSX",
+      "yahoo_symbol": "BSX",
+      "cik": "0000885725",
+      "entity_name": "Boston Scientific",
+      "date": "1998-12-01",
+      "ratio": 2.0
+    },
+    {
+      "ticker": "BSX",
+      "yahoo_symbol": "BSX",
+      "cik": "0000885725",
+      "entity_name": "Boston Scientific",
+      "date": "2003-11-06",
+      "ratio": 2.0
+    }
+  ],
+  "missing_fields": [],
+  "empty_reason": null,
+  "attempts_used": 1,
+  "retrieved_at": "2026-11-27T15:58:40.850819+00:00",
+  "error": null
+}

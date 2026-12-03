@@ -1,0 +1,74 @@
+{
+  "status": "ok",
+  "records": [
+    {
+      "ticker": "CHD",
+      "yahoo_symbol": "CHD",
+      "cik": "0000313927",
+      "entity_name": "Church & Dwight",
+      "date": "1981-06-22",
+      "ratio": 3.0
+    },
+    {
+      "ticker": "CHD",
+      "yahoo_symbol": "CHD",
+      "cik": "0000313927",
+      "entity_name": "Church & Dwight",
+      "date": "1983-06-09",
+      "ratio": 1.5
+    },
+    {
+      "ticker": "CHD",
+      "yahoo_symbol": "CHD",
+      "cik": "0000313927",
+      "entity_name": "Church & Dwight",
+      "date": "1984-09-04",
+      "ratio": 1.5
+    },
+    {
+      "ticker": "CHD",
+      "yahoo_symbol": "CHD",
+      "cik": "0000313927",
+      "entity_name": "Church & Dwight",
+      "date": "1986-03-06",
+      "ratio": 2.0
+    },
+    {
+      "ticker": "CHD",
+      "yahoo_symbol": "CHD",
+      "cik": "0000313927",
+      "entity_name": "Church & Dwight",
+      "date": "1999-09-02",
+      "ratio": 2.0
+    },
+    {
+      "ticker": "CHD",
+      "yahoo_symbol": "CHD",
+      "cik": "0000313927",
+      "entity_name": "Church & Dwight",
+      "date": "2004-09-02",
+      "ratio": 1.5
+    },
+    {
+      "ticker": "CHD",
+      "yahoo_symbol": "CHD",
+      "cik": "0000313927",
+      "entity_name": "Church & Dwight",
+      "date": "2011-06-02",
+      "ratio": 2.0
+    },
+    {
+      "ticker": "CHD",
+      "yahoo_symbol": "CHD",
+      "cik": "0000313927",
+      "entity_name": "Church & Dwight",
+      "date": "2016-09-02",
+      "ratio": 2.0
+    }
+  ],
+  "missing_fields": [],
+  "empty_reason": null,
+  "attempts_used": 1,
+  "retrieved_at": "2026-11-27T15:59:56.010718+00:00",
+  "error": null
+}

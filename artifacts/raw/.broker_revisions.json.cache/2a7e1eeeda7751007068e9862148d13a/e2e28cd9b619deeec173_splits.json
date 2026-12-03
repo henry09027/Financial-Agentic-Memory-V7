@@ -1,0 +1,50 @@
+{
+  "status": "ok",
+  "records": [
+    {
+      "ticker": "CVX",
+      "yahoo_symbol": "CVX",
+      "cik": "0000093410",
+      "entity_name": "Chevron Corporation",
+      "date": "1962-12-17",
+      "ratio": 1.05
+    },
+    {
+      "ticker": "CVX",
+      "yahoo_symbol": "CVX",
+      "cik": "0000093410",
+      "entity_name": "Chevron Corporation",
+      "date": "1973-12-11",
+      "ratio": 2.0
+    },
+    {
+      "ticker": "CVX",
+      "yahoo_symbol": "CVX",
+      "cik": "0000093410",
+      "entity_name": "Chevron Corporation",
+      "date": "1981-03-11",
+      "ratio": 2.0
+    },
+    {
+      "ticker": "CVX",
+      "yahoo_symbol": "CVX",
+      "cik": "0000093410",
+      "entity_name": "Chevron Corporation",
+      "date": "1994-06-13",
+      "ratio": 2.0
+    },
+    {
+      "ticker": "CVX",
+      "yahoo_symbol": "CVX",
+      "cik": "0000093410",
+      "entity_name": "Chevron Corporation",
+      "date": "2004-09-13",
+      "ratio": 2.0
+    }
+  ],
+  "missing_fields": [],
+  "empty_reason": null,
+  "attempts_used": 1,
+  "retrieved_at": "2026-11-27T16:02:21.850145+00:00",
+  "error": null
+}

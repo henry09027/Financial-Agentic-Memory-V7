@@ -1,0 +1,18 @@
+{
+  "status": "ok",
+  "records": [
+    {
+      "ticker": "PWR",
+      "yahoo_symbol": "PWR",
+      "cik": "0001050915",
+      "entity_name": "Quanta Services",
+      "date": "2000-04-10",
+      "ratio": 1.5
+    }
+  ],
+  "missing_fields": [],
+  "empty_reason": null,
+  "attempts_used": 1,
+  "retrieved_at": "2026-11-27T16:19:48.800162+00:00",
+  "error": null
+}

@@ -1,0 +1,90 @@
+{
+  "status": "ok",
+  "records": [
+    {
+      "ticker": "FITB",
+      "yahoo_symbol": "FITB",
+      "cik": "0000035527",
+      "entity_name": "Fifth Third Bancorp",
+      "date": "1983-03-28",
+      "ratio": 2.0
+    },
+    {
+      "ticker": "FITB",
+      "yahoo_symbol": "FITB",
+      "cik": "0000035527",
+      "entity_name": "Fifth Third Bancorp",
+      "date": "1985-04-01",
+      "ratio": 1.5
+    },
+    {
+      "ticker": "FITB",
+      "yahoo_symbol": "FITB",
+      "cik": "0000035527",
+      "entity_name": "Fifth Third Bancorp",
+      "date": "1986-04-28",
+      "ratio": 1.5
+    },
+    {
+      "ticker": "FITB",
+      "yahoo_symbol": "FITB",
+      "cik": "0000035527",
+      "entity_name": "Fifth Third Bancorp",
+      "date": "1987-10-16",
+      "ratio": 1.5
+    },
+    {
+      "ticker": "FITB",
+      "yahoo_symbol": "FITB",
+      "cik": "0000035527",
+      "entity_name": "Fifth Third Bancorp",
+      "date": "1990-01-16",
+      "ratio": 1.5
+    },
+    {
+      "ticker": "FITB",
+      "yahoo_symbol": "FITB",
+      "cik": "0000035527",
+      "entity_name": "Fifth Third Bancorp",
+      "date": "1992-04-16",
+      "ratio": 1.5
+    },
+    {
+      "ticker": "FITB",
+      "yahoo_symbol": "FITB",
+      "cik": "0000035527",
+      "entity_name": "Fifth Third Bancorp",
+      "date": "1996-01-16",
+      "ratio": 1.5
+    },
+    {
+      "ticker": "FITB",
+      "yahoo_symbol": "FITB",
+      "cik": "0000035527",
+      "entity_name": "Fifth Third Bancorp",
+      "date": "1997-07-16",
+      "ratio": 1.5
+    },
+    {
+      "ticker": "FITB",
+      "yahoo_symbol": "FITB",
+      "cik": "0000035527",
+      "entity_name": "Fifth Third Bancorp",
+      "date": "1998-04-16",
+      "ratio": 1.5
+    },
+    {
+      "ticker": "FITB",
+      "yahoo_symbol": "FITB",
+      "cik": "0000035527",
+      "entity_name": "Fifth Third Bancorp",
+      "date": "2000-07-17",
+      "ratio": 1.5
+    }
+  ],
+  "missing_fields": [],
+  "empty_reason": null,
+  "attempts_used": 1,
+  "retrieved_at": "2026-11-27T16:07:30.884597+00:00",
+  "error": null
+}

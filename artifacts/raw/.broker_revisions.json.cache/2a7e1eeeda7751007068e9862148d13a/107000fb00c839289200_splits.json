@@ -1,0 +1,98 @@
+{
+  "status": "ok",
+  "records": [
+    {
+      "ticker": "HON",
+      "yahoo_symbol": "HON",
+      "cik": "0000773840",
+      "entity_name": "Honeywell Technologies",
+      "date": "1965-02-04",
+      "ratio": 1.02
+    },
+    {
+      "ticker": "HON",
+      "yahoo_symbol": "HON",
+      "cik": "0000773840",
+      "entity_name": "Honeywell Technologies",
+      "date": "1966-02-03",
+      "ratio": 1.02
+    },
+    {
+      "ticker": "HON",
+      "yahoo_symbol": "HON",
+      "cik": "0000773840",
+      "entity_name": "Honeywell Technologies",
+      "date": "1967-02-03",
+      "ratio": 1.02
+    },
+    {
+      "ticker": "HON",
+      "yahoo_symbol": "HON",
+      "cik": "0000773840",
+      "entity_name": "Honeywell Technologies",
+      "date": "1984-05-30",
+      "ratio": 1.5
+    },
+    {
+      "ticker": "HON",
+      "yahoo_symbol": "HON",
+      "cik": "0000773840",
+      "entity_name": "Honeywell Technologies",
+      "date": "1994-03-15",
+      "ratio": 2.0
+    },
+    {
+      "ticker": "HON",
+      "yahoo_symbol": "HON",
+      "cik": "0000773840",
+      "entity_name": "Honeywell Technologies",
+      "date": "1997-09-16",
+      "ratio": 2.0
+    },
+    {
+      "ticker": "HON",
+      "yahoo_symbol": "HON",
+      "cik": "0000773840",
+      "entity_name": "Honeywell Technologies",
+      "date": "2016-10-03",
+      "ratio": 1.0053282396702523
+    },
+    {
+      "ticker": "HON",
+      "yahoo_symbol": "HON",
+      "cik": "0000773840",
+      "entity_name": "Honeywell Technologies",
+      "date": "2018-10-01",
+      "ratio": 1.011
+    },
+    {
+      "ticker": "HON",
+      "yahoo_symbol": "HON",
+      "cik": "0000773840",
+      "entity_name": "Honeywell Technologies",
+      "date": "2018-10-29",
+      "ratio": 1.032
+    },
+    {
+      "ticker": "HON",
+      "yahoo_symbol": "HON",
+      "cik": "0000773840",
+      "entity_name": "Honeywell Technologies",
+      "date": "2025-10-30",
+      "ratio": 1.061
+    },
+    {
+      "ticker": "HON",
+      "yahoo_symbol": "HON",
+      "cik": "0000773840",
+      "entity_name": "Honeywell Technologies",
+      "date": "2026-06-29",
+      "ratio": 0.9535
+    }
+  ],
+  "missing_fields": [],
+  "empty_reason": null,
+  "attempts_used": 1,
+  "retrieved_at": "2026-11-27T16:09:35.953797+00:00",
+  "error": null
+}

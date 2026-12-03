@@ -1,0 +1,50 @@
+{
+  "status": "ok",
+  "records": [
+    {
+      "ticker": "RF",
+      "yahoo_symbol": "RF",
+      "cik": "0001281761",
+      "entity_name": "Regions Financial Corporation",
+      "date": "1984-06-04",
+      "ratio": 2.0
+    },
+    {
+      "ticker": "RF",
+      "yahoo_symbol": "RF",
+      "cik": "0001281761",
+      "entity_name": "Regions Financial Corporation",
+      "date": "1986-06-02",
+      "ratio": 2.0
+    },
+    {
+      "ticker": "RF",
+      "yahoo_symbol": "RF",
+      "cik": "0001281761",
+      "entity_name": "Regions Financial Corporation",
+      "date": "1993-03-01",
+      "ratio": 1.1
+    },
+    {
+      "ticker": "RF",
+      "yahoo_symbol": "RF",
+      "cik": "0001281761",
+      "entity_name": "Regions Financial Corporation",
+      "date": "1997-06-16",
+      "ratio": 2.0
+    },
+    {
+      "ticker": "RF",
+      "yahoo_symbol": "RF",
+      "cik": "0001281761",
+      "entity_name": "Regions Financial Corporation",
+      "date": "2004-07-01",
+      "ratio": 1.2346
+    }
+  ],
+  "missing_fields": [],
+  "empty_reason": null,
+  "attempts_used": 1,
+  "retrieved_at": "2026-11-27T16:20:20.450179+00:00",
+  "error": null
+}

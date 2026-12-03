@@ -1,0 +1,66 @@
+{
+  "status": "ok",
+  "records": [
+    {
+      "ticker": "CPRT",
+      "yahoo_symbol": "CPRT",
+      "cik": "0000900075",
+      "entity_name": "Copart",
+      "date": "1999-01-29",
+      "ratio": 2.0
+    },
+    {
+      "ticker": "CPRT",
+      "yahoo_symbol": "CPRT",
+      "cik": "0000900075",
+      "entity_name": "Copart",
+      "date": "2000-01-25",
+      "ratio": 2.0
+    },
+    {
+      "ticker": "CPRT",
+      "yahoo_symbol": "CPRT",
+      "cik": "0000900075",
+      "entity_name": "Copart",
+      "date": "2002-01-22",
+      "ratio": 1.5
+    },
+    {
+      "ticker": "CPRT",
+      "yahoo_symbol": "CPRT",
+      "cik": "0000900075",
+      "entity_name": "Copart",
+      "date": "2012-03-29",
+      "ratio": 2.0
+    },
+    {
+      "ticker": "CPRT",
+      "yahoo_symbol": "CPRT",
+      "cik": "0000900075",
+      "entity_name": "Copart",
+      "date": "2017-04-11",
+      "ratio": 2.0
+    },
+    {
+      "ticker": "CPRT",
+      "yahoo_symbol": "CPRT",
+      "cik": "0000900075",
+      "entity_name": "Copart",
+      "date": "2022-11-04",
+      "ratio": 2.0
+    },
+    {
+      "ticker": "CPRT",
+      "yahoo_symbol": "CPRT",
+      "cik": "0000900075",
+      "entity_name": "Copart",
+      "date": "2023-08-22",
+      "ratio": 2.0
+    }
+  ],
+  "missing_fields": [],
+  "empty_reason": null,
+  "attempts_used": 1,
+  "retrieved_at": "2026-11-27T16:01:23.492789+00:00",
+  "error": null
+}

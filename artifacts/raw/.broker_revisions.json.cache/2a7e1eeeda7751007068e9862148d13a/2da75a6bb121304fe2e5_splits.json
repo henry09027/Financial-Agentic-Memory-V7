@@ -1,0 +1,26 @@
+{
+  "status": "ok",
+  "records": [
+    {
+      "ticker": "STLD",
+      "yahoo_symbol": "STLD",
+      "cik": "0001022671",
+      "entity_name": "Steel Dynamics",
+      "date": "2006-11-21",
+      "ratio": 2.0
+    },
+    {
+      "ticker": "STLD",
+      "yahoo_symbol": "STLD",
+      "cik": "0001022671",
+      "entity_name": "Steel Dynamics",
+      "date": "2008-03-31",
+      "ratio": 2.0
+    }
+  ],
+  "missing_fields": [],
+  "empty_reason": null,
+  "attempts_used": 1,
+  "retrieved_at": "2026-11-27T16:22:19.157242+00:00",
+  "error": null
+}

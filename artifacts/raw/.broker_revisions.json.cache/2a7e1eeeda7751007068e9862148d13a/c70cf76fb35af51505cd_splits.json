@@ -1,0 +1,18 @@
+{
+  "status": "ok",
+  "records": [
+    {
+      "ticker": "WELL",
+      "yahoo_symbol": "WELL",
+      "cik": "0000766704",
+      "entity_name": "Welltower",
+      "date": "1985-09-04",
+      "ratio": 1.5
+    }
+  ],
+  "missing_fields": [],
+  "empty_reason": null,
+  "attempts_used": 1,
+  "retrieved_at": "2026-11-27T16:27:11.065850+00:00",
+  "error": null
+}

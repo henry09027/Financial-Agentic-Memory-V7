@@ -1,0 +1,50 @@
+{
+  "status": "ok",
+  "records": [
+    {
+      "ticker": "KR",
+      "yahoo_symbol": "KR",
+      "cik": "0000056873",
+      "entity_name": "Kroger",
+      "date": "1979-05-29",
+      "ratio": 2.0
+    },
+    {
+      "ticker": "KR",
+      "yahoo_symbol": "KR",
+      "cik": "0000056873",
+      "entity_name": "Kroger",
+      "date": "1986-10-01",
+      "ratio": 2.0
+    },
+    {
+      "ticker": "KR",
+      "yahoo_symbol": "KR",
+      "cik": "0000056873",
+      "entity_name": "Kroger",
+      "date": "1997-04-23",
+      "ratio": 2.0
+    },
+    {
+      "ticker": "KR",
+      "yahoo_symbol": "KR",
+      "cik": "0000056873",
+      "entity_name": "Kroger",
+      "date": "1999-06-29",
+      "ratio": 2.0
+    },
+    {
+      "ticker": "KR",
+      "yahoo_symbol": "KR",
+      "cik": "0000056873",
+      "entity_name": "Kroger",
+      "date": "2015-07-14",
+      "ratio": 2.0
+    }
+  ],
+  "missing_fields": [],
+  "empty_reason": null,
+  "attempts_used": 1,
+  "retrieved_at": "2026-11-27T16:12:25.633147+00:00",
+  "error": null
+}

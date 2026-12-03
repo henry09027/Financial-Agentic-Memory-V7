@@ -1,0 +1,26 @@
+{
+  "status": "ok",
+  "records": [
+    {
+      "ticker": "MGM",
+      "yahoo_symbol": "MGM",
+      "cik": "0000789570",
+      "entity_name": "MGM Resorts",
+      "date": "2000-02-28",
+      "ratio": 2.0
+    },
+    {
+      "ticker": "MGM",
+      "yahoo_symbol": "MGM",
+      "cik": "0000789570",
+      "entity_name": "MGM Resorts",
+      "date": "2005-05-19",
+      "ratio": 2.0
+    }
+  ],
+  "missing_fields": [],
+  "empty_reason": null,
+  "attempts_used": 1,
+  "retrieved_at": "2026-11-27T16:14:20.571068+00:00",
+  "error": null
+}

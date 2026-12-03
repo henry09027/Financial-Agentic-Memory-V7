@@ -1,0 +1,42 @@
+{
+  "status": "ok",
+  "records": [
+    {
+      "ticker": "COHR",
+      "yahoo_symbol": "COHR",
+      "cik": "0000820318",
+      "entity_name": "Coherent Corp.",
+      "date": "1995-09-08",
+      "ratio": 2.0
+    },
+    {
+      "ticker": "COHR",
+      "yahoo_symbol": "COHR",
+      "cik": "0000820318",
+      "entity_name": "Coherent Corp.",
+      "date": "2000-09-21",
+      "ratio": 2.0
+    },
+    {
+      "ticker": "COHR",
+      "yahoo_symbol": "COHR",
+      "cik": "0000820318",
+      "entity_name": "Coherent Corp.",
+      "date": "2005-03-23",
+      "ratio": 2.0
+    },
+    {
+      "ticker": "COHR",
+      "yahoo_symbol": "COHR",
+      "cik": "0000820318",
+      "entity_name": "Coherent Corp.",
+      "date": "2011-06-27",
+      "ratio": 2.0
+    }
+  ],
+  "missing_fields": [],
+  "empty_reason": null,
+  "attempts_used": 1,
+  "retrieved_at": "2026-11-27T16:00:53.538963+00:00",
+  "error": null
+}

@@ -1,0 +1,18 @@
+{
+  "status": "ok",
+  "records": [
+    {
+      "ticker": "EVRG",
+      "yahoo_symbol": "EVRG",
+      "cik": "0001711269",
+      "entity_name": "Evergy",
+      "date": "1987-05-22",
+      "ratio": 2.0
+    }
+  ],
+  "missing_fields": [],
+  "empty_reason": null,
+  "attempts_used": 1,
+  "retrieved_at": "2026-11-27T16:06:09.226672+00:00",
+  "error": null
+}

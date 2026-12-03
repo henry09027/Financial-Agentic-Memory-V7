@@ -1,0 +1,66 @@
+{
+  "status": "ok",
+  "records": [
+    {
+      "ticker": "RTX",
+      "yahoo_symbol": "RTX",
+      "cik": "0000101829",
+      "entity_name": "RTX Corporation",
+      "date": "1965-11-01",
+      "ratio": 1.5
+    },
+    {
+      "ticker": "RTX",
+      "yahoo_symbol": "RTX",
+      "cik": "0000101829",
+      "entity_name": "RTX Corporation",
+      "date": "1976-05-19",
+      "ratio": 2.0
+    },
+    {
+      "ticker": "RTX",
+      "yahoo_symbol": "RTX",
+      "cik": "0000101829",
+      "entity_name": "RTX Corporation",
+      "date": "1984-06-11",
+      "ratio": 2.0
+    },
+    {
+      "ticker": "RTX",
+      "yahoo_symbol": "RTX",
+      "cik": "0000101829",
+      "entity_name": "RTX Corporation",
+      "date": "1996-12-11",
+      "ratio": 2.0
+    },
+    {
+      "ticker": "RTX",
+      "yahoo_symbol": "RTX",
+      "cik": "0000101829",
+      "entity_name": "RTX Corporation",
+      "date": "1999-05-18",
+      "ratio": 2.0
+    },
+    {
+      "ticker": "RTX",
+      "yahoo_symbol": "RTX",
+      "cik": "0000101829",
+      "entity_name": "RTX Corporation",
+      "date": "2005-06-13",
+      "ratio": 2.0
+    },
+    {
+      "ticker": "RTX",
+      "yahoo_symbol": "RTX",
+      "cik": "0000101829",
+      "entity_name": "RTX Corporation",
+      "date": "2020-04-03",
+      "ratio": 1.589
+    }
+  ],
+  "missing_fields": [],
+  "empty_reason": null,
+  "attempts_used": 1,
+  "retrieved_at": "2026-11-27T16:20:48.825838+00:00",
+  "error": null
+}

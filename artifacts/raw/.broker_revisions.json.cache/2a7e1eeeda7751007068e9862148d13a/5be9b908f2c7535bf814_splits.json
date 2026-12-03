@@ -1,0 +1,58 @@
+{
+  "status": "ok",
+  "records": [
+    {
+      "ticker": "DLTR",
+      "yahoo_symbol": "DLTR",
+      "cik": "0000935703",
+      "entity_name": "Dollar Tree",
+      "date": "1996-04-22",
+      "ratio": 1.5
+    },
+    {
+      "ticker": "DLTR",
+      "yahoo_symbol": "DLTR",
+      "cik": "0000935703",
+      "entity_name": "Dollar Tree",
+      "date": "1997-07-22",
+      "ratio": 1.5
+    },
+    {
+      "ticker": "DLTR",
+      "yahoo_symbol": "DLTR",
+      "cik": "0000935703",
+      "entity_name": "Dollar Tree",
+      "date": "1998-06-30",
+      "ratio": 1.5
+    },
+    {
+      "ticker": "DLTR",
+      "yahoo_symbol": "DLTR",
+      "cik": "0000935703",
+      "entity_name": "Dollar Tree",
+      "date": "2000-06-20",
+      "ratio": 1.5
+    },
+    {
+      "ticker": "DLTR",
+      "yahoo_symbol": "DLTR",
+      "cik": "0000935703",
+      "entity_name": "Dollar Tree",
+      "date": "2010-06-25",
+      "ratio": 1.5
+    },
+    {
+      "ticker": "DLTR",
+      "yahoo_symbol": "DLTR",
+      "cik": "0000935703",
+      "entity_name": "Dollar Tree",
+      "date": "2012-06-27",
+      "ratio": 2.0
+    }
+  ],
+  "missing_fields": [],
+  "empty_reason": null,
+  "attempts_used": 1,
+  "retrieved_at": "2026-11-27T16:03:08.619790+00:00",
+  "error": null
+}

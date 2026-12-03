@@ -1,0 +1,26 @@
+{
+  "status": "ok",
+  "records": [
+    {
+      "ticker": "DGX",
+      "yahoo_symbol": "DGX",
+      "cik": "0001022079",
+      "entity_name": "Quest Diagnostics",
+      "date": "2001-06-01",
+      "ratio": 2.0
+    },
+    {
+      "ticker": "DGX",
+      "yahoo_symbol": "DGX",
+      "cik": "0001022079",
+      "entity_name": "Quest Diagnostics",
+      "date": "2005-06-21",
+      "ratio": 2.0
+    }
+  ],
+  "missing_fields": [],
+  "empty_reason": null,
+  "attempts_used": 1,
+  "retrieved_at": "2026-11-27T16:02:55.630847+00:00",
+  "error": null
+}

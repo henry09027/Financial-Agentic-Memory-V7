@@ -1,0 +1,50 @@
+{
+  "status": "ok",
+  "records": [
+    {
+      "ticker": "AAPL",
+      "yahoo_symbol": "AAPL",
+      "cik": "0000320193",
+      "entity_name": "Apple Inc.",
+      "date": "1987-06-16",
+      "ratio": 2.0
+    },
+    {
+      "ticker": "AAPL",
+      "yahoo_symbol": "AAPL",
+      "cik": "0000320193",
+      "entity_name": "Apple Inc.",
+      "date": "2000-06-21",
+      "ratio": 2.0
+    },
+    {
+      "ticker": "AAPL",
+      "yahoo_symbol": "AAPL",
+      "cik": "0000320193",
+      "entity_name": "Apple Inc.",
+      "date": "2005-02-28",
+      "ratio": 2.0
+    },
+    {
+      "ticker": "AAPL",
+      "yahoo_symbol": "AAPL",
+      "cik": "0000320193",
+      "entity_name": "Apple Inc.",
+      "date": "2014-06-09",
+      "ratio": 7.0
+    },
+    {
+      "ticker": "AAPL",
+      "yahoo_symbol": "AAPL",
+      "cik": "0000320193",
+      "entity_name": "Apple Inc.",
+      "date": "2020-08-31",
+      "ratio": 4.0
+    }
+  ],
+  "missing_fields": [],
+  "empty_reason": null,
+  "attempts_used": 1,
+  "retrieved_at": "2026-11-27T15:54:23.502585+00:00",
+  "error": null
+}

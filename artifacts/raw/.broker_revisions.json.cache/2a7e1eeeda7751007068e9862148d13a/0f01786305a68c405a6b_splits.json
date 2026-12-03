@@ -1,0 +1,66 @@
+{
+  "status": "ok",
+  "records": [
+    {
+      "ticker": "MDT",
+      "yahoo_symbol": "MDT",
+      "cik": "0001613103",
+      "entity_name": "Medtronic",
+      "date": "1980-08-01",
+      "ratio": 2.0
+    },
+    {
+      "ticker": "MDT",
+      "yahoo_symbol": "MDT",
+      "cik": "0001613103",
+      "entity_name": "Medtronic",
+      "date": "1989-08-31",
+      "ratio": 2.0
+    },
+    {
+      "ticker": "MDT",
+      "yahoo_symbol": "MDT",
+      "cik": "0001613103",
+      "entity_name": "Medtronic",
+      "date": "1991-08-30",
+      "ratio": 2.0
+    },
+    {
+      "ticker": "MDT",
+      "yahoo_symbol": "MDT",
+      "cik": "0001613103",
+      "entity_name": "Medtronic",
+      "date": "1994-09-30",
+      "ratio": 2.0
+    },
+    {
+      "ticker": "MDT",
+      "yahoo_symbol": "MDT",
+      "cik": "0001613103",
+      "entity_name": "Medtronic",
+      "date": "1995-09-29",
+      "ratio": 2.0
+    },
+    {
+      "ticker": "MDT",
+      "yahoo_symbol": "MDT",
+      "cik": "0001613103",
+      "entity_name": "Medtronic",
+      "date": "1997-09-15",
+      "ratio": 2.0
+    },
+    {
+      "ticker": "MDT",
+      "yahoo_symbol": "MDT",
+      "cik": "0001613103",
+      "entity_name": "Medtronic",
+      "date": "1999-09-27",
+      "ratio": 2.0
+    }
+  ],
+  "missing_fields": [],
+  "empty_reason": null,
+  "attempts_used": 1,
+  "retrieved_at": "2026-11-27T16:14:06.205022+00:00",
+  "error": null
+}

@@ -1,0 +1,66 @@
+{
+  "status": "ok",
+  "records": [
+    {
+      "ticker": "STT",
+      "yahoo_symbol": "STT",
+      "cik": "0000093751",
+      "entity_name": "State Street Corporation",
+      "date": "1982-05-20",
+      "ratio": 2.0
+    },
+    {
+      "ticker": "STT",
+      "yahoo_symbol": "STT",
+      "cik": "0000093751",
+      "entity_name": "State Street Corporation",
+      "date": "1983-05-19",
+      "ratio": 2.0
+    },
+    {
+      "ticker": "STT",
+      "yahoo_symbol": "STT",
+      "cik": "0000093751",
+      "entity_name": "State Street Corporation",
+      "date": "1985-08-16",
+      "ratio": 2.0
+    },
+    {
+      "ticker": "STT",
+      "yahoo_symbol": "STT",
+      "cik": "0000093751",
+      "entity_name": "State Street Corporation",
+      "date": "1986-08-06",
+      "ratio": 2.0
+    },
+    {
+      "ticker": "STT",
+      "yahoo_symbol": "STT",
+      "cik": "0000093751",
+      "entity_name": "State Street Corporation",
+      "date": "1992-05-14",
+      "ratio": 2.0
+    },
+    {
+      "ticker": "STT",
+      "yahoo_symbol": "STT",
+      "cik": "0000093751",
+      "entity_name": "State Street Corporation",
+      "date": "1997-05-29",
+      "ratio": 2.0
+    },
+    {
+      "ticker": "STT",
+      "yahoo_symbol": "STT",
+      "cik": "0000093751",
+      "entity_name": "State Street Corporation",
+      "date": "2001-05-31",
+      "ratio": 2.0
+    }
+  ],
+  "missing_fields": [],
+  "empty_reason": null,
+  "attempts_used": 1,
+  "retrieved_at": "2026-11-27T16:22:22.187159+00:00",
+  "error": null
+}

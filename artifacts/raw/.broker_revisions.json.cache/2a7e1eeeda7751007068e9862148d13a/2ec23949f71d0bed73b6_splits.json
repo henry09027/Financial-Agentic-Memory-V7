@@ -1,0 +1,42 @@
+{
+  "status": "ok",
+  "records": [
+    {
+      "ticker": "IDXX",
+      "yahoo_symbol": "IDXX",
+      "cik": "0000874716",
+      "entity_name": "Idexx Laboratories",
+      "date": "1993-10-04",
+      "ratio": 2.0
+    },
+    {
+      "ticker": "IDXX",
+      "yahoo_symbol": "IDXX",
+      "cik": "0000874716",
+      "entity_name": "Idexx Laboratories",
+      "date": "1995-06-06",
+      "ratio": 2.0
+    },
+    {
+      "ticker": "IDXX",
+      "yahoo_symbol": "IDXX",
+      "cik": "0000874716",
+      "entity_name": "Idexx Laboratories",
+      "date": "2007-11-27",
+      "ratio": 2.0
+    },
+    {
+      "ticker": "IDXX",
+      "yahoo_symbol": "IDXX",
+      "cik": "0000874716",
+      "entity_name": "Idexx Laboratories",
+      "date": "2015-06-16",
+      "ratio": 2.0
+    }
+  ],
+  "missing_fields": [],
+  "empty_reason": null,
+  "attempts_used": 1,
+  "retrieved_at": "2026-11-27T16:10:22.137389+00:00",
+  "error": null
+}

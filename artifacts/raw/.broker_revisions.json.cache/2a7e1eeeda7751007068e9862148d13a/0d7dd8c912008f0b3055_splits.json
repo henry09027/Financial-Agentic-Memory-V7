@@ -1,0 +1,50 @@
+{
+  "status": "ok",
+  "records": [
+    {
+      "ticker": "GD",
+      "yahoo_symbol": "GD",
+      "cik": "0000040533",
+      "entity_name": "General Dynamics",
+      "date": "1979-02-20",
+      "ratio": 2.5
+    },
+    {
+      "ticker": "GD",
+      "yahoo_symbol": "GD",
+      "cik": "0000040533",
+      "entity_name": "General Dynamics",
+      "date": "1980-11-17",
+      "ratio": 2.0
+    },
+    {
+      "ticker": "GD",
+      "yahoo_symbol": "GD",
+      "cik": "0000040533",
+      "entity_name": "General Dynamics",
+      "date": "1994-04-11",
+      "ratio": 2.0
+    },
+    {
+      "ticker": "GD",
+      "yahoo_symbol": "GD",
+      "cik": "0000040533",
+      "entity_name": "General Dynamics",
+      "date": "1998-04-03",
+      "ratio": 2.0
+    },
+    {
+      "ticker": "GD",
+      "yahoo_symbol": "GD",
+      "cik": "0000040533",
+      "entity_name": "General Dynamics",
+      "date": "2006-03-27",
+      "ratio": 2.0
+    }
+  ],
+  "missing_fields": [],
+  "empty_reason": null,
+  "attempts_used": 1,
+  "retrieved_at": "2026-11-27T16:08:03.206585+00:00",
+  "error": null
+}

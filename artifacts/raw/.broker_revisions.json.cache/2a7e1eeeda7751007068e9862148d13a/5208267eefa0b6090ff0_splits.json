@@ -1,0 +1,42 @@
+{
+  "status": "ok",
+  "records": [
+    {
+      "ticker": "DUK",
+      "yahoo_symbol": "DUK",
+      "cik": "0001326160",
+      "entity_name": "Duke Energy",
+      "date": "1990-10-01",
+      "ratio": 2.0
+    },
+    {
+      "ticker": "DUK",
+      "yahoo_symbol": "DUK",
+      "cik": "0001326160",
+      "entity_name": "Duke Energy",
+      "date": "2001-01-29",
+      "ratio": 2.0
+    },
+    {
+      "ticker": "DUK",
+      "yahoo_symbol": "DUK",
+      "cik": "0001326160",
+      "entity_name": "Duke Energy",
+      "date": "2007-01-03",
+      "ratio": 1.7208742040956806
+    },
+    {
+      "ticker": "DUK",
+      "yahoo_symbol": "DUK",
+      "cik": "0001326160",
+      "entity_name": "Duke Energy",
+      "date": "2012-07-03",
+      "ratio": 0.3333333333333333
+    }
+  ],
+  "missing_fields": [],
+  "empty_reason": null,
+  "attempts_used": 1,
+  "retrieved_at": "2026-11-27T16:03:34.177457+00:00",
+  "error": null
+}

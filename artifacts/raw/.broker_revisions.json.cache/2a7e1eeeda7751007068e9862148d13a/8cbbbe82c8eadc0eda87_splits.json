@@ -1,0 +1,66 @@
+{
+  "status": "ok",
+  "records": [
+    {
+      "ticker": "EQT",
+      "yahoo_symbol": "EQT",
+      "cik": "0000033213",
+      "entity_name": "EQT Corporation",
+      "date": "1981-04-07",
+      "ratio": 1.5
+    },
+    {
+      "ticker": "EQT",
+      "yahoo_symbol": "EQT",
+      "cik": "0000033213",
+      "entity_name": "EQT Corporation",
+      "date": "1984-02-01",
+      "ratio": 1.5
+    },
+    {
+      "ticker": "EQT",
+      "yahoo_symbol": "EQT",
+      "cik": "0000033213",
+      "entity_name": "EQT Corporation",
+      "date": "1987-04-01",
+      "ratio": 1.5
+    },
+    {
+      "ticker": "EQT",
+      "yahoo_symbol": "EQT",
+      "cik": "0000033213",
+      "entity_name": "EQT Corporation",
+      "date": "1993-01-26",
+      "ratio": 1.5
+    },
+    {
+      "ticker": "EQT",
+      "yahoo_symbol": "EQT",
+      "cik": "0000033213",
+      "entity_name": "EQT Corporation",
+      "date": "2001-06-12",
+      "ratio": 2.0
+    },
+    {
+      "ticker": "EQT",
+      "yahoo_symbol": "EQT",
+      "cik": "0000033213",
+      "entity_name": "EQT Corporation",
+      "date": "2005-09-02",
+      "ratio": 2.0
+    },
+    {
+      "ticker": "EQT",
+      "yahoo_symbol": "EQT",
+      "cik": "0000033213",
+      "entity_name": "EQT Corporation",
+      "date": "2018-11-13",
+      "ratio": 1.837
+    }
+  ],
+  "missing_fields": [],
+  "empty_reason": null,
+  "attempts_used": 1,
+  "retrieved_at": "2026-11-27T16:04:40.420786+00:00",
+  "error": null
+}

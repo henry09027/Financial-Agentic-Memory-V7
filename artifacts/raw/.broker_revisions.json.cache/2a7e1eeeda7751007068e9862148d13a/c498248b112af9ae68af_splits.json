@@ -1,0 +1,34 @@
+{
+  "status": "ok",
+  "records": [
+    {
+      "ticker": "TXT",
+      "yahoo_symbol": "TXT",
+      "cik": "0000217346",
+      "entity_name": "Textron",
+      "date": "1987-05-29",
+      "ratio": 2.0
+    },
+    {
+      "ticker": "TXT",
+      "yahoo_symbol": "TXT",
+      "cik": "0000217346",
+      "entity_name": "Textron",
+      "date": "1997-06-02",
+      "ratio": 2.0
+    },
+    {
+      "ticker": "TXT",
+      "yahoo_symbol": "TXT",
+      "cik": "0000217346",
+      "entity_name": "Textron",
+      "date": "2007-08-27",
+      "ratio": 2.0
+    }
+  ],
+  "missing_fields": [],
+  "empty_reason": null,
+  "attempts_used": 1,
+  "retrieved_at": "2026-11-27T16:24:53.949779+00:00",
+  "error": null
+}

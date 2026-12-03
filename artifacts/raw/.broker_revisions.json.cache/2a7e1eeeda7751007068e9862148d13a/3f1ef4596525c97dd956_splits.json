@@ -1,0 +1,18 @@
+{
+  "status": "ok",
+  "records": [
+    {
+      "ticker": "DXCM",
+      "yahoo_symbol": "DXCM",
+      "cik": "0001093557",
+      "entity_name": "Dexcom",
+      "date": "2022-06-13",
+      "ratio": 4.0
+    }
+  ],
+  "missing_fields": [],
+  "empty_reason": null,
+  "attempts_used": 1,
+  "retrieved_at": "2026-11-27T16:03:41.062724+00:00",
+  "error": null
+}

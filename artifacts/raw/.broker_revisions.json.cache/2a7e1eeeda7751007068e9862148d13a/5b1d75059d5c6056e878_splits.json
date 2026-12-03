@@ -1,0 +1,42 @@
+{
+  "status": "ok",
+  "records": [
+    {
+      "ticker": "JBHT",
+      "yahoo_symbol": "JBHT",
+      "cik": "0000728535",
+      "entity_name": "J.B. Hunt",
+      "date": "1986-07-08",
+      "ratio": 2.0
+    },
+    {
+      "ticker": "JBHT",
+      "yahoo_symbol": "JBHT",
+      "cik": "0000728535",
+      "entity_name": "J.B. Hunt",
+      "date": "1992-03-16",
+      "ratio": 1.5
+    },
+    {
+      "ticker": "JBHT",
+      "yahoo_symbol": "JBHT",
+      "cik": "0000728535",
+      "entity_name": "J.B. Hunt",
+      "date": "2003-09-02",
+      "ratio": 2.0
+    },
+    {
+      "ticker": "JBHT",
+      "yahoo_symbol": "JBHT",
+      "cik": "0000728535",
+      "entity_name": "J.B. Hunt",
+      "date": "2005-05-24",
+      "ratio": 2.0
+    }
+  ],
+  "missing_fields": [],
+  "empty_reason": null,
+  "attempts_used": 1,
+  "retrieved_at": "2026-11-27T16:11:27.348072+00:00",
+  "error": null
+}

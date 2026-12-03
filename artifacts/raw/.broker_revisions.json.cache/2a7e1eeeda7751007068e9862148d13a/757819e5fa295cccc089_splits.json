@@ -1,0 +1,18 @@
+{
+  "status": "ok",
+  "records": [
+    {
+      "ticker": "COF",
+      "yahoo_symbol": "COF",
+      "cik": "0000927628",
+      "entity_name": "Capital One",
+      "date": "1999-06-02",
+      "ratio": 3.0
+    }
+  ],
+  "missing_fields": [],
+  "empty_reason": null,
+  "attempts_used": 1,
+  "retrieved_at": "2026-11-27T16:00:48.098972+00:00",
+  "error": null
+}

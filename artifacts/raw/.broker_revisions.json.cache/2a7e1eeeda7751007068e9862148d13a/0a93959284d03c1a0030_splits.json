@@ -1,0 +1,82 @@
+{
+  "status": "ok",
+  "records": [
+    {
+      "ticker": "MSFT",
+      "yahoo_symbol": "MSFT",
+      "cik": "0000789019",
+      "entity_name": "Microsoft",
+      "date": "1987-09-21",
+      "ratio": 2.0
+    },
+    {
+      "ticker": "MSFT",
+      "yahoo_symbol": "MSFT",
+      "cik": "0000789019",
+      "entity_name": "Microsoft",
+      "date": "1990-04-16",
+      "ratio": 2.0
+    },
+    {
+      "ticker": "MSFT",
+      "yahoo_symbol": "MSFT",
+      "cik": "0000789019",
+      "entity_name": "Microsoft",
+      "date": "1991-06-27",
+      "ratio": 1.5
+    },
+    {
+      "ticker": "MSFT",
+      "yahoo_symbol": "MSFT",
+      "cik": "0000789019",
+      "entity_name": "Microsoft",
+      "date": "1992-06-15",
+      "ratio": 1.5
+    },
+    {
+      "ticker": "MSFT",
+      "yahoo_symbol": "MSFT",
+      "cik": "0000789019",
+      "entity_name": "Microsoft",
+      "date": "1994-05-23",
+      "ratio": 2.0
+    },
+    {
+      "ticker": "MSFT",
+      "yahoo_symbol": "MSFT",
+      "cik": "0000789019",
+      "entity_name": "Microsoft",
+      "date": "1996-12-09",
+      "ratio": 2.0
+    },
+    {
+      "ticker": "MSFT",
+      "yahoo_symbol": "MSFT",
+      "cik": "0000789019",
+      "entity_name": "Microsoft",
+      "date": "1998-02-23",
+      "ratio": 2.0
+    },
+    {
+      "ticker": "MSFT",
+      "yahoo_symbol": "MSFT",
+      "cik": "0000789019",
+      "entity_name": "Microsoft",
+      "date": "1999-03-29",
+      "ratio": 2.0
+    },
+    {
+      "ticker": "MSFT",
+      "yahoo_symbol": "MSFT",
+      "cik": "0000789019",
+      "entity_name": "Microsoft",
+      "date": "2003-02-18",
+      "ratio": 2.0
+    }
+  ],
+  "missing_fields": [],
+  "empty_reason": null,
+  "attempts_used": 1,
+  "retrieved_at": "2026-11-27T16:15:13.486242+00:00",
+  "error": null
+}

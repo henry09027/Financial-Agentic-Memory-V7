@@ -1,0 +1,34 @@
+{
+  "status": "ok",
+  "records": [
+    {
+      "ticker": "ED",
+      "yahoo_symbol": "ED",
+      "cik": "0001047862",
+      "entity_name": "Consolidated Edison",
+      "date": "1965-03-02",
+      "ratio": 2.0
+    },
+    {
+      "ticker": "ED",
+      "yahoo_symbol": "ED",
+      "cik": "0001047862",
+      "entity_name": "Consolidated Edison",
+      "date": "1982-07-01",
+      "ratio": 2.0
+    },
+    {
+      "ticker": "ED",
+      "yahoo_symbol": "ED",
+      "cik": "0001047862",
+      "entity_name": "Consolidated Edison",
+      "date": "1989-07-03",
+      "ratio": 2.0
+    }
+  ],
+  "missing_fields": [],
+  "empty_reason": null,
+  "attempts_used": 1,
+  "retrieved_at": "2026-11-27T16:03:53.698732+00:00",
+  "error": null
+}

@@ -1,0 +1,26 @@
+{
+  "status": "ok",
+  "records": [
+    {
+      "ticker": "HPE",
+      "yahoo_symbol": "HPE",
+      "cik": "0001645590",
+      "entity_name": "Hewlett Packard Enterprise",
+      "date": "2017-04-03",
+      "ratio": 1.3348
+    },
+    {
+      "ticker": "HPE",
+      "yahoo_symbol": "HPE",
+      "cik": "0001645590",
+      "entity_name": "Hewlett Packard Enterprise",
+      "date": "2017-09-01",
+      "ratio": 1.289
+    }
+  ],
+  "missing_fields": [],
+  "empty_reason": null,
+  "attempts_used": 1,
+  "retrieved_at": "2026-11-27T16:09:48.642157+00:00",
+  "error": null
+}

@@ -1,0 +1,18 @@
+{
+  "status": "ok",
+  "records": [
+    {
+      "ticker": "LIN",
+      "yahoo_symbol": "LIN",
+      "cik": "0001707925",
+      "entity_name": "Linde plc",
+      "date": "2003-12-16",
+      "ratio": 2.0
+    }
+  ],
+  "missing_fields": [],
+  "empty_reason": null,
+  "attempts_used": 1,
+  "retrieved_at": "2026-11-27T16:12:45.112076+00:00",
+  "error": null
+}

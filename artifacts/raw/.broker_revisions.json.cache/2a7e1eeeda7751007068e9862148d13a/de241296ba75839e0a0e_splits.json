@@ -1,0 +1,42 @@
+{
+  "status": "ok",
+  "records": [
+    {
+      "ticker": "AES",
+      "yahoo_symbol": "AES",
+      "cik": "0000874761",
+      "entity_name": "AES Corporation",
+      "date": "1994-02-01",
+      "ratio": 1.5
+    },
+    {
+      "ticker": "AES",
+      "yahoo_symbol": "AES",
+      "cik": "0000874761",
+      "entity_name": "AES Corporation",
+      "date": "1994-03-04",
+      "ratio": 1.03
+    },
+    {
+      "ticker": "AES",
+      "yahoo_symbol": "AES",
+      "cik": "0000874761",
+      "entity_name": "AES Corporation",
+      "date": "1997-08-29",
+      "ratio": 2.0
+    },
+    {
+      "ticker": "AES",
+      "yahoo_symbol": "AES",
+      "cik": "0000874761",
+      "entity_name": "AES Corporation",
+      "date": "2000-06-02",
+      "ratio": 2.0
+    }
+  ],
+  "missing_fields": [],
+  "empty_reason": null,
+  "attempts_used": 1,
+  "retrieved_at": "2026-11-27T15:55:26.906932+00:00",
+  "error": null
+}

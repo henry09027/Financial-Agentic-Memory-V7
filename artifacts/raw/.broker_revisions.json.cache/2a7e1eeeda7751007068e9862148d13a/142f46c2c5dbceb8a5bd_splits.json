@@ -1,0 +1,26 @@
+{
+  "status": "ok",
+  "records": [
+    {
+      "ticker": "BIIB",
+      "yahoo_symbol": "BIIB",
+      "cik": "0000875045",
+      "entity_name": "Biogen",
+      "date": "1999-12-21",
+      "ratio": 2.0
+    },
+    {
+      "ticker": "BIIB",
+      "yahoo_symbol": "BIIB",
+      "cik": "0000875045",
+      "entity_name": "Biogen",
+      "date": "2001-01-18",
+      "ratio": 3.0
+    }
+  ],
+  "missing_fields": [],
+  "empty_reason": null,
+  "attempts_used": 1,
+  "retrieved_at": "2026-11-27T15:57:52.873415+00:00",
+  "error": null
+}

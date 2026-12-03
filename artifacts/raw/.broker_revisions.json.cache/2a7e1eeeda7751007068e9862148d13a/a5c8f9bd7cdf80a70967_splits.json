@@ -1,0 +1,82 @@
+{
+  "status": "ok",
+  "records": [
+    {
+      "ticker": "MCD",
+      "yahoo_symbol": "MCD",
+      "cik": "0000063908",
+      "entity_name": "McDonald's",
+      "date": "1971-06-14",
+      "ratio": 1.5
+    },
+    {
+      "ticker": "MCD",
+      "yahoo_symbol": "MCD",
+      "cik": "0000063908",
+      "entity_name": "McDonald's",
+      "date": "1972-06-06",
+      "ratio": 2.0
+    },
+    {
+      "ticker": "MCD",
+      "yahoo_symbol": "MCD",
+      "cik": "0000063908",
+      "entity_name": "McDonald's",
+      "date": "1982-10-07",
+      "ratio": 1.5
+    },
+    {
+      "ticker": "MCD",
+      "yahoo_symbol": "MCD",
+      "cik": "0000063908",
+      "entity_name": "McDonald's",
+      "date": "1984-09-25",
+      "ratio": 1.5
+    },
+    {
+      "ticker": "MCD",
+      "yahoo_symbol": "MCD",
+      "cik": "0000063908",
+      "entity_name": "McDonald's",
+      "date": "1986-06-26",
+      "ratio": 1.5
+    },
+    {
+      "ticker": "MCD",
+      "yahoo_symbol": "MCD",
+      "cik": "0000063908",
+      "entity_name": "McDonald's",
+      "date": "1987-06-23",
+      "ratio": 1.5
+    },
+    {
+      "ticker": "MCD",
+      "yahoo_symbol": "MCD",
+      "cik": "0000063908",
+      "entity_name": "McDonald's",
+      "date": "1989-06-19",
+      "ratio": 2.0
+    },
+    {
+      "ticker": "MCD",
+      "yahoo_symbol": "MCD",
+      "cik": "0000063908",
+      "entity_name": "McDonald's",
+      "date": "1994-06-27",
+      "ratio": 2.0
+    },
+    {
+      "ticker": "MCD",
+      "yahoo_symbol": "MCD",
+      "cik": "0000063908",
+      "entity_name": "McDonald's",
+      "date": "1999-03-08",
+      "ratio": 2.0
+    }
+  ],
+  "missing_fields": [],
+  "empty_reason": null,
+  "attempts_used": 1,
+  "retrieved_at": "2026-11-27T16:13:44.980790+00:00",
+  "error": null
+}

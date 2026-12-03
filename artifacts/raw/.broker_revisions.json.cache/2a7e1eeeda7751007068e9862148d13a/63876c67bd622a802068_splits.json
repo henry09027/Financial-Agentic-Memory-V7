@@ -1,0 +1,58 @@
+{
+  "status": "ok",
+  "records": [
+    {
+      "ticker": "BALL",
+      "yahoo_symbol": "BALL",
+      "cik": "0000009389",
+      "entity_name": "Ball Corporation",
+      "date": "1982-10-04",
+      "ratio": 2.0
+    },
+    {
+      "ticker": "BALL",
+      "yahoo_symbol": "BALL",
+      "cik": "0000009389",
+      "entity_name": "Ball Corporation",
+      "date": "1985-10-02",
+      "ratio": 2.0
+    },
+    {
+      "ticker": "BALL",
+      "yahoo_symbol": "BALL",
+      "cik": "0000009389",
+      "entity_name": "Ball Corporation",
+      "date": "2002-02-25",
+      "ratio": 2.0
+    },
+    {
+      "ticker": "BALL",
+      "yahoo_symbol": "BALL",
+      "cik": "0000009389",
+      "entity_name": "Ball Corporation",
+      "date": "2004-08-24",
+      "ratio": 2.0
+    },
+    {
+      "ticker": "BALL",
+      "yahoo_symbol": "BALL",
+      "cik": "0000009389",
+      "entity_name": "Ball Corporation",
+      "date": "2011-02-16",
+      "ratio": 2.0
+    },
+    {
+      "ticker": "BALL",
+      "yahoo_symbol": "BALL",
+      "cik": "0000009389",
+      "entity_name": "Ball Corporation",
+      "date": "2017-05-17",
+      "ratio": 2.0
+    }
+  ],
+  "missing_fields": [],
+  "empty_reason": null,
+  "attempts_used": 1,
+  "retrieved_at": "2026-11-27T15:57:34.867810+00:00",
+  "error": null
+}

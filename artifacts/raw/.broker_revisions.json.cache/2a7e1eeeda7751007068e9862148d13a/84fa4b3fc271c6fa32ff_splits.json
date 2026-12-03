@@ -1,0 +1,26 @@
+{
+  "status": "ok",
+  "records": [
+    {
+      "ticker": "NSC",
+      "yahoo_symbol": "NSC",
+      "cik": "0000702165",
+      "entity_name": "Norfolk Southern",
+      "date": "1987-04-07",
+      "ratio": 3.0
+    },
+    {
+      "ticker": "NSC",
+      "yahoo_symbol": "NSC",
+      "cik": "0000702165",
+      "entity_name": "Norfolk Southern",
+      "date": "1997-10-10",
+      "ratio": 3.0
+    }
+  ],
+  "missing_fields": [],
+  "empty_reason": null,
+  "attempts_used": 1,
+  "retrieved_at": "2026-11-27T16:16:24.791667+00:00",
+  "error": null
+}

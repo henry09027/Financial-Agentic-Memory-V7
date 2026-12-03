@@ -1,0 +1,26 @@
+{
+  "status": "ok",
+  "records": [
+    {
+      "ticker": "ATO",
+      "yahoo_symbol": "ATO",
+      "cik": "0000731802",
+      "entity_name": "Atmos Energy",
+      "date": "1985-06-13",
+      "ratio": 2.0
+    },
+    {
+      "ticker": "ATO",
+      "yahoo_symbol": "ATO",
+      "cik": "0000731802",
+      "entity_name": "Atmos Energy",
+      "date": "1994-05-17",
+      "ratio": 1.5
+    }
+  ],
+  "missing_fields": [],
+  "empty_reason": null,
+  "attempts_used": 1,
+  "retrieved_at": "2026-11-27T15:57:09.429325+00:00",
+  "error": null
+}

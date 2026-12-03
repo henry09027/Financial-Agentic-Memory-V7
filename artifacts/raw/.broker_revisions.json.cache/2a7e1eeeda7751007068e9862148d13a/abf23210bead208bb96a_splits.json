@@ -1,0 +1,18 @@
+{
+  "status": "ok",
+  "records": [
+    {
+      "ticker": "TTWO",
+      "yahoo_symbol": "TTWO",
+      "cik": "0000946581",
+      "entity_name": "Take-Two Interactive",
+      "date": "2005-04-12",
+      "ratio": 1.5
+    }
+  ],
+  "missing_fields": [],
+  "empty_reason": null,
+  "attempts_used": 1,
+  "retrieved_at": "2026-11-27T16:24:47.663212+00:00",
+  "error": null
+}

@@ -1,0 +1,50 @@
+{
+  "status": "ok",
+  "records": [
+    {
+      "ticker": "AMGN",
+      "yahoo_symbol": "AMGN",
+      "cik": "0000318154",
+      "entity_name": "Amgen",
+      "date": "1990-08-13",
+      "ratio": 2.0
+    },
+    {
+      "ticker": "AMGN",
+      "yahoo_symbol": "AMGN",
+      "cik": "0000318154",
+      "entity_name": "Amgen",
+      "date": "1991-09-11",
+      "ratio": 3.0
+    },
+    {
+      "ticker": "AMGN",
+      "yahoo_symbol": "AMGN",
+      "cik": "0000318154",
+      "entity_name": "Amgen",
+      "date": "1995-08-16",
+      "ratio": 2.0
+    },
+    {
+      "ticker": "AMGN",
+      "yahoo_symbol": "AMGN",
+      "cik": "0000318154",
+      "entity_name": "Amgen",
+      "date": "1999-03-01",
+      "ratio": 2.0
+    },
+    {
+      "ticker": "AMGN",
+      "yahoo_symbol": "AMGN",
+      "cik": "0000318154",
+      "entity_name": "Amgen",
+      "date": "1999-11-22",
+      "ratio": 2.0
+    }
+  ],
+  "missing_fields": [],
+  "empty_reason": null,
+  "attempts_used": 1,
+  "retrieved_at": "2026-11-27T15:56:23.887154+00:00",
+  "error": null
+}

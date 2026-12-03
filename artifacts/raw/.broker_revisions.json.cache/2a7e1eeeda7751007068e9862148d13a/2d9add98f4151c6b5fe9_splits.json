@@ -1,0 +1,42 @@
+{
+  "status": "ok",
+  "records": [
+    {
+      "ticker": "LLY",
+      "yahoo_symbol": "LLY",
+      "cik": "0000059478",
+      "entity_name": "Lilly (Eli)",
+      "date": "1986-01-30",
+      "ratio": 2.0
+    },
+    {
+      "ticker": "LLY",
+      "yahoo_symbol": "LLY",
+      "cik": "0000059478",
+      "entity_name": "Lilly (Eli)",
+      "date": "1989-05-01",
+      "ratio": 2.0
+    },
+    {
+      "ticker": "LLY",
+      "yahoo_symbol": "LLY",
+      "cik": "0000059478",
+      "entity_name": "Lilly (Eli)",
+      "date": "1995-12-21",
+      "ratio": 2.0
+    },
+    {
+      "ticker": "LLY",
+      "yahoo_symbol": "LLY",
+      "cik": "0000059478",
+      "entity_name": "Lilly (Eli)",
+      "date": "1997-10-16",
+      "ratio": 2.0
+    }
+  ],
+  "missing_fields": [],
+  "empty_reason": null,
+  "attempts_used": 1,
+  "retrieved_at": "2026-11-27T16:12:56.206032+00:00",
+  "error": null
+}

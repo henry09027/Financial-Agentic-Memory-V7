@@ -1,0 +1,34 @@
+{
+  "status": "ok",
+  "records": [
+    {
+      "ticker": "TECH",
+      "yahoo_symbol": "TECH",
+      "cik": "0000842023",
+      "entity_name": "Bio-Techne",
+      "date": "1997-11-18",
+      "ratio": 2.0
+    },
+    {
+      "ticker": "TECH",
+      "yahoo_symbol": "TECH",
+      "cik": "0000842023",
+      "entity_name": "Bio-Techne",
+      "date": "2000-12-04",
+      "ratio": 2.0
+    },
+    {
+      "ticker": "TECH",
+      "yahoo_symbol": "TECH",
+      "cik": "0000842023",
+      "entity_name": "Bio-Techne",
+      "date": "2022-11-30",
+      "ratio": 4.0
+    }
+  ],
+  "missing_fields": [],
+  "empty_reason": null,
+  "attempts_used": 1,
+  "retrieved_at": "2026-11-27T16:23:15.645541+00:00",
+  "error": null
+}

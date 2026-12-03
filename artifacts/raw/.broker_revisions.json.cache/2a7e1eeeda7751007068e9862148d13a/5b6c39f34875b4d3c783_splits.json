@@ -1,0 +1,58 @@
+{
+  "status": "ok",
+  "records": [
+    {
+      "ticker": "EXPD",
+      "yahoo_symbol": "EXPD",
+      "cik": "0000746515",
+      "entity_name": "Expeditors International",
+      "date": "1986-09-26",
+      "ratio": 1.5
+    },
+    {
+      "ticker": "EXPD",
+      "yahoo_symbol": "EXPD",
+      "cik": "0000746515",
+      "entity_name": "Expeditors International",
+      "date": "1993-11-12",
+      "ratio": 2.0
+    },
+    {
+      "ticker": "EXPD",
+      "yahoo_symbol": "EXPD",
+      "cik": "0000746515",
+      "entity_name": "Expeditors International",
+      "date": "1996-12-12",
+      "ratio": 2.0
+    },
+    {
+      "ticker": "EXPD",
+      "yahoo_symbol": "EXPD",
+      "cik": "0000746515",
+      "entity_name": "Expeditors International",
+      "date": "1999-06-01",
+      "ratio": 2.0
+    },
+    {
+      "ticker": "EXPD",
+      "yahoo_symbol": "EXPD",
+      "cik": "0000746515",
+      "entity_name": "Expeditors International",
+      "date": "2002-06-25",
+      "ratio": 2.0
+    },
+    {
+      "ticker": "EXPD",
+      "yahoo_symbol": "EXPD",
+      "cik": "0000746515",
+      "entity_name": "Expeditors International",
+      "date": "2006-06-26",
+      "ratio": 2.0
+    }
+  ],
+  "missing_fields": [],
+  "empty_reason": null,
+  "attempts_used": 1,
+  "retrieved_at": "2026-11-27T16:06:18.626493+00:00",
+  "error": null
+}

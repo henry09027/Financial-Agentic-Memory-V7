@@ -1,0 +1,90 @@
+{
+  "status": "ok",
+  "records": [
+    {
+      "ticker": "WMT",
+      "yahoo_symbol": "WMT",
+      "cik": "0000104169",
+      "entity_name": "Walmart",
+      "date": "1975-08-25",
+      "ratio": 2.0
+    },
+    {
+      "ticker": "WMT",
+      "yahoo_symbol": "WMT",
+      "cik": "0000104169",
+      "entity_name": "Walmart",
+      "date": "1980-12-17",
+      "ratio": 2.0
+    },
+    {
+      "ticker": "WMT",
+      "yahoo_symbol": "WMT",
+      "cik": "0000104169",
+      "entity_name": "Walmart",
+      "date": "1982-07-12",
+      "ratio": 2.0
+    },
+    {
+      "ticker": "WMT",
+      "yahoo_symbol": "WMT",
+      "cik": "0000104169",
+      "entity_name": "Walmart",
+      "date": "1983-07-11",
+      "ratio": 2.0
+    },
+    {
+      "ticker": "WMT",
+      "yahoo_symbol": "WMT",
+      "cik": "0000104169",
+      "entity_name": "Walmart",
+      "date": "1985-10-07",
+      "ratio": 2.0
+    },
+    {
+      "ticker": "WMT",
+      "yahoo_symbol": "WMT",
+      "cik": "0000104169",
+      "entity_name": "Walmart",
+      "date": "1987-07-13",
+      "ratio": 2.0
+    },
+    {
+      "ticker": "WMT",
+      "yahoo_symbol": "WMT",
+      "cik": "0000104169",
+      "entity_name": "Walmart",
+      "date": "1990-07-09",
+      "ratio": 2.0
+    },
+    {
+      "ticker": "WMT",
+      "yahoo_symbol": "WMT",
+      "cik": "0000104169",
+      "entity_name": "Walmart",
+      "date": "1993-02-26",
+      "ratio": 2.0
+    },
+    {
+      "ticker": "WMT",
+      "yahoo_symbol": "WMT",
+      "cik": "0000104169",
+      "entity_name": "Walmart",
+      "date": "1999-04-20",
+      "ratio": 2.0
+    },
+    {
+      "ticker": "WMT",
+      "yahoo_symbol": "WMT",
+      "cik": "0000104169",
+      "entity_name": "Walmart",
+      "date": "2024-02-26",
+      "ratio": 3.0
+    }
+  ],
+  "missing_fields": [],
+  "empty_reason": null,
+  "attempts_used": 1,
+  "retrieved_at": "2026-11-27T16:27:29.347509+00:00",
+  "error": null
+}

@@ -1,0 +1,18 @@
+{
+  "status": "ok",
+  "records": [
+    {
+      "ticker": "DVN",
+      "yahoo_symbol": "DVN",
+      "cik": "0001090012",
+      "entity_name": "Devon Energy",
+      "date": "2004-11-16",
+      "ratio": 2.0
+    }
+  ],
+  "missing_fields": [],
+  "empty_reason": null,
+  "attempts_used": 1,
+  "retrieved_at": "2026-11-27T16:03:39.324692+00:00",
+  "error": null
+}

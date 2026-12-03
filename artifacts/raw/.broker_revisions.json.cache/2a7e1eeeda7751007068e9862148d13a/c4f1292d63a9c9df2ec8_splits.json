@@ -1,0 +1,26 @@
+{
+  "status": "ok",
+  "records": [
+    {
+      "ticker": "ANET",
+      "yahoo_symbol": "ANET",
+      "cik": "0001596532",
+      "entity_name": "Arista Networks",
+      "date": "2021-11-18",
+      "ratio": 4.0
+    },
+    {
+      "ticker": "ANET",
+      "yahoo_symbol": "ANET",
+      "cik": "0001596532",
+      "entity_name": "Arista Networks",
+      "date": "2024-12-04",
+      "ratio": 4.0
+    }
+  ],
+  "missing_fields": [],
+  "empty_reason": null,
+  "attempts_used": 1,
+  "retrieved_at": "2026-11-27T15:56:35.203387+00:00",
+  "error": null
+}

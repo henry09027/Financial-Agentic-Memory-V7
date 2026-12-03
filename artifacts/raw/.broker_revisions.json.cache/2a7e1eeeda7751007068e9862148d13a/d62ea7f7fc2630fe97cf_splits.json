@@ -1,0 +1,42 @@
+{
+  "status": "ok",
+  "records": [
+    {
+      "ticker": "PNR",
+      "yahoo_symbol": "PNR",
+      "cik": "0000077360",
+      "entity_name": "Pentair",
+      "date": "1993-06-14",
+      "ratio": 1.5
+    },
+    {
+      "ticker": "PNR",
+      "yahoo_symbol": "PNR",
+      "cik": "0000077360",
+      "entity_name": "Pentair",
+      "date": "1996-02-20",
+      "ratio": 2.0
+    },
+    {
+      "ticker": "PNR",
+      "yahoo_symbol": "PNR",
+      "cik": "0000077360",
+      "entity_name": "Pentair",
+      "date": "2004-06-09",
+      "ratio": 2.0
+    },
+    {
+      "ticker": "PNR",
+      "yahoo_symbol": "PNR",
+      "cik": "0000077360",
+      "entity_name": "Pentair",
+      "date": "2018-05-01",
+      "ratio": 1.489
+    }
+  ],
+  "missing_fields": [],
+  "empty_reason": null,
+  "attempts_used": 1,
+  "retrieved_at": "2026-11-27T16:19:18.904487+00:00",
+  "error": null
+}

@@ -1,0 +1,18 @@
+{
+  "status": "ok",
+  "records": [
+    {
+      "ticker": "VTR",
+      "yahoo_symbol": "VTR",
+      "cik": "0000740260",
+      "entity_name": "Ventas",
+      "date": "2015-08-18",
+      "ratio": 0.8757
+    }
+  ],
+  "missing_fields": [],
+  "empty_reason": null,
+  "attempts_used": 1,
+  "retrieved_at": "2026-11-27T16:26:49.814929+00:00",
+  "error": null
+}

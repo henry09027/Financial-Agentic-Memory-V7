@@ -1,0 +1,26 @@
+{
+  "status": "ok",
+  "records": [
+    {
+      "ticker": "DRI",
+      "yahoo_symbol": "DRI",
+      "cik": "0000940944",
+      "entity_name": "Darden Restaurants",
+      "date": "2002-05-02",
+      "ratio": 1.5
+    },
+    {
+      "ticker": "DRI",
+      "yahoo_symbol": "DRI",
+      "cik": "0000940944",
+      "entity_name": "Darden Restaurants",
+      "date": "2015-11-10",
+      "ratio": 1.1186933661483387
+    }
+  ],
+  "missing_fields": [],
+  "empty_reason": null,
+  "attempts_used": 1,
+  "retrieved_at": "2026-11-27T16:03:29.925986+00:00",
+  "error": null
+}

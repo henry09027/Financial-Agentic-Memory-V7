@@ -1,0 +1,42 @@
+{
+  "status": "ok",
+  "records": [
+    {
+      "ticker": "WST",
+      "yahoo_symbol": "WST",
+      "cik": "0000105770",
+      "entity_name": "West Pharmaceutical Services",
+      "date": "1982-05-06",
+      "ratio": 2.0
+    },
+    {
+      "ticker": "WST",
+      "yahoo_symbol": "WST",
+      "cik": "0000105770",
+      "entity_name": "West Pharmaceutical Services",
+      "date": "1987-06-02",
+      "ratio": 2.0
+    },
+    {
+      "ticker": "WST",
+      "yahoo_symbol": "WST",
+      "cik": "0000105770",
+      "entity_name": "West Pharmaceutical Services",
+      "date": "2004-09-29",
+      "ratio": 2.0
+    },
+    {
+      "ticker": "WST",
+      "yahoo_symbol": "WST",
+      "cik": "0000105770",
+      "entity_name": "West Pharmaceutical Services",
+      "date": "2013-09-27",
+      "ratio": 2.0
+    }
+  ],
+  "missing_fields": [],
+  "empty_reason": null,
+  "attempts_used": 1,
+  "retrieved_at": "2026-11-27T16:27:49.963772+00:00",
+  "error": null
+}

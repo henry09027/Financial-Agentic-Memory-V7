@@ -1,0 +1,50 @@
+{
+  "status": "ok",
+  "records": [
+    {
+      "ticker": "TGT",
+      "yahoo_symbol": "TGT",
+      "cik": "0000027419",
+      "entity_name": "Target Corporation",
+      "date": "1981-12-01",
+      "ratio": 2.0
+    },
+    {
+      "ticker": "TGT",
+      "yahoo_symbol": "TGT",
+      "cik": "0000027419",
+      "entity_name": "Target Corporation",
+      "date": "1983-07-25",
+      "ratio": 2.0
+    },
+    {
+      "ticker": "TGT",
+      "yahoo_symbol": "TGT",
+      "cik": "0000027419",
+      "entity_name": "Target Corporation",
+      "date": "1996-07-18",
+      "ratio": 3.0
+    },
+    {
+      "ticker": "TGT",
+      "yahoo_symbol": "TGT",
+      "cik": "0000027419",
+      "entity_name": "Target Corporation",
+      "date": "1998-05-01",
+      "ratio": 2.0
+    },
+    {
+      "ticker": "TGT",
+      "yahoo_symbol": "TGT",
+      "cik": "0000027419",
+      "entity_name": "Target Corporation",
+      "date": "2000-07-20",
+      "ratio": 2.0
+    }
+  ],
+  "missing_fields": [],
+  "empty_reason": null,
+  "attempts_used": 1,
+  "retrieved_at": "2026-11-27T16:23:36.870978+00:00",
+  "error": null
+}

@@ -1,0 +1,50 @@
+{
+  "status": "ok",
+  "records": [
+    {
+      "ticker": "BAX",
+      "yahoo_symbol": "BAX",
+      "cik": "0000010456",
+      "entity_name": "Baxter International",
+      "date": "1981-11-09",
+      "ratio": 2.0
+    },
+    {
+      "ticker": "BAX",
+      "yahoo_symbol": "BAX",
+      "cik": "0000010456",
+      "entity_name": "Baxter International",
+      "date": "1983-11-18",
+      "ratio": 2.0
+    },
+    {
+      "ticker": "BAX",
+      "yahoo_symbol": "BAX",
+      "cik": "0000010456",
+      "entity_name": "Baxter International",
+      "date": "1992-12-01",
+      "ratio": 1.1010426874249915
+    },
+    {
+      "ticker": "BAX",
+      "yahoo_symbol": "BAX",
+      "cik": "0000010456",
+      "entity_name": "Baxter International",
+      "date": "2001-05-31",
+      "ratio": 2.0
+    },
+    {
+      "ticker": "BAX",
+      "yahoo_symbol": "BAX",
+      "cik": "0000010456",
+      "entity_name": "Baxter International",
+      "date": "2015-07-01",
+      "ratio": 1.841
+    }
+  ],
+  "missing_fields": [],
+  "empty_reason": null,
+  "attempts_used": 1,
+  "retrieved_at": "2026-11-27T15:57:36.914075+00:00",
+  "error": null
+}

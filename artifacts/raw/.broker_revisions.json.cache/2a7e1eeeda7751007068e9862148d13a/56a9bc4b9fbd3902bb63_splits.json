@@ -1,0 +1,18 @@
+{
+  "status": "ok",
+  "records": [
+    {
+      "ticker": "CMG",
+      "yahoo_symbol": "CMG",
+      "cik": "0001058090",
+      "entity_name": "Chipotle Mexican Grill",
+      "date": "2024-06-26",
+      "ratio": 50.0
+    }
+  ],
+  "missing_fields": [],
+  "empty_reason": null,
+  "attempts_used": 1,
+  "retrieved_at": "2026-11-27T16:00:37.890971+00:00",
+  "error": null
+}

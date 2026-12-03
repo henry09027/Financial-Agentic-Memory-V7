@@ -1,0 +1,26 @@
+{
+  "status": "ok",
+  "records": [
+    {
+      "ticker": "SO",
+      "yahoo_symbol": "SO",
+      "cik": "0000092122",
+      "entity_name": "Southern Company",
+      "date": "1994-03-01",
+      "ratio": 2.0
+    },
+    {
+      "ticker": "SO",
+      "yahoo_symbol": "SO",
+      "cik": "0000092122",
+      "entity_name": "Southern Company",
+      "date": "2001-04-03",
+      "ratio": 1.636929120969062
+    }
+  ],
+  "missing_fields": [],
+  "empty_reason": null,
+  "attempts_used": 1,
+  "retrieved_at": "2026-11-27T16:21:58.695809+00:00",
+  "error": null
+}

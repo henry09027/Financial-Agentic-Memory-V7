@@ -1,0 +1,66 @@
+{
+  "status": "ok",
+  "records": [
+    {
+      "ticker": "JNJ",
+      "yahoo_symbol": "JNJ",
+      "cik": "0000200406",
+      "entity_name": "Johnson & Johnson",
+      "date": "1967-06-19",
+      "ratio": 3.0
+    },
+    {
+      "ticker": "JNJ",
+      "yahoo_symbol": "JNJ",
+      "cik": "0000200406",
+      "entity_name": "Johnson & Johnson",
+      "date": "1970-05-18",
+      "ratio": 3.0
+    },
+    {
+      "ticker": "JNJ",
+      "yahoo_symbol": "JNJ",
+      "cik": "0000200406",
+      "entity_name": "Johnson & Johnson",
+      "date": "1981-05-19",
+      "ratio": 3.0
+    },
+    {
+      "ticker": "JNJ",
+      "yahoo_symbol": "JNJ",
+      "cik": "0000200406",
+      "entity_name": "Johnson & Johnson",
+      "date": "1989-05-11",
+      "ratio": 2.0
+    },
+    {
+      "ticker": "JNJ",
+      "yahoo_symbol": "JNJ",
+      "cik": "0000200406",
+      "entity_name": "Johnson & Johnson",
+      "date": "1992-06-10",
+      "ratio": 2.0
+    },
+    {
+      "ticker": "JNJ",
+      "yahoo_symbol": "JNJ",
+      "cik": "0000200406",
+      "entity_name": "Johnson & Johnson",
+      "date": "1996-06-12",
+      "ratio": 2.0
+    },
+    {
+      "ticker": "JNJ",
+      "yahoo_symbol": "JNJ",
+      "cik": "0000200406",
+      "entity_name": "Johnson & Johnson",
+      "date": "2001-06-13",
+      "ratio": 2.0
+    }
+  ],
+  "missing_fields": [],
+  "empty_reason": null,
+  "attempts_used": 1,
+  "retrieved_at": "2026-11-27T16:11:45.295882+00:00",
+  "error": null
+}

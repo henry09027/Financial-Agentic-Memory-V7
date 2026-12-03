@@ -1,0 +1,58 @@
+{
+  "status": "ok",
+  "records": [
+    {
+      "ticker": "LEN",
+      "yahoo_symbol": "LEN",
+      "cik": "0000920760",
+      "entity_name": "Lennar",
+      "date": "1980-10-31",
+      "ratio": 2.0
+    },
+    {
+      "ticker": "LEN",
+      "yahoo_symbol": "LEN",
+      "cik": "0000920760",
+      "entity_name": "Lennar",
+      "date": "1992-02-26",
+      "ratio": 2.0
+    },
+    {
+      "ticker": "LEN",
+      "yahoo_symbol": "LEN",
+      "cik": "0000920760",
+      "entity_name": "Lennar",
+      "date": "1994-04-21",
+      "ratio": 1.5
+    },
+    {
+      "ticker": "LEN",
+      "yahoo_symbol": "LEN",
+      "cik": "0000920760",
+      "entity_name": "Lennar",
+      "date": "2004-01-21",
+      "ratio": 2.0
+    },
+    {
+      "ticker": "LEN",
+      "yahoo_symbol": "LEN",
+      "cik": "0000920760",
+      "entity_name": "Lennar",
+      "date": "2017-11-09",
+      "ratio": 1.017
+    },
+    {
+      "ticker": "LEN",
+      "yahoo_symbol": "LEN",
+      "cik": "0000920760",
+      "entity_name": "Lennar",
+      "date": "2025-01-21",
+      "ratio": 1.033
+    }
+  ],
+  "missing_fields": [],
+  "empty_reason": null,
+  "attempts_used": 1,
+  "retrieved_at": "2026-11-27T16:12:32.186110+00:00",
+  "error": null
+}

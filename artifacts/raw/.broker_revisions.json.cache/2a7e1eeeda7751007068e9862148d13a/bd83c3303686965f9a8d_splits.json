@@ -1,0 +1,34 @@
+{
+  "status": "ok",
+  "records": [
+    {
+      "ticker": "NOC",
+      "yahoo_symbol": "NOC",
+      "cik": "0001133421",
+      "entity_name": "Northrop Grumman",
+      "date": "1984-09-11",
+      "ratio": 3.0
+    },
+    {
+      "ticker": "NOC",
+      "yahoo_symbol": "NOC",
+      "cik": "0001133421",
+      "entity_name": "Northrop Grumman",
+      "date": "2004-06-22",
+      "ratio": 2.0
+    },
+    {
+      "ticker": "NOC",
+      "yahoo_symbol": "NOC",
+      "cik": "0001133421",
+      "entity_name": "Northrop Grumman",
+      "date": "2011-03-31",
+      "ratio": 1.1068068622025458
+    }
+  ],
+  "missing_fields": [],
+  "empty_reason": null,
+  "attempts_used": 1,
+  "retrieved_at": "2026-11-27T16:16:16.455579+00:00",
+  "error": null
+}

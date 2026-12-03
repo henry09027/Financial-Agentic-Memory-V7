@@ -1,0 +1,58 @@
+{
+  "status": "ok",
+  "records": [
+    {
+      "ticker": "FDX",
+      "yahoo_symbol": "FDX",
+      "cik": "0001048911",
+      "entity_name": "FedEx",
+      "date": "1978-09-26",
+      "ratio": 2.0
+    },
+    {
+      "ticker": "FDX",
+      "yahoo_symbol": "FDX",
+      "cik": "0001048911",
+      "entity_name": "FedEx",
+      "date": "1980-11-03",
+      "ratio": 2.0
+    },
+    {
+      "ticker": "FDX",
+      "yahoo_symbol": "FDX",
+      "cik": "0001048911",
+      "entity_name": "FedEx",
+      "date": "1983-11-01",
+      "ratio": 2.0
+    },
+    {
+      "ticker": "FDX",
+      "yahoo_symbol": "FDX",
+      "cik": "0001048911",
+      "entity_name": "FedEx",
+      "date": "1996-11-05",
+      "ratio": 2.0
+    },
+    {
+      "ticker": "FDX",
+      "yahoo_symbol": "FDX",
+      "cik": "0001048911",
+      "entity_name": "FedEx",
+      "date": "1999-05-07",
+      "ratio": 2.0
+    },
+    {
+      "ticker": "FDX",
+      "yahoo_symbol": "FDX",
+      "cik": "0001048911",
+      "entity_name": "FedEx",
+      "date": "2026-06-01",
+      "ratio": 1.241
+    }
+  ],
+  "missing_fields": [],
+  "empty_reason": null,
+  "attempts_used": 1,
+  "retrieved_at": "2026-11-27T16:06:48.074573+00:00",
+  "error": null
+}

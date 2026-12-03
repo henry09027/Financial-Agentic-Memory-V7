@@ -1,0 +1,114 @@
+{
+  "status": "ok",
+  "records": [
+    {
+      "ticker": "HBAN",
+      "yahoo_symbol": "HBAN",
+      "cik": "0000049196",
+      "entity_name": "Huntington Bancshares",
+      "date": "1981-08-25",
+      "ratio": 1.5
+    },
+    {
+      "ticker": "HBAN",
+      "yahoo_symbol": "HBAN",
+      "cik": "0000049196",
+      "entity_name": "Huntington Bancshares",
+      "date": "1985-08-01",
+      "ratio": 2.0
+    },
+    {
+      "ticker": "HBAN",
+      "yahoo_symbol": "HBAN",
+      "cik": "0000049196",
+      "entity_name": "Huntington Bancshares",
+      "date": "1987-07-06",
+      "ratio": 1.1
+    },
+    {
+      "ticker": "HBAN",
+      "yahoo_symbol": "HBAN",
+      "cik": "0000049196",
+      "entity_name": "Huntington Bancshares",
+      "date": "1988-08-01",
+      "ratio": 1.25
+    },
+    {
+      "ticker": "HBAN",
+      "yahoo_symbol": "HBAN",
+      "cik": "0000049196",
+      "entity_name": "Huntington Bancshares",
+      "date": "1989-07-03",
+      "ratio": 1.15
+    },
+    {
+      "ticker": "HBAN",
+      "yahoo_symbol": "HBAN",
+      "cik": "0000049196",
+      "entity_name": "Huntington Bancshares",
+      "date": "1990-07-03",
+      "ratio": 1.1
+    },
+    {
+      "ticker": "HBAN",
+      "yahoo_symbol": "HBAN",
+      "cik": "0000049196",
+      "entity_name": "Huntington Bancshares",
+      "date": "1992-08-03",
+      "ratio": 1.25
+    },
+    {
+      "ticker": "HBAN",
+      "yahoo_symbol": "HBAN",
+      "cik": "0000049196",
+      "entity_name": "Huntington Bancshares",
+      "date": "1994-08-01",
+      "ratio": 1.25
+    },
+    {
+      "ticker": "HBAN",
+      "yahoo_symbol": "HBAN",
+      "cik": "0000049196",
+      "entity_name": "Huntington Bancshares",
+      "date": "1996-07-12",
+      "ratio": 1.1
+    },
+    {
+      "ticker": "HBAN",
+      "yahoo_symbol": "HBAN",
+      "cik": "0000049196",
+      "entity_name": "Huntington Bancshares",
+      "date": "1997-07-11",
+      "ratio": 1.1
+    },
+    {
+      "ticker": "HBAN",
+      "yahoo_symbol": "HBAN",
+      "cik": "0000049196",
+      "entity_name": "Huntington Bancshares",
+      "date": "1998-07-13",
+      "ratio": 1.1
+    },
+    {
+      "ticker": "HBAN",
+      "yahoo_symbol": "HBAN",
+      "cik": "0000049196",
+      "entity_name": "Huntington Bancshares",
+      "date": "1999-07-12",
+      "ratio": 1.1
+    },
+    {
+      "ticker": "HBAN",
+      "yahoo_symbol": "HBAN",
+      "cik": "0000049196",
+      "entity_name": "Huntington Bancshares",
+      "date": "2000-07-12",
+      "ratio": 1.1
+    }
+  ],
+  "missing_fields": [],
+  "empty_reason": null,
+  "attempts_used": 1,
+  "retrieved_at": "2026-11-27T16:09:20.507777+00:00",
+  "error": null
+}

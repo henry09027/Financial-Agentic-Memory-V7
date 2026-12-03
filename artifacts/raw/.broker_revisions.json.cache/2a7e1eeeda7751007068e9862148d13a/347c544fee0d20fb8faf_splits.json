@@ -1,0 +1,18 @@
+{
+  "status": "ok",
+  "records": [
+    {
+      "ticker": "EXPE",
+      "yahoo_symbol": "EXPE",
+      "cik": "0001324424",
+      "entity_name": "Expedia Group",
+      "date": "2011-12-21",
+      "ratio": 0.5
+    }
+  ],
+  "missing_fields": [],
+  "empty_reason": null,
+  "attempts_used": 1,
+  "retrieved_at": "2026-11-27T16:06:20.629779+00:00",
+  "error": null
+}

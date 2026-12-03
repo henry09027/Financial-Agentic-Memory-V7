@@ -1,0 +1,34 @@
+{
+  "status": "ok",
+  "records": [
+    {
+      "ticker": "EOG",
+      "yahoo_symbol": "EOG",
+      "cik": "0000821189",
+      "entity_name": "EOG Resources",
+      "date": "1994-06-16",
+      "ratio": 2.0
+    },
+    {
+      "ticker": "EOG",
+      "yahoo_symbol": "EOG",
+      "cik": "0000821189",
+      "entity_name": "EOG Resources",
+      "date": "2005-03-02",
+      "ratio": 2.0
+    },
+    {
+      "ticker": "EOG",
+      "yahoo_symbol": "EOG",
+      "cik": "0000821189",
+      "entity_name": "EOG Resources",
+      "date": "2014-04-01",
+      "ratio": 2.0
+    }
+  ],
+  "missing_fields": [],
+  "empty_reason": null,
+  "attempts_used": 1,
+  "retrieved_at": "2026-11-27T16:04:36.417984+00:00",
+  "error": null
+}

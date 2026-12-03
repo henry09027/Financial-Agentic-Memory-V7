@@ -1,0 +1,42 @@
+{
+  "status": "ok",
+  "records": [
+    {
+      "ticker": "LH",
+      "yahoo_symbol": "LH",
+      "cik": "0000920148",
+      "entity_name": "Labcorp",
+      "date": "2000-05-04",
+      "ratio": 0.1
+    },
+    {
+      "ticker": "LH",
+      "yahoo_symbol": "LH",
+      "cik": "0000920148",
+      "entity_name": "Labcorp",
+      "date": "2001-06-12",
+      "ratio": 2.0
+    },
+    {
+      "ticker": "LH",
+      "yahoo_symbol": "LH",
+      "cik": "0000920148",
+      "entity_name": "Labcorp",
+      "date": "2002-05-13",
+      "ratio": 2.0
+    },
+    {
+      "ticker": "LH",
+      "yahoo_symbol": "LH",
+      "cik": "0000920148",
+      "entity_name": "Labcorp",
+      "date": "2023-07-03",
+      "ratio": 1.164
+    }
+  ],
+  "missing_fields": [],
+  "empty_reason": null,
+  "attempts_used": 1,
+  "retrieved_at": "2026-11-27T16:12:34.038569+00:00",
+  "error": null
+}

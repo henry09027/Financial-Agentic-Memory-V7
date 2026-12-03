@@ -1,0 +1,18 @@
+{
+  "status": "ok",
+  "records": [
+    {
+      "ticker": "APTV",
+      "yahoo_symbol": "APTV",
+      "cik": "0001521332",
+      "entity_name": "Aptiv",
+      "date": "2017-12-05",
+      "ratio": 1.193
+    }
+  ],
+  "missing_fields": [],
+  "empty_reason": null,
+  "attempts_used": 1,
+  "retrieved_at": "2026-11-27T15:57:03.003821+00:00",
+  "error": null
+}

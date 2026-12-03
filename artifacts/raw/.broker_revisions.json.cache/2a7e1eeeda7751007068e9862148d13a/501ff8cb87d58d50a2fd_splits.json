@@ -1,0 +1,18 @@
+{
+  "status": "ok",
+  "records": [
+    {
+      "ticker": "CB",
+      "yahoo_symbol": "CB",
+      "cik": "0000896159",
+      "entity_name": "Chubb Limited",
+      "date": "1998-03-03",
+      "ratio": 3.0
+    }
+  ],
+  "missing_fields": [],
+  "empty_reason": null,
+  "attempts_used": 1,
+  "retrieved_at": "2026-11-27T15:59:15.705170+00:00",
+  "error": null
+}

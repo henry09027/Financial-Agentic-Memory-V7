@@ -1,0 +1,114 @@
+{
+  "status": "ok",
+  "records": [
+    {
+      "ticker": "HD",
+      "yahoo_symbol": "HD",
+      "cik": "0000354950",
+      "entity_name": "Home Depot (The)",
+      "date": "1982-01-20",
+      "ratio": 1.5
+    },
+    {
+      "ticker": "HD",
+      "yahoo_symbol": "HD",
+      "cik": "0000354950",
+      "entity_name": "Home Depot (The)",
+      "date": "1982-05-11",
+      "ratio": 1.25
+    },
+    {
+      "ticker": "HD",
+      "yahoo_symbol": "HD",
+      "cik": "0000354950",
+      "entity_name": "Home Depot (The)",
+      "date": "1982-12-08",
+      "ratio": 2.0
+    },
+    {
+      "ticker": "HD",
+      "yahoo_symbol": "HD",
+      "cik": "0000354950",
+      "entity_name": "Home Depot (The)",
+      "date": "1983-06-09",
+      "ratio": 2.0
+    },
+    {
+      "ticker": "HD",
+      "yahoo_symbol": "HD",
+      "cik": "0000354950",
+      "entity_name": "Home Depot (The)",
+      "date": "1987-09-22",
+      "ratio": 1.5
+    },
+    {
+      "ticker": "HD",
+      "yahoo_symbol": "HD",
+      "cik": "0000354950",
+      "entity_name": "Home Depot (The)",
+      "date": "1989-07-03",
+      "ratio": 1.5
+    },
+    {
+      "ticker": "HD",
+      "yahoo_symbol": "HD",
+      "cik": "0000354950",
+      "entity_name": "Home Depot (The)",
+      "date": "1990-07-06",
+      "ratio": 1.5
+    },
+    {
+      "ticker": "HD",
+      "yahoo_symbol": "HD",
+      "cik": "0000354950",
+      "entity_name": "Home Depot (The)",
+      "date": "1991-06-26",
+      "ratio": 1.5
+    },
+    {
+      "ticker": "HD",
+      "yahoo_symbol": "HD",
+      "cik": "0000354950",
+      "entity_name": "Home Depot (The)",
+      "date": "1992-07-02",
+      "ratio": 1.5
+    },
+    {
+      "ticker": "HD",
+      "yahoo_symbol": "HD",
+      "cik": "0000354950",
+      "entity_name": "Home Depot (The)",
+      "date": "1993-04-14",
+      "ratio": 1.3333333333333333
+    },
+    {
+      "ticker": "HD",
+      "yahoo_symbol": "HD",
+      "cik": "0000354950",
+      "entity_name": "Home Depot (The)",
+      "date": "1997-07-07",
+      "ratio": 1.5
+    },
+    {
+      "ticker": "HD",
+      "yahoo_symbol": "HD",
+      "cik": "0000354950",
+      "entity_name": "Home Depot (The)",
+      "date": "1998-07-06",
+      "ratio": 2.0
+    },
+    {
+      "ticker": "HD",
+      "yahoo_symbol": "HD",
+      "cik": "0000354950",
+      "entity_name": "Home Depot (The)",
+      "date": "1999-12-31",
+      "ratio": 1.5
+    }
+  ],
+  "missing_fields": [],
+  "empty_reason": null,
+  "attempts_used": 1,
+  "retrieved_at": "2026-11-27T16:09:25.178233+00:00",
+  "error": null
+}

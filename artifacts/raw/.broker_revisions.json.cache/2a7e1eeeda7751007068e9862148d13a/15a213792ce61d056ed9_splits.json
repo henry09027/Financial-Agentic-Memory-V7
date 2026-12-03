@@ -1,0 +1,42 @@
+{
+  "status": "ok",
+  "records": [
+    {
+      "ticker": "PPG",
+      "yahoo_symbol": "PPG",
+      "cik": "0000079879",
+      "entity_name": "PPG Industries",
+      "date": "1983-09-13",
+      "ratio": 2.0
+    },
+    {
+      "ticker": "PPG",
+      "yahoo_symbol": "PPG",
+      "cik": "0000079879",
+      "entity_name": "PPG Industries",
+      "date": "1987-03-13",
+      "ratio": 2.0
+    },
+    {
+      "ticker": "PPG",
+      "yahoo_symbol": "PPG",
+      "cik": "0000079879",
+      "entity_name": "PPG Industries",
+      "date": "1994-06-13",
+      "ratio": 2.0
+    },
+    {
+      "ticker": "PPG",
+      "yahoo_symbol": "PPG",
+      "cik": "0000079879",
+      "entity_name": "PPG Industries",
+      "date": "2015-06-15",
+      "ratio": 2.0
+    }
+  ],
+  "missing_fields": [],
+  "empty_reason": null,
+  "attempts_used": 1,
+  "retrieved_at": "2026-11-27T16:19:26.468606+00:00",
+  "error": null
+}

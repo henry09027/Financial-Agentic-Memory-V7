@@ -1,0 +1,42 @@
+{
+  "status": "ok",
+  "records": [
+    {
+      "ticker": "APD",
+      "yahoo_symbol": "APD",
+      "cik": "0000002969",
+      "entity_name": "Air Products",
+      "date": "1986-06-06",
+      "ratio": 2.0
+    },
+    {
+      "ticker": "APD",
+      "yahoo_symbol": "APD",
+      "cik": "0000002969",
+      "entity_name": "Air Products",
+      "date": "1992-03-10",
+      "ratio": 2.0
+    },
+    {
+      "ticker": "APD",
+      "yahoo_symbol": "APD",
+      "cik": "0000002969",
+      "entity_name": "Air Products",
+      "date": "1998-06-16",
+      "ratio": 2.0
+    },
+    {
+      "ticker": "APD",
+      "yahoo_symbol": "APD",
+      "cik": "0000002969",
+      "entity_name": "Air Products",
+      "date": "2016-10-03",
+      "ratio": 1.081
+    }
+  ],
+  "missing_fields": [],
+  "empty_reason": null,
+  "attempts_used": 1,
+  "retrieved_at": "2026-11-27T15:56:55.186057+00:00",
+  "error": null
+}

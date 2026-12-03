@@ -1,0 +1,18 @@
+{
+  "status": "ok",
+  "records": [
+    {
+      "ticker": "AVGO",
+      "yahoo_symbol": "AVGO",
+      "cik": "0001730168",
+      "entity_name": "Broadcom",
+      "date": "2024-07-15",
+      "ratio": 10.0
+    }
+  ],
+  "missing_fields": [],
+  "empty_reason": null,
+  "attempts_used": 1,
+  "retrieved_at": "2026-11-27T15:57:11.582799+00:00",
+  "error": null
+}

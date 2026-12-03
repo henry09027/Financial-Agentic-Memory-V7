@@ -1,0 +1,26 @@
+{
+  "status": "ok",
+  "records": [
+    {
+      "ticker": "SNPS",
+      "yahoo_symbol": "SNPS",
+      "cik": "0000883241",
+      "entity_name": "Synopsys",
+      "date": "1995-09-11",
+      "ratio": 2.0
+    },
+    {
+      "ticker": "SNPS",
+      "yahoo_symbol": "SNPS",
+      "cik": "0000883241",
+      "entity_name": "Synopsys",
+      "date": "2003-09-24",
+      "ratio": 2.0
+    }
+  ],
+  "missing_fields": [],
+  "empty_reason": null,
+  "attempts_used": 1,
+  "retrieved_at": "2026-11-27T16:21:46.152108+00:00",
+  "error": null
+}

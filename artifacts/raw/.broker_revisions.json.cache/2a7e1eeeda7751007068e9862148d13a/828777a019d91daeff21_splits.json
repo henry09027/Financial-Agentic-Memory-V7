@@ -1,0 +1,18 @@
+{
+  "status": "ok",
+  "records": [
+    {
+      "ticker": "MA",
+      "yahoo_symbol": "MA",
+      "cik": "0001141391",
+      "entity_name": "Mastercard",
+      "date": "2014-01-22",
+      "ratio": 10.0
+    }
+  ],
+  "missing_fields": [],
+  "empty_reason": null,
+  "attempts_used": 1,
+  "retrieved_at": "2026-11-27T16:13:36.727969+00:00",
+  "error": null
+}

@@ -1,0 +1,18 @@
+{
+  "status": "ok",
+  "records": [
+    {
+      "ticker": "RSG",
+      "yahoo_symbol": "RSG",
+      "cik": "0001060391",
+      "entity_name": "Republic Services",
+      "date": "2007-03-19",
+      "ratio": 1.5
+    }
+  ],
+  "missing_fields": [],
+  "empty_reason": null,
+  "attempts_used": 1,
+  "retrieved_at": "2026-11-27T16:20:46.647827+00:00",
+  "error": null
+}

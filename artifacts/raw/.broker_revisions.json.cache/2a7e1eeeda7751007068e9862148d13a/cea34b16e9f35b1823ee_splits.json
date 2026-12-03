@@ -1,0 +1,42 @@
+{
+  "status": "ok",
+  "records": [
+    {
+      "ticker": "PH",
+      "yahoo_symbol": "PH",
+      "cik": "0000076334",
+      "entity_name": "Parker Hannifin",
+      "date": "1986-06-09",
+      "ratio": 1.5
+    },
+    {
+      "ticker": "PH",
+      "yahoo_symbol": "PH",
+      "cik": "0000076334",
+      "entity_name": "Parker Hannifin",
+      "date": "1995-06-02",
+      "ratio": 1.5
+    },
+    {
+      "ticker": "PH",
+      "yahoo_symbol": "PH",
+      "cik": "0000076334",
+      "entity_name": "Parker Hannifin",
+      "date": "1997-09-08",
+      "ratio": 1.5
+    },
+    {
+      "ticker": "PH",
+      "yahoo_symbol": "PH",
+      "cik": "0000076334",
+      "entity_name": "Parker Hannifin",
+      "date": "2007-10-02",
+      "ratio": 1.5
+    }
+  ],
+  "missing_fields": [],
+  "empty_reason": null,
+  "attempts_used": 1,
+  "retrieved_at": "2026-11-27T16:18:34.414070+00:00",
+  "error": null
+}

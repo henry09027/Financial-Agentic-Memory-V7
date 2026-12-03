@@ -1,0 +1,34 @@
+{
+  "status": "ok",
+  "records": [
+    {
+      "ticker": "HST",
+      "yahoo_symbol": "HST",
+      "cik": "0001070750",
+      "entity_name": "Host Hotels & Resorts",
+      "date": "1986-06-23",
+      "ratio": 5.0
+    },
+    {
+      "ticker": "HST",
+      "yahoo_symbol": "HST",
+      "cik": "0001070750",
+      "entity_name": "Host Hotels & Resorts",
+      "date": "1996-01-02",
+      "ratio": 1.122334455667789
+    },
+    {
+      "ticker": "HST",
+      "yahoo_symbol": "HST",
+      "cik": "0001070750",
+      "entity_name": "Host Hotels & Resorts",
+      "date": "2009-11-04",
+      "ratio": 1.0215
+    }
+  ],
+  "missing_fields": [],
+  "empty_reason": null,
+  "attempts_used": 1,
+  "retrieved_at": "2026-11-27T16:09:58.430843+00:00",
+  "error": null
+}

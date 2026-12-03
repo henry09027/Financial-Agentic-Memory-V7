@@ -1,0 +1,82 @@
+{
+  "status": "ok",
+  "records": [
+    {
+      "ticker": "AMAT",
+      "yahoo_symbol": "AMAT",
+      "cik": "0000006951",
+      "entity_name": "Applied Materials",
+      "date": "1980-04-02",
+      "ratio": 1.5
+    },
+    {
+      "ticker": "AMAT",
+      "yahoo_symbol": "AMAT",
+      "cik": "0000006951",
+      "entity_name": "Applied Materials",
+      "date": "1981-02-06",
+      "ratio": 1.5
+    },
+    {
+      "ticker": "AMAT",
+      "yahoo_symbol": "AMAT",
+      "cik": "0000006951",
+      "entity_name": "Applied Materials",
+      "date": "1986-05-16",
+      "ratio": 2.0
+    },
+    {
+      "ticker": "AMAT",
+      "yahoo_symbol": "AMAT",
+      "cik": "0000006951",
+      "entity_name": "Applied Materials",
+      "date": "1992-04-07",
+      "ratio": 2.0
+    },
+    {
+      "ticker": "AMAT",
+      "yahoo_symbol": "AMAT",
+      "cik": "0000006951",
+      "entity_name": "Applied Materials",
+      "date": "1993-10-06",
+      "ratio": 2.0
+    },
+    {
+      "ticker": "AMAT",
+      "yahoo_symbol": "AMAT",
+      "cik": "0000006951",
+      "entity_name": "Applied Materials",
+      "date": "1995-10-13",
+      "ratio": 2.0
+    },
+    {
+      "ticker": "AMAT",
+      "yahoo_symbol": "AMAT",
+      "cik": "0000006951",
+      "entity_name": "Applied Materials",
+      "date": "1997-10-14",
+      "ratio": 2.0
+    },
+    {
+      "ticker": "AMAT",
+      "yahoo_symbol": "AMAT",
+      "cik": "0000006951",
+      "entity_name": "Applied Materials",
+      "date": "2000-03-16",
+      "ratio": 2.0
+    },
+    {
+      "ticker": "AMAT",
+      "yahoo_symbol": "AMAT",
+      "cik": "0000006951",
+      "entity_name": "Applied Materials",
+      "date": "2002-04-17",
+      "ratio": 2.0
+    }
+  ],
+  "missing_fields": [],
+  "empty_reason": null,
+  "attempts_used": 1,
+  "retrieved_at": "2026-11-27T15:56:12.579734+00:00",
+  "error": null
+}

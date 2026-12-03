@@ -1,0 +1,18 @@
+{
+  "status": "ok",
+  "records": [
+    {
+      "ticker": "A",
+      "yahoo_symbol": "A",
+      "cik": "0001090872",
+      "entity_name": "Agilent Technologies",
+      "date": "2014-11-03",
+      "ratio": 1.398
+    }
+  ],
+  "missing_fields": [],
+  "empty_reason": null,
+  "attempts_used": 1,
+  "retrieved_at": "2026-11-27T15:54:21.992847+00:00",
+  "error": null
+}

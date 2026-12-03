@@ -1,0 +1,18 @@
+{
+  "status": "ok",
+  "records": [
+    {
+      "ticker": "HIG",
+      "yahoo_symbol": "HIG",
+      "cik": "0000874766",
+      "entity_name": "Hartford (The)",
+      "date": "1998-07-16",
+      "ratio": 2.0
+    }
+  ],
+  "missing_fields": [],
+  "empty_reason": null,
+  "attempts_used": 1,
+  "retrieved_at": "2026-11-27T16:09:26.982614+00:00",
+  "error": null
+}

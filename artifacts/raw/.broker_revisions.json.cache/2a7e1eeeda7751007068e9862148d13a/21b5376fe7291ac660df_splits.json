@@ -1,0 +1,50 @@
+{
+  "status": "ok",
+  "records": [
+    {
+      "ticker": "TROW",
+      "yahoo_symbol": "TROW",
+      "cik": "0001113169",
+      "entity_name": "T. Rowe Price",
+      "date": "1990-01-02",
+      "ratio": 2.0
+    },
+    {
+      "ticker": "TROW",
+      "yahoo_symbol": "TROW",
+      "cik": "0001113169",
+      "entity_name": "T. Rowe Price",
+      "date": "1993-12-01",
+      "ratio": 2.0
+    },
+    {
+      "ticker": "TROW",
+      "yahoo_symbol": "TROW",
+      "cik": "0001113169",
+      "entity_name": "T. Rowe Price",
+      "date": "1996-05-01",
+      "ratio": 2.0
+    },
+    {
+      "ticker": "TROW",
+      "yahoo_symbol": "TROW",
+      "cik": "0001113169",
+      "entity_name": "T. Rowe Price",
+      "date": "1998-05-01",
+      "ratio": 2.0
+    },
+    {
+      "ticker": "TROW",
+      "yahoo_symbol": "TROW",
+      "cik": "0001113169",
+      "entity_name": "T. Rowe Price",
+      "date": "2006-06-26",
+      "ratio": 2.0
+    }
+  ],
+  "missing_fields": [],
+  "empty_reason": null,
+  "attempts_used": 1,
+  "retrieved_at": "2026-11-27T16:24:35.824007+00:00",
+  "error": null
+}

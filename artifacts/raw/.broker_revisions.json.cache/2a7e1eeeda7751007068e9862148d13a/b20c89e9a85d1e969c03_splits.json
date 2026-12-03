@@ -1,0 +1,26 @@
+{
+  "status": "ok",
+  "records": [
+    {
+      "ticker": "CI",
+      "yahoo_symbol": "CI",
+      "cik": "0001739940",
+      "entity_name": "Cigna",
+      "date": "1998-05-18",
+      "ratio": 3.0
+    },
+    {
+      "ticker": "CI",
+      "yahoo_symbol": "CI",
+      "cik": "0001739940",
+      "entity_name": "Cigna",
+      "date": "2007-06-05",
+      "ratio": 3.0
+    }
+  ],
+  "missing_fields": [],
+  "empty_reason": null,
+  "attempts_used": 1,
+  "retrieved_at": "2026-11-27T16:00:06.809625+00:00",
+  "error": null
+}

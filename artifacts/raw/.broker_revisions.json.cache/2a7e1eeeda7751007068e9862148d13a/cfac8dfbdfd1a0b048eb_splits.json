@@ -1,0 +1,58 @@
+{
+  "status": "ok",
+  "records": [
+    {
+      "ticker": "NKE",
+      "yahoo_symbol": "NKE",
+      "cik": "0000320187",
+      "entity_name": "Nike, Inc.",
+      "date": "1990-10-08",
+      "ratio": 2.0
+    },
+    {
+      "ticker": "NKE",
+      "yahoo_symbol": "NKE",
+      "cik": "0000320187",
+      "entity_name": "Nike, Inc.",
+      "date": "1995-10-31",
+      "ratio": 2.0
+    },
+    {
+      "ticker": "NKE",
+      "yahoo_symbol": "NKE",
+      "cik": "0000320187",
+      "entity_name": "Nike, Inc.",
+      "date": "1996-10-24",
+      "ratio": 2.0
+    },
+    {
+      "ticker": "NKE",
+      "yahoo_symbol": "NKE",
+      "cik": "0000320187",
+      "entity_name": "Nike, Inc.",
+      "date": "2007-04-03",
+      "ratio": 2.0
+    },
+    {
+      "ticker": "NKE",
+      "yahoo_symbol": "NKE",
+      "cik": "0000320187",
+      "entity_name": "Nike, Inc.",
+      "date": "2012-12-26",
+      "ratio": 2.0
+    },
+    {
+      "ticker": "NKE",
+      "yahoo_symbol": "NKE",
+      "cik": "0000320187",
+      "entity_name": "Nike, Inc.",
+      "date": "2015-12-24",
+      "ratio": 2.0
+    }
+  ],
+  "missing_fields": [],
+  "empty_reason": null,
+  "attempts_used": 1,
+  "retrieved_at": "2026-11-27T16:16:01.874492+00:00",
+  "error": null
+}

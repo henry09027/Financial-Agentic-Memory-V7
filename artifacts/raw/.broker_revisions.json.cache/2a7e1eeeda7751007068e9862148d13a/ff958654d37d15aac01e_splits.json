@@ -1,0 +1,50 @@
+{
+  "status": "ok",
+  "records": [
+    {
+      "ticker": "NDSN",
+      "yahoo_symbol": "NDSN",
+      "cik": "0000072331",
+      "entity_name": "Nordson Corporation",
+      "date": "1984-01-04",
+      "ratio": 1.5
+    },
+    {
+      "ticker": "NDSN",
+      "yahoo_symbol": "NDSN",
+      "cik": "0000072331",
+      "entity_name": "Nordson Corporation",
+      "date": "1987-05-01",
+      "ratio": 1.5
+    },
+    {
+      "ticker": "NDSN",
+      "yahoo_symbol": "NDSN",
+      "cik": "0000072331",
+      "entity_name": "Nordson Corporation",
+      "date": "1991-09-25",
+      "ratio": 2.0
+    },
+    {
+      "ticker": "NDSN",
+      "yahoo_symbol": "NDSN",
+      "cik": "0000072331",
+      "entity_name": "Nordson Corporation",
+      "date": "2000-09-13",
+      "ratio": 2.0
+    },
+    {
+      "ticker": "NDSN",
+      "yahoo_symbol": "NDSN",
+      "cik": "0000072331",
+      "entity_name": "Nordson Corporation",
+      "date": "2011-04-13",
+      "ratio": 2.0
+    }
+  ],
+  "missing_fields": [],
+  "empty_reason": null,
+  "attempts_used": 1,
+  "retrieved_at": "2026-11-27T16:15:51.068219+00:00",
+  "error": null
+}

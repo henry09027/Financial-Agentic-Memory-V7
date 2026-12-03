@@ -1,0 +1,18 @@
+{
+  "status": "ok",
+  "records": [
+    {
+      "ticker": "LDOS",
+      "yahoo_symbol": "LDOS",
+      "cik": "0001336920",
+      "entity_name": "Leidos",
+      "date": "2013-09-30",
+      "ratio": 0.405
+    }
+  ],
+  "missing_fields": [],
+  "empty_reason": null,
+  "attempts_used": 1,
+  "retrieved_at": "2026-11-27T16:12:29.312780+00:00",
+  "error": null
+}

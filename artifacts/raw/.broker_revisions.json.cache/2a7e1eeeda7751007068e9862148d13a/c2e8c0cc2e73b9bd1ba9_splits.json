@@ -1,0 +1,90 @@
+{
+  "status": "ok",
+  "records": [
+    {
+      "ticker": "C",
+      "yahoo_symbol": "C",
+      "cik": "0000831001",
+      "entity_name": "Citigroup",
+      "date": "1987-03-13",
+      "ratio": 2.0
+    },
+    {
+      "ticker": "C",
+      "yahoo_symbol": "C",
+      "cik": "0000831001",
+      "entity_name": "Citigroup",
+      "date": "1993-03-01",
+      "ratio": 1.5
+    },
+    {
+      "ticker": "C",
+      "yahoo_symbol": "C",
+      "cik": "0000831001",
+      "entity_name": "Citigroup",
+      "date": "1993-08-30",
+      "ratio": 1.3333333333333333
+    },
+    {
+      "ticker": "C",
+      "yahoo_symbol": "C",
+      "cik": "0000831001",
+      "entity_name": "Citigroup",
+      "date": "1995-10-03",
+      "ratio": 1.0040160642570282
+    },
+    {
+      "ticker": "C",
+      "yahoo_symbol": "C",
+      "cik": "0000831001",
+      "entity_name": "Citigroup",
+      "date": "1996-05-28",
+      "ratio": 1.5
+    },
+    {
+      "ticker": "C",
+      "yahoo_symbol": "C",
+      "cik": "0000831001",
+      "entity_name": "Citigroup",
+      "date": "1996-11-25",
+      "ratio": 1.3333333333333333
+    },
+    {
+      "ticker": "C",
+      "yahoo_symbol": "C",
+      "cik": "0000831001",
+      "entity_name": "Citigroup",
+      "date": "1997-11-20",
+      "ratio": 1.5
+    },
+    {
+      "ticker": "C",
+      "yahoo_symbol": "C",
+      "cik": "0000831001",
+      "entity_name": "Citigroup",
+      "date": "1999-06-01",
+      "ratio": 1.5
+    },
+    {
+      "ticker": "C",
+      "yahoo_symbol": "C",
+      "cik": "0000831001",
+      "entity_name": "Citigroup",
+      "date": "2000-08-28",
+      "ratio": 1.3333333333333333
+    },
+    {
+      "ticker": "C",
+      "yahoo_symbol": "C",
+      "cik": "0000831001",
+      "entity_name": "Citigroup",
+      "date": "2011-05-09",
+      "ratio": 0.1
+    }
+  ],
+  "missing_fields": [],
+  "empty_reason": null,
+  "attempts_used": 1,
+  "retrieved_at": "2026-11-27T15:58:54.943857+00:00",
+  "error": null
+}

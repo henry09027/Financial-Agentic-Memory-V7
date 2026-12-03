@@ -1,0 +1,58 @@
+{
+  "status": "ok",
+  "records": [
+    {
+      "ticker": "PTC",
+      "yahoo_symbol": "PTC",
+      "cik": "0000857005",
+      "entity_name": "PTC Inc.",
+      "date": "1991-06-28",
+      "ratio": 1.5
+    },
+    {
+      "ticker": "PTC",
+      "yahoo_symbol": "PTC",
+      "cik": "0000857005",
+      "entity_name": "PTC Inc.",
+      "date": "1992-02-26",
+      "ratio": 2.0
+    },
+    {
+      "ticker": "PTC",
+      "yahoo_symbol": "PTC",
+      "cik": "0000857005",
+      "entity_name": "PTC Inc.",
+      "date": "1993-02-26",
+      "ratio": 2.0
+    },
+    {
+      "ticker": "PTC",
+      "yahoo_symbol": "PTC",
+      "cik": "0000857005",
+      "entity_name": "PTC Inc.",
+      "date": "1996-03-01",
+      "ratio": 2.0
+    },
+    {
+      "ticker": "PTC",
+      "yahoo_symbol": "PTC",
+      "cik": "0000857005",
+      "entity_name": "PTC Inc.",
+      "date": "1998-03-09",
+      "ratio": 2.0
+    },
+    {
+      "ticker": "PTC",
+      "yahoo_symbol": "PTC",
+      "cik": "0000857005",
+      "entity_name": "PTC Inc.",
+      "date": "2006-02-28",
+      "ratio": 0.4
+    }
+  ],
+  "missing_fields": [],
+  "empty_reason": null,
+  "attempts_used": 1,
+  "retrieved_at": "2026-11-27T16:19:45.537167+00:00",
+  "error": null
+}

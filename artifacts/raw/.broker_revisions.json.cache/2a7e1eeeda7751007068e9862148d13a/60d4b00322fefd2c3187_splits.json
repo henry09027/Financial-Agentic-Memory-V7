@@ -1,0 +1,42 @@
+{
+  "status": "ok",
+  "records": [
+    {
+      "ticker": "MRSH",
+      "yahoo_symbol": "MRSH",
+      "cik": "0000062709",
+      "entity_name": "Marsh McLennan",
+      "date": "1986-05-15",
+      "ratio": 2.0
+    },
+    {
+      "ticker": "MRSH",
+      "yahoo_symbol": "MRSH",
+      "cik": "0000062709",
+      "entity_name": "Marsh McLennan",
+      "date": "1997-06-30",
+      "ratio": 2.0
+    },
+    {
+      "ticker": "MRSH",
+      "yahoo_symbol": "MRSH",
+      "cik": "0000062709",
+      "entity_name": "Marsh McLennan",
+      "date": "1998-06-29",
+      "ratio": 1.5
+    },
+    {
+      "ticker": "MRSH",
+      "yahoo_symbol": "MRSH",
+      "cik": "0000062709",
+      "entity_name": "Marsh McLennan",
+      "date": "2002-07-01",
+      "ratio": 2.0
+    }
+  ],
+  "missing_fields": [],
+  "empty_reason": null,
+  "attempts_used": 1,
+  "retrieved_at": "2026-11-27T16:14:59.933572+00:00",
+  "error": null
+}

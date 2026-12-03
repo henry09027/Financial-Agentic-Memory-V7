@@ -1,0 +1,18 @@
+{
+  "status": "ok",
+  "records": [
+    {
+      "ticker": "FCX",
+      "yahoo_symbol": "FCX",
+      "cik": "0000831259",
+      "entity_name": "Freeport-McMoRan",
+      "date": "2011-02-02",
+      "ratio": 2.0
+    }
+  ],
+  "missing_fields": [],
+  "empty_reason": null,
+  "attempts_used": 1,
+  "retrieved_at": "2026-11-27T16:06:43.178633+00:00",
+  "error": null
+}

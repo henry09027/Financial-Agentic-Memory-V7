@@ -1,0 +1,74 @@
+{
+  "status": "ok",
+  "records": [
+    {
+      "ticker": "RJF",
+      "yahoo_symbol": "RJF",
+      "cik": "0000720005",
+      "entity_name": "Raymond James Financial",
+      "date": "1991-04-22",
+      "ratio": 1.5
+    },
+    {
+      "ticker": "RJF",
+      "yahoo_symbol": "RJF",
+      "cik": "0000720005",
+      "entity_name": "Raymond James Financial",
+      "date": "1992-02-04",
+      "ratio": 1.5
+    },
+    {
+      "ticker": "RJF",
+      "yahoo_symbol": "RJF",
+      "cik": "0000720005",
+      "entity_name": "Raymond James Financial",
+      "date": "1993-11-16",
+      "ratio": 1.5
+    },
+    {
+      "ticker": "RJF",
+      "yahoo_symbol": "RJF",
+      "cik": "0000720005",
+      "entity_name": "Raymond James Financial",
+      "date": "1997-04-04",
+      "ratio": 1.5
+    },
+    {
+      "ticker": "RJF",
+      "yahoo_symbol": "RJF",
+      "cik": "0000720005",
+      "entity_name": "Raymond James Financial",
+      "date": "1998-04-03",
+      "ratio": 1.5
+    },
+    {
+      "ticker": "RJF",
+      "yahoo_symbol": "RJF",
+      "cik": "0000720005",
+      "entity_name": "Raymond James Financial",
+      "date": "2004-03-25",
+      "ratio": 1.5
+    },
+    {
+      "ticker": "RJF",
+      "yahoo_symbol": "RJF",
+      "cik": "0000720005",
+      "entity_name": "Raymond James Financial",
+      "date": "2006-03-23",
+      "ratio": 1.5
+    },
+    {
+      "ticker": "RJF",
+      "yahoo_symbol": "RJF",
+      "cik": "0000720005",
+      "entity_name": "Raymond James Financial",
+      "date": "2021-09-22",
+      "ratio": 1.5
+    }
+  ],
+  "missing_fields": [],
+  "empty_reason": null,
+  "attempts_used": 1,
+  "retrieved_at": "2026-11-27T16:20:22.486843+00:00",
+  "error": null
+}

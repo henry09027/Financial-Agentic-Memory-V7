@@ -1,0 +1,18 @@
+{
+  "status": "ok",
+  "records": [
+    {
+      "ticker": "CF",
+      "yahoo_symbol": "CF",
+      "cik": "0001324404",
+      "entity_name": "CF Industries",
+      "date": "2015-06-18",
+      "ratio": 5.0
+    }
+  ],
+  "missing_fields": [],
+  "empty_reason": null,
+  "attempts_used": 1,
+  "retrieved_at": "2026-11-27T15:59:51.764502+00:00",
+  "error": null
+}

@@ -1,0 +1,50 @@
+{
+  "status": "ok",
+  "records": [
+    {
+      "ticker": "CSX",
+      "yahoo_symbol": "CSX",
+      "cik": "0000277948",
+      "entity_name": "CSX Corporation",
+      "date": "1983-10-26",
+      "ratio": 3.0
+    },
+    {
+      "ticker": "CSX",
+      "yahoo_symbol": "CSX",
+      "cik": "0000277948",
+      "entity_name": "CSX Corporation",
+      "date": "1995-12-22",
+      "ratio": 2.0
+    },
+    {
+      "ticker": "CSX",
+      "yahoo_symbol": "CSX",
+      "cik": "0000277948",
+      "entity_name": "CSX Corporation",
+      "date": "2006-08-16",
+      "ratio": 2.0
+    },
+    {
+      "ticker": "CSX",
+      "yahoo_symbol": "CSX",
+      "cik": "0000277948",
+      "entity_name": "CSX Corporation",
+      "date": "2011-06-16",
+      "ratio": 3.0
+    },
+    {
+      "ticker": "CSX",
+      "yahoo_symbol": "CSX",
+      "cik": "0000277948",
+      "entity_name": "CSX Corporation",
+      "date": "2021-06-29",
+      "ratio": 3.0
+    }
+  ],
+  "missing_fields": [],
+  "empty_reason": null,
+  "attempts_used": 1,
+  "retrieved_at": "2026-11-27T16:02:03.592583+00:00",
+  "error": null
+}

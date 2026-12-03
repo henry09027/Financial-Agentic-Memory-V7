@@ -1,0 +1,42 @@
+{
+  "status": "ok",
+  "records": [
+    {
+      "ticker": "AMD",
+      "yahoo_symbol": "AMD",
+      "cik": "0000002488",
+      "entity_name": "Advanced Micro Devices",
+      "date": "1980-10-24",
+      "ratio": 2.0
+    },
+    {
+      "ticker": "AMD",
+      "yahoo_symbol": "AMD",
+      "cik": "0000002488",
+      "entity_name": "Advanced Micro Devices",
+      "date": "1982-10-28",
+      "ratio": 1.5
+    },
+    {
+      "ticker": "AMD",
+      "yahoo_symbol": "AMD",
+      "cik": "0000002488",
+      "entity_name": "Advanced Micro Devices",
+      "date": "1983-08-23",
+      "ratio": 2.0
+    },
+    {
+      "ticker": "AMD",
+      "yahoo_symbol": "AMD",
+      "cik": "0000002488",
+      "entity_name": "Advanced Micro Devices",
+      "date": "2000-08-22",
+      "ratio": 2.0
+    }
+  ],
+  "missing_fields": [],
+  "empty_reason": null,
+  "attempts_used": 1,
+  "retrieved_at": "2026-11-27T15:56:19.856233+00:00",
+  "error": null
+}

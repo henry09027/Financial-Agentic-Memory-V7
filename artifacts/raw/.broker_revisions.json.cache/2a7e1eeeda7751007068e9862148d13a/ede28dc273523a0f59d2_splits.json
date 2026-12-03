@@ -1,0 +1,34 @@
+{
+  "status": "ok",
+  "records": [
+    {
+      "ticker": "COR",
+      "yahoo_symbol": "COR",
+      "cik": "0001140859",
+      "entity_name": "Cencora",
+      "date": "1999-03-25",
+      "ratio": 2.0
+    },
+    {
+      "ticker": "COR",
+      "yahoo_symbol": "COR",
+      "cik": "0001140859",
+      "entity_name": "Cencora",
+      "date": "2005-12-29",
+      "ratio": 2.0
+    },
+    {
+      "ticker": "COR",
+      "yahoo_symbol": "COR",
+      "cik": "0001140859",
+      "entity_name": "Cencora",
+      "date": "2009-06-16",
+      "ratio": 2.0
+    }
+  ],
+  "missing_fields": [],
+  "empty_reason": null,
+  "attempts_used": 1,
+  "retrieved_at": "2026-11-27T16:01:15.182173+00:00",
+  "error": null
+}

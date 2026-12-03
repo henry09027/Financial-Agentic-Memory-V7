@@ -1,0 +1,7 @@
+{
+  "status": "failed",
+  "records": [],
+  "attempts_used": 5,
+  "retrieved_at": "2026-11-27T16:05:13.027812+00:00",
+  "error": "RuntimeError: Unverified empty revision response; possible swallowed Yahoo HTTP error"
+}

@@ -1,0 +1,26 @@
+{
+  "status": "ok",
+  "records": [
+    {
+      "ticker": "PEG",
+      "yahoo_symbol": "PEG",
+      "cik": "0000788784",
+      "entity_name": "Public Service Enterprise Group",
+      "date": "1987-07-27",
+      "ratio": 1.5
+    },
+    {
+      "ticker": "PEG",
+      "yahoo_symbol": "PEG",
+      "cik": "0000788784",
+      "entity_name": "Public Service Enterprise Group",
+      "date": "2008-02-05",
+      "ratio": 2.0
+    }
+  ],
+  "missing_fields": [],
+  "empty_reason": null,
+  "attempts_used": 1,
+  "retrieved_at": "2026-11-27T16:18:16.153679+00:00",
+  "error": null
+}

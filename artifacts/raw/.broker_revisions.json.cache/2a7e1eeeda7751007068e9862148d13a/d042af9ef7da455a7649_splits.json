@@ -1,0 +1,74 @@
+{
+  "status": "ok",
+  "records": [
+    {
+      "ticker": "DD",
+      "yahoo_symbol": "DD",
+      "cik": "0001666700",
+      "entity_name": "DuPont",
+      "date": "1973-05-10",
+      "ratio": 2.0
+    },
+    {
+      "ticker": "DD",
+      "yahoo_symbol": "DD",
+      "cik": "0001666700",
+      "entity_name": "DuPont",
+      "date": "1976-06-08",
+      "ratio": 2.0
+    },
+    {
+      "ticker": "DD",
+      "yahoo_symbol": "DD",
+      "cik": "0001666700",
+      "entity_name": "DuPont",
+      "date": "1989-11-21",
+      "ratio": 1.5
+    },
+    {
+      "ticker": "DD",
+      "yahoo_symbol": "DD",
+      "cik": "0001666700",
+      "entity_name": "DuPont",
+      "date": "2000-06-19",
+      "ratio": 3.0
+    },
+    {
+      "ticker": "DD",
+      "yahoo_symbol": "DD",
+      "cik": "0001666700",
+      "entity_name": "DuPont",
+      "date": "2019-04-02",
+      "ratio": 1.487
+    },
+    {
+      "ticker": "DD",
+      "yahoo_symbol": "DD",
+      "cik": "0001666700",
+      "entity_name": "DuPont",
+      "date": "2019-06-03",
+      "ratio": 0.4725
+    },
+    {
+      "ticker": "DD",
+      "yahoo_symbol": "DD",
+      "cik": "0001666700",
+      "entity_name": "DuPont",
+      "date": "2025-11-03",
+      "ratio": 2.39
+    },
+    {
+      "ticker": "DD",
+      "yahoo_symbol": "DD",
+      "cik": "0001666700",
+      "entity_name": "DuPont",
+      "date": "2026-06-24",
+      "ratio": 0.3333333333333333
+    }
+  ],
+  "missing_fields": [],
+  "empty_reason": null,
+  "attempts_used": 1,
+  "retrieved_at": "2026-11-27T16:02:33.981138+00:00",
+  "error": null
+}

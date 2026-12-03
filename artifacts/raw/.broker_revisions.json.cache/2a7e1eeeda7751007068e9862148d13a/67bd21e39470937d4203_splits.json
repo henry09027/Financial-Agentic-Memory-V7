@@ -1,0 +1,26 @@
+{
+  "status": "ok",
+  "records": [
+    {
+      "ticker": "DTE",
+      "yahoo_symbol": "DTE",
+      "cik": "0000936340",
+      "entity_name": "DTE Energy",
+      "date": "1963-01-15",
+      "ratio": 2.0
+    },
+    {
+      "ticker": "DTE",
+      "yahoo_symbol": "DTE",
+      "cik": "0000936340",
+      "entity_name": "DTE Energy",
+      "date": "2021-07-01",
+      "ratio": 1.175
+    }
+  ],
+  "missing_fields": [],
+  "empty_reason": null,
+  "attempts_used": 1,
+  "retrieved_at": "2026-11-27T16:03:32.582295+00:00",
+  "error": null
+}

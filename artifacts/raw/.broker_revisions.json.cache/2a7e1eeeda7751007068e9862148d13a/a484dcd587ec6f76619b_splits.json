@@ -1,0 +1,82 @@
+{
+  "status": "ok",
+  "records": [
+    {
+      "ticker": "PCAR",
+      "yahoo_symbol": "PCAR",
+      "cik": "0000075362",
+      "entity_name": "Paccar",
+      "date": "1982-01-11",
+      "ratio": 1.1
+    },
+    {
+      "ticker": "PCAR",
+      "yahoo_symbol": "PCAR",
+      "cik": "0000075362",
+      "entity_name": "Paccar",
+      "date": "1983-12-28",
+      "ratio": 2.0
+    },
+    {
+      "ticker": "PCAR",
+      "yahoo_symbol": "PCAR",
+      "cik": "0000075362",
+      "entity_name": "Paccar",
+      "date": "1988-08-01",
+      "ratio": 2.0
+    },
+    {
+      "ticker": "PCAR",
+      "yahoo_symbol": "PCAR",
+      "cik": "0000075362",
+      "entity_name": "Paccar",
+      "date": "1997-05-22",
+      "ratio": 2.0
+    },
+    {
+      "ticker": "PCAR",
+      "yahoo_symbol": "PCAR",
+      "cik": "0000075362",
+      "entity_name": "Paccar",
+      "date": "2002-05-29",
+      "ratio": 1.5
+    },
+    {
+      "ticker": "PCAR",
+      "yahoo_symbol": "PCAR",
+      "cik": "0000075362",
+      "entity_name": "Paccar",
+      "date": "2004-02-06",
+      "ratio": 1.5
+    },
+    {
+      "ticker": "PCAR",
+      "yahoo_symbol": "PCAR",
+      "cik": "0000075362",
+      "entity_name": "Paccar",
+      "date": "2006-08-11",
+      "ratio": 1.5
+    },
+    {
+      "ticker": "PCAR",
+      "yahoo_symbol": "PCAR",
+      "cik": "0000075362",
+      "entity_name": "Paccar",
+      "date": "2007-10-10",
+      "ratio": 1.5
+    },
+    {
+      "ticker": "PCAR",
+      "yahoo_symbol": "PCAR",
+      "cik": "0000075362",
+      "entity_name": "Paccar",
+      "date": "2023-02-08",
+      "ratio": 1.5
+    }
+  ],
+  "missing_fields": [],
+  "empty_reason": null,
+  "attempts_used": 1,
+  "retrieved_at": "2026-11-27T16:18:02.439462+00:00",
+  "error": null
+}

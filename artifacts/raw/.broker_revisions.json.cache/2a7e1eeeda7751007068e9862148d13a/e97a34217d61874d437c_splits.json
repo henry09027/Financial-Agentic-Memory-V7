@@ -1,0 +1,50 @@
+{
+  "status": "ok",
+  "records": [
+    {
+      "ticker": "KMB",
+      "yahoo_symbol": "KMB",
+      "cik": "0000055785",
+      "entity_name": "Kimberly-Clark",
+      "date": "1984-05-25",
+      "ratio": 2.0
+    },
+    {
+      "ticker": "KMB",
+      "yahoo_symbol": "KMB",
+      "cik": "0000055785",
+      "entity_name": "Kimberly-Clark",
+      "date": "1987-05-26",
+      "ratio": 2.0
+    },
+    {
+      "ticker": "KMB",
+      "yahoo_symbol": "KMB",
+      "cik": "0000055785",
+      "entity_name": "Kimberly-Clark",
+      "date": "1992-01-03",
+      "ratio": 2.0
+    },
+    {
+      "ticker": "KMB",
+      "yahoo_symbol": "KMB",
+      "cik": "0000055785",
+      "entity_name": "Kimberly-Clark",
+      "date": "1997-04-03",
+      "ratio": 2.0
+    },
+    {
+      "ticker": "KMB",
+      "yahoo_symbol": "KMB",
+      "cik": "0000055785",
+      "entity_name": "Kimberly-Clark",
+      "date": "2014-11-03",
+      "ratio": 1.043
+    }
+  ],
+  "missing_fields": [],
+  "empty_reason": null,
+  "attempts_used": 1,
+  "retrieved_at": "2026-11-27T16:12:11.502461+00:00",
+  "error": null
+}

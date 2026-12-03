@@ -1,0 +1,26 @@
+{
+  "status": "ok",
+  "records": [
+    {
+      "ticker": "MRVL",
+      "yahoo_symbol": "MRVL",
+      "cik": "0001835632",
+      "entity_name": "Marvell Technology",
+      "date": "2004-06-29",
+      "ratio": 2.0
+    },
+    {
+      "ticker": "MRVL",
+      "yahoo_symbol": "MRVL",
+      "cik": "0001835632",
+      "entity_name": "Marvell Technology",
+      "date": "2006-07-25",
+      "ratio": 2.0
+    }
+  ],
+  "missing_fields": [],
+  "empty_reason": null,
+  "attempts_used": 1,
+  "retrieved_at": "2026-11-27T16:15:01.768035+00:00",
+  "error": null
+}

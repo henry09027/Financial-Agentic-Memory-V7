@@ -1,0 +1,34 @@
+{
+  "status": "ok",
+  "records": [
+    {
+      "ticker": "NEE",
+      "yahoo_symbol": "NEE",
+      "cik": "0000753308",
+      "entity_name": "NextEra Energy",
+      "date": "1985-01-31",
+      "ratio": 2.0
+    },
+    {
+      "ticker": "NEE",
+      "yahoo_symbol": "NEE",
+      "cik": "0000753308",
+      "entity_name": "NextEra Energy",
+      "date": "2005-03-16",
+      "ratio": 2.0
+    },
+    {
+      "ticker": "NEE",
+      "yahoo_symbol": "NEE",
+      "cik": "0000753308",
+      "entity_name": "NextEra Energy",
+      "date": "2020-10-27",
+      "ratio": 4.0
+    }
+  ],
+  "missing_fields": [],
+  "empty_reason": null,
+  "attempts_used": 1,
+  "retrieved_at": "2026-11-27T16:15:53.209411+00:00",
+  "error": null
+}

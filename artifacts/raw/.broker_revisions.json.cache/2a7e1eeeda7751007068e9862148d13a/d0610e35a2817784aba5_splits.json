@@ -1,0 +1,42 @@
+{
+  "status": "ok",
+  "records": [
+    {
+      "ticker": "PEP",
+      "yahoo_symbol": "PEP",
+      "cik": "0000077476",
+      "entity_name": "PepsiCo",
+      "date": "1977-05-31",
+      "ratio": 3.0
+    },
+    {
+      "ticker": "PEP",
+      "yahoo_symbol": "PEP",
+      "cik": "0000077476",
+      "entity_name": "PepsiCo",
+      "date": "1986-05-29",
+      "ratio": 3.0
+    },
+    {
+      "ticker": "PEP",
+      "yahoo_symbol": "PEP",
+      "cik": "0000077476",
+      "entity_name": "PepsiCo",
+      "date": "1990-09-05",
+      "ratio": 3.0
+    },
+    {
+      "ticker": "PEP",
+      "yahoo_symbol": "PEP",
+      "cik": "0000077476",
+      "entity_name": "PepsiCo",
+      "date": "1996-05-29",
+      "ratio": 2.0
+    }
+  ],
+  "missing_fields": [],
+  "empty_reason": null,
+  "attempts_used": 1,
+  "retrieved_at": "2026-11-27T16:18:19.556748+00:00",
+  "error": null
+}

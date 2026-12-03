@@ -1,0 +1,58 @@
+{
+  "status": "ok",
+  "records": [
+    {
+      "ticker": "WFC",
+      "yahoo_symbol": "WFC",
+      "cik": "0000072971",
+      "entity_name": "Wells Fargo",
+      "date": "1977-06-20",
+      "ratio": 2.0
+    },
+    {
+      "ticker": "WFC",
+      "yahoo_symbol": "WFC",
+      "cik": "0000072971",
+      "entity_name": "Wells Fargo",
+      "date": "1988-07-01",
+      "ratio": 1.5
+    },
+    {
+      "ticker": "WFC",
+      "yahoo_symbol": "WFC",
+      "cik": "0000072971",
+      "entity_name": "Wells Fargo",
+      "date": "1989-07-24",
+      "ratio": 2.0
+    },
+    {
+      "ticker": "WFC",
+      "yahoo_symbol": "WFC",
+      "cik": "0000072971",
+      "entity_name": "Wells Fargo",
+      "date": "1993-06-29",
+      "ratio": 2.0
+    },
+    {
+      "ticker": "WFC",
+      "yahoo_symbol": "WFC",
+      "cik": "0000072971",
+      "entity_name": "Wells Fargo",
+      "date": "1997-10-14",
+      "ratio": 2.0
+    },
+    {
+      "ticker": "WFC",
+      "yahoo_symbol": "WFC",
+      "cik": "0000072971",
+      "entity_name": "Wells Fargo",
+      "date": "2006-08-14",
+      "ratio": 2.0
+    }
+  ],
+  "missing_fields": [],
+  "empty_reason": null,
+  "attempts_used": 1,
+  "retrieved_at": "2026-11-27T16:27:23.395538+00:00",
+  "error": null
+}

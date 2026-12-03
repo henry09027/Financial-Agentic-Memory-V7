@@ -1,0 +1,26 @@
+{
+  "status": "ok",
+  "records": [
+    {
+      "ticker": "WAT",
+      "yahoo_symbol": "WAT",
+      "cik": "0001000697",
+      "entity_name": "Waters Corporation",
+      "date": "1999-06-11",
+      "ratio": 2.0
+    },
+    {
+      "ticker": "WAT",
+      "yahoo_symbol": "WAT",
+      "cik": "0001000697",
+      "entity_name": "Waters Corporation",
+      "date": "2000-08-28",
+      "ratio": 2.0
+    }
+  ],
+  "missing_fields": [],
+  "empty_reason": null,
+  "attempts_used": 1,
+  "retrieved_at": "2026-11-27T16:27:02.905474+00:00",
+  "error": null
+}

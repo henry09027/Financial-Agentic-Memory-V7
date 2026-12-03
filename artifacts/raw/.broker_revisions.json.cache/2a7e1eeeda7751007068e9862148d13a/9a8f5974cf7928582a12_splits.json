@@ -1,0 +1,74 @@
+{
+  "status": "ok",
+  "records": [
+    {
+      "ticker": "HPQ",
+      "yahoo_symbol": "HPQ",
+      "cik": "0000047217",
+      "entity_name": "HP Inc.",
+      "date": "1970-03-20",
+      "ratio": 2.0
+    },
+    {
+      "ticker": "HPQ",
+      "yahoo_symbol": "HPQ",
+      "cik": "0000047217",
+      "entity_name": "HP Inc.",
+      "date": "1979-07-31",
+      "ratio": 2.0
+    },
+    {
+      "ticker": "HPQ",
+      "yahoo_symbol": "HPQ",
+      "cik": "0000047217",
+      "entity_name": "HP Inc.",
+      "date": "1981-07-20",
+      "ratio": 2.0
+    },
+    {
+      "ticker": "HPQ",
+      "yahoo_symbol": "HPQ",
+      "cik": "0000047217",
+      "entity_name": "HP Inc.",
+      "date": "1983-08-26",
+      "ratio": 2.0
+    },
+    {
+      "ticker": "HPQ",
+      "yahoo_symbol": "HPQ",
+      "cik": "0000047217",
+      "entity_name": "HP Inc.",
+      "date": "1995-04-17",
+      "ratio": 2.0
+    },
+    {
+      "ticker": "HPQ",
+      "yahoo_symbol": "HPQ",
+      "cik": "0000047217",
+      "entity_name": "HP Inc.",
+      "date": "1996-07-16",
+      "ratio": 2.0
+    },
+    {
+      "ticker": "HPQ",
+      "yahoo_symbol": "HPQ",
+      "cik": "0000047217",
+      "entity_name": "HP Inc.",
+      "date": "2000-10-30",
+      "ratio": 2.0
+    },
+    {
+      "ticker": "HPQ",
+      "yahoo_symbol": "HPQ",
+      "cik": "0000047217",
+      "entity_name": "HP Inc.",
+      "date": "2015-11-02",
+      "ratio": 2.202
+    }
+  ],
+  "missing_fields": [],
+  "empty_reason": null,
+  "attempts_used": 1,
+  "retrieved_at": "2026-11-27T16:09:50.976715+00:00",
+  "error": null
+}

@@ -1,0 +1,18 @@
+{
+  "status": "ok",
+  "records": [
+    {
+      "ticker": "CBRE",
+      "yahoo_symbol": "CBRE",
+      "cik": "0001138118",
+      "entity_name": "CBRE Group",
+      "date": "2006-06-02",
+      "ratio": 3.0
+    }
+  ],
+  "missing_fields": [],
+  "empty_reason": null,
+  "attempts_used": 1,
+  "retrieved_at": "2026-11-27T15:59:27.485139+00:00",
+  "error": null
+}

@@ -1,0 +1,82 @@
+{
+  "status": "ok",
+  "records": [
+    {
+      "ticker": "HUBB",
+      "yahoo_symbol": "HUBB",
+      "cik": "0000048898",
+      "entity_name": "Hubbell Incorporated",
+      "date": "1977-08-08",
+      "ratio": 1.3333333333333333
+    },
+    {
+      "ticker": "HUBB",
+      "yahoo_symbol": "HUBB",
+      "cik": "0000048898",
+      "entity_name": "Hubbell Incorporated",
+      "date": "1981-02-11",
+      "ratio": 2.0
+    },
+    {
+      "ticker": "HUBB",
+      "yahoo_symbol": "HUBB",
+      "cik": "0000048898",
+      "entity_name": "Hubbell Incorporated",
+      "date": "1985-08-12",
+      "ratio": 2.0
+    },
+    {
+      "ticker": "HUBB",
+      "yahoo_symbol": "HUBB",
+      "cik": "0000048898",
+      "entity_name": "Hubbell Incorporated",
+      "date": "1989-01-09",
+      "ratio": 1.05
+    },
+    {
+      "ticker": "HUBB",
+      "yahoo_symbol": "HUBB",
+      "cik": "0000048898",
+      "entity_name": "Hubbell Incorporated",
+      "date": "1990-01-08",
+      "ratio": 1.05
+    },
+    {
+      "ticker": "HUBB",
+      "yahoo_symbol": "HUBB",
+      "cik": "0000048898",
+      "entity_name": "Hubbell Incorporated",
+      "date": "1991-01-07",
+      "ratio": 1.05
+    },
+    {
+      "ticker": "HUBB",
+      "yahoo_symbol": "HUBB",
+      "cik": "0000048898",
+      "entity_name": "Hubbell Incorporated",
+      "date": "1992-01-06",
+      "ratio": 1.05
+    },
+    {
+      "ticker": "HUBB",
+      "yahoo_symbol": "HUBB",
+      "cik": "0000048898",
+      "entity_name": "Hubbell Incorporated",
+      "date": "1995-01-09",
+      "ratio": 1.05
+    },
+    {
+      "ticker": "HUBB",
+      "yahoo_symbol": "HUBB",
+      "cik": "0000048898",
+      "entity_name": "Hubbell Incorporated",
+      "date": "1996-08-12",
+      "ratio": 2.0
+    }
+  ],
+  "missing_fields": [],
+  "empty_reason": null,
+  "attempts_used": 1,
+  "retrieved_at": "2026-11-27T16:10:02.383203+00:00",
+  "error": null
+}

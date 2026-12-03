@@ -1,0 +1,42 @@
+{
+  "status": "ok",
+  "records": [
+    {
+      "ticker": "MAS",
+      "yahoo_symbol": "MAS",
+      "cik": "0000062996",
+      "entity_name": "Masco",
+      "date": "1982-12-30",
+      "ratio": 2.0
+    },
+    {
+      "ticker": "MAS",
+      "yahoo_symbol": "MAS",
+      "cik": "0000062996",
+      "entity_name": "Masco",
+      "date": "1986-05-20",
+      "ratio": 2.0
+    },
+    {
+      "ticker": "MAS",
+      "yahoo_symbol": "MAS",
+      "cik": "0000062996",
+      "entity_name": "Masco",
+      "date": "1998-07-13",
+      "ratio": 2.0
+    },
+    {
+      "ticker": "MAS",
+      "yahoo_symbol": "MAS",
+      "cik": "0000062996",
+      "entity_name": "Masco",
+      "date": "2015-07-01",
+      "ratio": 1.138
+    }
+  ],
+  "missing_fields": [],
+  "empty_reason": null,
+  "attempts_used": 1,
+  "retrieved_at": "2026-11-27T16:13:42.890416+00:00",
+  "error": null
+}

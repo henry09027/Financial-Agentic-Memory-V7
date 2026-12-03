@@ -1,0 +1,66 @@
+{
+  "status": "ok",
+  "records": [
+    {
+      "ticker": "MRK",
+      "yahoo_symbol": "MRK",
+      "cik": "0000310158",
+      "entity_name": "Merck & Co.",
+      "date": "1964-05-27",
+      "ratio": 3.0
+    },
+    {
+      "ticker": "MRK",
+      "yahoo_symbol": "MRK",
+      "cik": "0000310158",
+      "entity_name": "Merck & Co.",
+      "date": "1972-06-01",
+      "ratio": 2.0
+    },
+    {
+      "ticker": "MRK",
+      "yahoo_symbol": "MRK",
+      "cik": "0000310158",
+      "entity_name": "Merck & Co.",
+      "date": "1986-05-27",
+      "ratio": 2.0
+    },
+    {
+      "ticker": "MRK",
+      "yahoo_symbol": "MRK",
+      "cik": "0000310158",
+      "entity_name": "Merck & Co.",
+      "date": "1988-05-26",
+      "ratio": 3.0
+    },
+    {
+      "ticker": "MRK",
+      "yahoo_symbol": "MRK",
+      "cik": "0000310158",
+      "entity_name": "Merck & Co.",
+      "date": "1992-05-26",
+      "ratio": 3.0
+    },
+    {
+      "ticker": "MRK",
+      "yahoo_symbol": "MRK",
+      "cik": "0000310158",
+      "entity_name": "Merck & Co.",
+      "date": "1999-02-17",
+      "ratio": 2.0
+    },
+    {
+      "ticker": "MRK",
+      "yahoo_symbol": "MRK",
+      "cik": "0000310158",
+      "entity_name": "Merck & Co.",
+      "date": "2021-06-03",
+      "ratio": 1.048
+    }
+  ],
+  "missing_fields": [],
+  "empty_reason": null,
+  "attempts_used": 1,
+  "retrieved_at": "2026-11-27T16:14:42.641493+00:00",
+  "error": null
+}

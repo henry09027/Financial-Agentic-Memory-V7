@@ -1,0 +1,42 @@
+{
+  "status": "ok",
+  "records": [
+    {
+      "ticker": "HUM",
+      "yahoo_symbol": "HUM",
+      "cik": "0000049071",
+      "entity_name": "Humana",
+      "date": "1982-02-01",
+      "ratio": 1.5
+    },
+    {
+      "ticker": "HUM",
+      "yahoo_symbol": "HUM",
+      "cik": "0000049071",
+      "entity_name": "Humana",
+      "date": "1983-02-01",
+      "ratio": 1.3333333333333333
+    },
+    {
+      "ticker": "HUM",
+      "yahoo_symbol": "HUM",
+      "cik": "0000049071",
+      "entity_name": "Humana",
+      "date": "1984-02-01",
+      "ratio": 1.2
+    },
+    {
+      "ticker": "HUM",
+      "yahoo_symbol": "HUM",
+      "cik": "0000049071",
+      "entity_name": "Humana",
+      "date": "1991-08-01",
+      "ratio": 1.5
+    }
+  ],
+  "missing_fields": [],
+  "empty_reason": null,
+  "attempts_used": 1,
+  "retrieved_at": "2026-11-27T16:10:04.429263+00:00",
+  "error": null
+}

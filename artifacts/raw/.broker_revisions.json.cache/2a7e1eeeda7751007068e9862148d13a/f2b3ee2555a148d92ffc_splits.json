@@ -1,0 +1,26 @@
+{
+  "status": "ok",
+  "records": [
+    {
+      "ticker": "EIX",
+      "yahoo_symbol": "EIX",
+      "cik": "0000827052",
+      "entity_name": "Edison International",
+      "date": "1984-08-13",
+      "ratio": 2.0
+    },
+    {
+      "ticker": "EIX",
+      "yahoo_symbol": "EIX",
+      "cik": "0000827052",
+      "entity_name": "Edison International",
+      "date": "1993-06-22",
+      "ratio": 2.0
+    }
+  ],
+  "missing_fields": [],
+  "empty_reason": null,
+  "attempts_used": 1,
+  "retrieved_at": "2026-11-27T16:04:02.157592+00:00",
+  "error": null
+}

@@ -1,0 +1,18 @@
+{
+  "status": "ok",
+  "records": [
+    {
+      "ticker": "FERG",
+      "yahoo_symbol": "FERG",
+      "cik": "0002011641",
+      "entity_name": "Ferguson Enterprises",
+      "date": "2018-06-11",
+      "ratio": 0.947
+    }
+  ],
+  "missing_fields": [],
+  "empty_reason": null,
+  "attempts_used": 1,
+  "retrieved_at": "2026-11-27T16:07:11.646048+00:00",
+  "error": null
+}

@@ -1,0 +1,18 @@
+{
+  "status": "ok",
+  "records": [
+    {
+      "ticker": "LULU",
+      "yahoo_symbol": "LULU",
+      "cik": "0001397187",
+      "entity_name": "Lululemon Athletica",
+      "date": "2011-07-12",
+      "ratio": 2.0
+    }
+  ],
+  "missing_fields": [],
+  "empty_reason": null,
+  "attempts_used": 1,
+  "retrieved_at": "2026-11-27T16:13:15.368368+00:00",
+  "error": null
+}

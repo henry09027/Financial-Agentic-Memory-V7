@@ -1,0 +1,50 @@
+{
+  "status": "ok",
+  "records": [
+    {
+      "ticker": "GILD",
+      "yahoo_symbol": "GILD",
+      "cik": "0000882095",
+      "entity_name": "Gilead Sciences",
+      "date": "2001-02-22",
+      "ratio": 2.0
+    },
+    {
+      "ticker": "GILD",
+      "yahoo_symbol": "GILD",
+      "cik": "0000882095",
+      "entity_name": "Gilead Sciences",
+      "date": "2002-03-08",
+      "ratio": 2.0
+    },
+    {
+      "ticker": "GILD",
+      "yahoo_symbol": "GILD",
+      "cik": "0000882095",
+      "entity_name": "Gilead Sciences",
+      "date": "2004-09-07",
+      "ratio": 2.0
+    },
+    {
+      "ticker": "GILD",
+      "yahoo_symbol": "GILD",
+      "cik": "0000882095",
+      "entity_name": "Gilead Sciences",
+      "date": "2007-06-25",
+      "ratio": 2.0
+    },
+    {
+      "ticker": "GILD",
+      "yahoo_symbol": "GILD",
+      "cik": "0000882095",
+      "entity_name": "Gilead Sciences",
+      "date": "2013-01-28",
+      "ratio": 2.0
+    }
+  ],
+  "missing_fields": [],
+  "empty_reason": null,
+  "attempts_used": 1,
+  "retrieved_at": "2026-11-27T16:08:26.339408+00:00",
+  "error": null
+}

@@ -1,0 +1,26 @@
+{
+  "status": "ok",
+  "records": [
+    {
+      "ticker": "EME",
+      "yahoo_symbol": "EME",
+      "cik": "0000105634",
+      "entity_name": "Emcor",
+      "date": "2006-02-13",
+      "ratio": 2.0
+    },
+    {
+      "ticker": "EME",
+      "yahoo_symbol": "EME",
+      "cik": "0000105634",
+      "entity_name": "Emcor",
+      "date": "2007-07-10",
+      "ratio": 2.0
+    }
+  ],
+  "missing_fields": [],
+  "empty_reason": null,
+  "attempts_used": 1,
+  "retrieved_at": "2026-11-27T16:04:13.555143+00:00",
+  "error": null
+}

@@ -1,0 +1,58 @@
+{
+  "status": "ok",
+  "records": [
+    {
+      "ticker": "KLAC",
+      "yahoo_symbol": "KLAC",
+      "cik": "0000319201",
+      "entity_name": "KLA Corporation",
+      "date": "1983-01-10",
+      "ratio": 2.0
+    },
+    {
+      "ticker": "KLAC",
+      "yahoo_symbol": "KLAC",
+      "cik": "0000319201",
+      "entity_name": "KLA Corporation",
+      "date": "1983-12-09",
+      "ratio": 2.0
+    },
+    {
+      "ticker": "KLAC",
+      "yahoo_symbol": "KLAC",
+      "cik": "0000319201",
+      "entity_name": "KLA Corporation",
+      "date": "1984-12-17",
+      "ratio": 1.5
+    },
+    {
+      "ticker": "KLAC",
+      "yahoo_symbol": "KLAC",
+      "cik": "0000319201",
+      "entity_name": "KLA Corporation",
+      "date": "1995-10-02",
+      "ratio": 2.0
+    },
+    {
+      "ticker": "KLAC",
+      "yahoo_symbol": "KLAC",
+      "cik": "0000319201",
+      "entity_name": "KLA Corporation",
+      "date": "2000-01-19",
+      "ratio": 2.0
+    },
+    {
+      "ticker": "KLAC",
+      "yahoo_symbol": "KLAC",
+      "cik": "0000319201",
+      "entity_name": "KLA Corporation",
+      "date": "2026-06-12",
+      "ratio": 10.0
+    }
+  ],
+  "missing_fields": [],
+  "empty_reason": null,
+  "attempts_used": 1,
+  "retrieved_at": "2026-11-27T16:12:08.224327+00:00",
+  "error": null
+}

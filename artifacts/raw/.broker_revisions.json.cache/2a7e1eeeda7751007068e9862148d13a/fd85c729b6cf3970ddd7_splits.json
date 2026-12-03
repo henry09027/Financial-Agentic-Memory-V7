@@ -1,0 +1,74 @@
+{
+  "status": "ok",
+  "records": [
+    {
+      "ticker": "BF.B",
+      "yahoo_symbol": "BF-B",
+      "cik": "0000014693",
+      "entity_name": "Brown–Forman",
+      "date": "1981-07-17",
+      "ratio": 2.0
+    },
+    {
+      "ticker": "BF.B",
+      "yahoo_symbol": "BF-B",
+      "cik": "0000014693",
+      "entity_name": "Brown–Forman",
+      "date": "1987-04-02",
+      "ratio": 1.5
+    },
+    {
+      "ticker": "BF.B",
+      "yahoo_symbol": "BF-B",
+      "cik": "0000014693",
+      "entity_name": "Brown–Forman",
+      "date": "1994-05-31",
+      "ratio": 3.0
+    },
+    {
+      "ticker": "BF.B",
+      "yahoo_symbol": "BF-B",
+      "cik": "0000014693",
+      "entity_name": "Brown–Forman",
+      "date": "2004-01-21",
+      "ratio": 2.0
+    },
+    {
+      "ticker": "BF.B",
+      "yahoo_symbol": "BF-B",
+      "cik": "0000014693",
+      "entity_name": "Brown–Forman",
+      "date": "2008-10-28",
+      "ratio": 1.25
+    },
+    {
+      "ticker": "BF.B",
+      "yahoo_symbol": "BF-B",
+      "cik": "0000014693",
+      "entity_name": "Brown–Forman",
+      "date": "2012-08-13",
+      "ratio": 1.5
+    },
+    {
+      "ticker": "BF.B",
+      "yahoo_symbol": "BF-B",
+      "cik": "0000014693",
+      "entity_name": "Brown–Forman",
+      "date": "2016-08-19",
+      "ratio": 2.0
+    },
+    {
+      "ticker": "BF.B",
+      "yahoo_symbol": "BF-B",
+      "cik": "0000014693",
+      "entity_name": "Brown–Forman",
+      "date": "2018-03-01",
+      "ratio": 1.25
+    }
+  ],
+  "missing_fields": [],
+  "empty_reason": null,
+  "attempts_used": 1,
+  "retrieved_at": "2026-11-27T15:57:49.053822+00:00",
+  "error": null
+}

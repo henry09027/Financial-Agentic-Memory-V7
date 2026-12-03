@@ -1,0 +1,26 @@
+{
+  "status": "ok",
+  "records": [
+    {
+      "ticker": "FTV",
+      "yahoo_symbol": "FTV",
+      "cik": "0001659166",
+      "entity_name": "Fortive",
+      "date": "2020-10-09",
+      "ratio": 1.195
+    },
+    {
+      "ticker": "FTV",
+      "yahoo_symbol": "FTV",
+      "cik": "0001659166",
+      "entity_name": "Fortive",
+      "date": "2025-06-30",
+      "ratio": 1.327
+    }
+  ],
+  "missing_fields": [],
+  "empty_reason": null,
+  "attempts_used": 1,
+  "retrieved_at": "2026-11-27T16:07:59.549546+00:00",
+  "error": null
+}

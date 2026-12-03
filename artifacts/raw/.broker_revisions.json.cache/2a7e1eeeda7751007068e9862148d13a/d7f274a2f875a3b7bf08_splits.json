@@ -1,0 +1,18 @@
+{
+  "status": "ok",
+  "records": [
+    {
+      "ticker": "NRG",
+      "yahoo_symbol": "NRG",
+      "cik": "0001013871",
+      "entity_name": "NRG Energy",
+      "date": "2007-06-01",
+      "ratio": 2.0
+    }
+  ],
+  "missing_fields": [],
+  "empty_reason": null,
+  "attempts_used": 1,
+  "retrieved_at": "2026-11-27T16:16:20.220162+00:00",
+  "error": null
+}

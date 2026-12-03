@@ -1,0 +1,42 @@
+{
+  "status": "ok",
+  "records": [
+    {
+      "ticker": "GL",
+      "yahoo_symbol": "GL",
+      "cik": "0000320335",
+      "entity_name": "Globe Life",
+      "date": "1992-08-20",
+      "ratio": 1.5
+    },
+    {
+      "ticker": "GL",
+      "yahoo_symbol": "GL",
+      "cik": "0000320335",
+      "entity_name": "Globe Life",
+      "date": "1997-08-04",
+      "ratio": 2.0
+    },
+    {
+      "ticker": "GL",
+      "yahoo_symbol": "GL",
+      "cik": "0000320335",
+      "entity_name": "Globe Life",
+      "date": "2011-07-05",
+      "ratio": 1.5
+    },
+    {
+      "ticker": "GL",
+      "yahoo_symbol": "GL",
+      "cik": "0000320335",
+      "entity_name": "Globe Life",
+      "date": "2014-07-02",
+      "ratio": 1.5
+    }
+  ],
+  "missing_fields": [],
+  "empty_reason": null,
+  "attempts_used": 1,
+  "retrieved_at": "2026-11-27T16:08:31.295506+00:00",
+  "error": null
+}

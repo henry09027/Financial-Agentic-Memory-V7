@@ -1,0 +1,42 @@
+{
+  "status": "ok",
+  "records": [
+    {
+      "ticker": "JPM",
+      "yahoo_symbol": "JPM",
+      "cik": "0000019617",
+      "entity_name": "JPMorgan Chase",
+      "date": "1982-04-16",
+      "ratio": 1.5
+    },
+    {
+      "ticker": "JPM",
+      "yahoo_symbol": "JPM",
+      "cik": "0000019617",
+      "entity_name": "JPMorgan Chase",
+      "date": "1984-04-16",
+      "ratio": 1.5
+    },
+    {
+      "ticker": "JPM",
+      "yahoo_symbol": "JPM",
+      "cik": "0000019617",
+      "entity_name": "JPMorgan Chase",
+      "date": "1998-06-15",
+      "ratio": 2.0
+    },
+    {
+      "ticker": "JPM",
+      "yahoo_symbol": "JPM",
+      "cik": "0000019617",
+      "entity_name": "JPMorgan Chase",
+      "date": "2000-06-12",
+      "ratio": 1.5
+    }
+  ],
+  "missing_fields": [],
+  "empty_reason": null,
+  "attempts_used": 1,
+  "retrieved_at": "2026-11-27T16:11:47.931296+00:00",
+  "error": null
+}

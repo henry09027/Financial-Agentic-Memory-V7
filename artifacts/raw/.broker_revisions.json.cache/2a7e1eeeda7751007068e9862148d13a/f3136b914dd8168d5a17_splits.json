@@ -1,0 +1,58 @@
+{
+  "status": "ok",
+  "records": [
+    {
+      "ticker": "BDX",
+      "yahoo_symbol": "BDX",
+      "cik": "0000010795",
+      "entity_name": "Becton Dickinson",
+      "date": "1986-03-03",
+      "ratio": 2.0
+    },
+    {
+      "ticker": "BDX",
+      "yahoo_symbol": "BDX",
+      "cik": "0000010795",
+      "entity_name": "Becton Dickinson",
+      "date": "1993-03-01",
+      "ratio": 2.0
+    },
+    {
+      "ticker": "BDX",
+      "yahoo_symbol": "BDX",
+      "cik": "0000010795",
+      "entity_name": "Becton Dickinson",
+      "date": "1996-08-16",
+      "ratio": 2.0
+    },
+    {
+      "ticker": "BDX",
+      "yahoo_symbol": "BDX",
+      "cik": "0000010795",
+      "entity_name": "Becton Dickinson",
+      "date": "1998-08-21",
+      "ratio": 2.0
+    },
+    {
+      "ticker": "BDX",
+      "yahoo_symbol": "BDX",
+      "cik": "0000010795",
+      "entity_name": "Becton Dickinson",
+      "date": "2022-04-01",
+      "ratio": 1.025
+    },
+    {
+      "ticker": "BDX",
+      "yahoo_symbol": "BDX",
+      "cik": "0000010795",
+      "entity_name": "Becton Dickinson",
+      "date": "2026-02-10",
+      "ratio": 1.272
+    }
+  ],
+  "missing_fields": [],
+  "empty_reason": null,
+  "attempts_used": 1,
+  "retrieved_at": "2026-11-27T15:57:40.916869+00:00",
+  "error": null
+}

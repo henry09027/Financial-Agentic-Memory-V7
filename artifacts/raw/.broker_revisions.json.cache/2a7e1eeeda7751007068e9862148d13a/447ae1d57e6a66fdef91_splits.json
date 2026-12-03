@@ -1,0 +1,18 @@
+{
+  "status": "ok",
+  "records": [
+    {
+      "ticker": "ZBH",
+      "yahoo_symbol": "ZBH",
+      "cik": "0001136869",
+      "entity_name": "Zimmer Biomet",
+      "date": "2022-03-01",
+      "ratio": 1.03
+    }
+  ],
+  "missing_fields": [],
+  "empty_reason": null,
+  "attempts_used": 1,
+  "retrieved_at": "2026-11-27T16:28:35.339439+00:00",
+  "error": null
+}

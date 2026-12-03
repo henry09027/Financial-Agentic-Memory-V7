@@ -1,0 +1,34 @@
+{
+  "status": "ok",
+  "records": [
+    {
+      "ticker": "PPL",
+      "yahoo_symbol": "PPL",
+      "cik": "0000922224",
+      "entity_name": "PPL Corporation",
+      "date": "1992-05-12",
+      "ratio": 2.0
+    },
+    {
+      "ticker": "PPL",
+      "yahoo_symbol": "PPL",
+      "cik": "0000922224",
+      "entity_name": "PPL Corporation",
+      "date": "2005-08-25",
+      "ratio": 2.0
+    },
+    {
+      "ticker": "PPL",
+      "yahoo_symbol": "PPL",
+      "cik": "0000922224",
+      "entity_name": "PPL Corporation",
+      "date": "2015-06-02",
+      "ratio": 1.0736525660296328
+    }
+  ],
+  "missing_fields": [],
+  "empty_reason": null,
+  "attempts_used": 1,
+  "retrieved_at": "2026-11-27T16:19:28.486269+00:00",
+  "error": null
+}

@@ -1,0 +1,50 @@
+{
+  "status": "ok",
+  "records": [
+    {
+      "ticker": "MMM",
+      "yahoo_symbol": "MMM",
+      "cik": "0000066740",
+      "entity_name": "3M",
+      "date": "1972-06-16",
+      "ratio": 2.0
+    },
+    {
+      "ticker": "MMM",
+      "yahoo_symbol": "MMM",
+      "cik": "0000066740",
+      "entity_name": "3M",
+      "date": "1987-06-16",
+      "ratio": 2.0
+    },
+    {
+      "ticker": "MMM",
+      "yahoo_symbol": "MMM",
+      "cik": "0000066740",
+      "entity_name": "3M",
+      "date": "1994-04-11",
+      "ratio": 2.0
+    },
+    {
+      "ticker": "MMM",
+      "yahoo_symbol": "MMM",
+      "cik": "0000066740",
+      "entity_name": "3M",
+      "date": "2003-09-30",
+      "ratio": 2.0
+    },
+    {
+      "ticker": "MMM",
+      "yahoo_symbol": "MMM",
+      "cik": "0000066740",
+      "entity_name": "3M",
+      "date": "2024-04-01",
+      "ratio": 1.196
+    }
+  ],
+  "missing_fields": [],
+  "empty_reason": null,
+  "attempts_used": 1,
+  "retrieved_at": "2026-11-27T16:14:26.889602+00:00",
+  "error": null
+}

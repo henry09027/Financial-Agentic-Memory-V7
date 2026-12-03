@@ -1,0 +1,50 @@
+{
+  "status": "ok",
+  "records": [
+    {
+      "ticker": "ITW",
+      "yahoo_symbol": "ITW",
+      "cik": "0000049826",
+      "entity_name": "Illinois Tool Works",
+      "date": "1984-05-23",
+      "ratio": 2.0
+    },
+    {
+      "ticker": "ITW",
+      "yahoo_symbol": "ITW",
+      "cik": "0000049826",
+      "entity_name": "Illinois Tool Works",
+      "date": "1987-05-27",
+      "ratio": 2.0
+    },
+    {
+      "ticker": "ITW",
+      "yahoo_symbol": "ITW",
+      "cik": "0000049826",
+      "entity_name": "Illinois Tool Works",
+      "date": "1993-06-21",
+      "ratio": 2.0
+    },
+    {
+      "ticker": "ITW",
+      "yahoo_symbol": "ITW",
+      "cik": "0000049826",
+      "entity_name": "Illinois Tool Works",
+      "date": "1997-05-28",
+      "ratio": 2.0
+    },
+    {
+      "ticker": "ITW",
+      "yahoo_symbol": "ITW",
+      "cik": "0000049826",
+      "entity_name": "Illinois Tool Works",
+      "date": "2006-05-26",
+      "ratio": 2.0
+    }
+  ],
+  "missing_fields": [],
+  "empty_reason": null,
+  "attempts_used": 1,
+  "retrieved_at": "2026-11-27T16:11:17.300446+00:00",
+  "error": null
+}

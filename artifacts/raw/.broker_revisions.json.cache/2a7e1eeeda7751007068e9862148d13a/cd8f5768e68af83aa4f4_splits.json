@@ -1,0 +1,26 @@
+{
+  "status": "ok",
+  "records": [
+    {
+      "ticker": "TSLA",
+      "yahoo_symbol": "TSLA",
+      "cik": "0001318605",
+      "entity_name": "Tesla, Inc.",
+      "date": "2020-08-31",
+      "ratio": 5.0
+    },
+    {
+      "ticker": "TSLA",
+      "yahoo_symbol": "TSLA",
+      "cik": "0001318605",
+      "entity_name": "Tesla, Inc.",
+      "date": "2022-08-25",
+      "ratio": 3.0
+    }
+  ],
+  "missing_fields": [],
+  "empty_reason": null,
+  "attempts_used": 1,
+  "retrieved_at": "2026-11-27T16:24:41.609178+00:00",
+  "error": null
+}

@@ -1,0 +1,66 @@
+{
+  "status": "ok",
+  "records": [
+    {
+      "GradeDate": "2017-07-26T14:26:26+00:00",
+      "Firm": "Citigroup",
+      "ToGrade": "Buy",
+      "FromGrade": "Neutral",
+      "Action": "up",
+      "priceTargetAction": "",
+      "currentPriceTarget": 0.0,
+      "priorPriceTarget": 0.0,
+      "ticker": "NWS",
+      "yahoo_symbol": "NWS",
+      "cik": "0001564708",
+      "entity_name": "News Corp (Class B)"
+    },
+    {
+      "GradeDate": "2016-10-27T04:00:00+00:00",
+      "Firm": "B of A Securities",
+      "ToGrade": "Underperform",
+      "FromGrade": "Neutral",
+      "Action": "down",
+      "priceTargetAction": "",
+      "currentPriceTarget": 0.0,
+      "priorPriceTarget": 0.0,
+      "ticker": "NWS",
+      "yahoo_symbol": "NWS",
+      "cik": "0001564708",
+      "entity_name": "News Corp (Class B)"
+    },
+    {
+      "GradeDate": "2014-11-06T14:00:00+00:00",
+      "Firm": "Jefferies",
+      "ToGrade": "Buy",
+      "FromGrade": "",
+      "Action": "main",
+      "priceTargetAction": "Lowers",
+      "currentPriceTarget": 21.0,
+      "priorPriceTarget": 22.0,
+      "ticker": "NWS",
+      "yahoo_symbol": "NWS",
+      "cik": "0001564708",
+      "entity_name": "News Corp (Class B)"
+    },
+    {
+      "GradeDate": "2012-11-12T11:10:00+00:00",
+      "Firm": "Shaw Stockbroking",
+      "ToGrade": "Buy",
+      "FromGrade": "Hold",
+      "Action": "up",
+      "priceTargetAction": "Raises",
+      "currentPriceTarget": 26.5,
+      "priorPriceTarget": 0.0,
+      "ticker": "NWS",
+      "yahoo_symbol": "NWS",
+      "cik": "0001564708",
+      "entity_name": "News Corp (Class B)"
+    }
+  ],
+  "missing_fields": [],
+  "empty_reason": null,
+  "attempts_used": 1,
+  "retrieved_at": "2026-11-27T16:16:39.947002+00:00",
+  "error": null
+}

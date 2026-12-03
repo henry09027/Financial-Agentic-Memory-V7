@@ -1,0 +1,82 @@
+{
+  "status": "ok",
+  "records": [
+    {
+      "ticker": "MSI",
+      "yahoo_symbol": "MSI",
+      "cik": "0000068505",
+      "entity_name": "Motorola Solutions",
+      "date": "1965-05-26",
+      "ratio": 1.5
+    },
+    {
+      "ticker": "MSI",
+      "yahoo_symbol": "MSI",
+      "cik": "0000068505",
+      "entity_name": "Motorola Solutions",
+      "date": "1970-05-26",
+      "ratio": 2.0
+    },
+    {
+      "ticker": "MSI",
+      "yahoo_symbol": "MSI",
+      "cik": "0000068505",
+      "entity_name": "Motorola Solutions",
+      "date": "1973-06-04",
+      "ratio": 2.0
+    },
+    {
+      "ticker": "MSI",
+      "yahoo_symbol": "MSI",
+      "cik": "0000068505",
+      "entity_name": "Motorola Solutions",
+      "date": "1984-06-04",
+      "ratio": 3.0
+    },
+    {
+      "ticker": "MSI",
+      "yahoo_symbol": "MSI",
+      "cik": "0000068505",
+      "entity_name": "Motorola Solutions",
+      "date": "1993-01-19",
+      "ratio": 2.0
+    },
+    {
+      "ticker": "MSI",
+      "yahoo_symbol": "MSI",
+      "cik": "0000068505",
+      "entity_name": "Motorola Solutions",
+      "date": "1994-04-19",
+      "ratio": 2.0
+    },
+    {
+      "ticker": "MSI",
+      "yahoo_symbol": "MSI",
+      "cik": "0000068505",
+      "entity_name": "Motorola Solutions",
+      "date": "2000-06-02",
+      "ratio": 3.0
+    },
+    {
+      "ticker": "MSI",
+      "yahoo_symbol": "MSI",
+      "cik": "0000068505",
+      "entity_name": "Motorola Solutions",
+      "date": "2004-12-03",
+      "ratio": 1.1173184357541899
+    },
+    {
+      "ticker": "MSI",
+      "yahoo_symbol": "MSI",
+      "cik": "0000068505",
+      "entity_name": "Motorola Solutions",
+      "date": "2011-01-04",
+      "ratio": 0.24737167594310452
+    }
+  ],
+  "missing_fields": [],
+  "empty_reason": null,
+  "attempts_used": 1,
+  "retrieved_at": "2026-11-27T16:15:15.759235+00:00",
+  "error": null
+}

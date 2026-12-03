@@ -1,0 +1,42 @@
+{
+  "status": "ok",
+  "records": [
+    {
+      "ticker": "CNP",
+      "yahoo_symbol": "CNP",
+      "cik": "0001130310",
+      "entity_name": "CenterPoint Energy",
+      "date": "1963-05-20",
+      "ratio": 3.0
+    },
+    {
+      "ticker": "CNP",
+      "yahoo_symbol": "CNP",
+      "cik": "0001130310",
+      "entity_name": "CenterPoint Energy",
+      "date": "1981-06-15",
+      "ratio": 1.5
+    },
+    {
+      "ticker": "CNP",
+      "yahoo_symbol": "CNP",
+      "cik": "0001130310",
+      "entity_name": "CenterPoint Energy",
+      "date": "1995-12-11",
+      "ratio": 2.0
+    },
+    {
+      "ticker": "CNP",
+      "yahoo_symbol": "CNP",
+      "cik": "0001130310",
+      "entity_name": "CenterPoint Energy",
+      "date": "2002-10-01",
+      "ratio": 1.1862396204033214
+    }
+  ],
+  "missing_fields": [],
+  "empty_reason": null,
+  "attempts_used": 1,
+  "retrieved_at": "2026-11-27T16:00:46.357230+00:00",
+  "error": null
+}

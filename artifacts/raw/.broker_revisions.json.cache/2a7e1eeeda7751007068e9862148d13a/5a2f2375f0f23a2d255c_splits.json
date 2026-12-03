@@ -1,0 +1,58 @@
+{
+  "status": "ok",
+  "records": [
+    {
+      "ticker": "BNY",
+      "yahoo_symbol": "BNY",
+      "cik": "0001390777",
+      "entity_name": "BNY Mellon",
+      "date": "1983-10-11",
+      "ratio": 2.0
+    },
+    {
+      "ticker": "BNY",
+      "yahoo_symbol": "BNY",
+      "cik": "0001390777",
+      "entity_name": "BNY Mellon",
+      "date": "1986-11-07",
+      "ratio": 1.5
+    },
+    {
+      "ticker": "BNY",
+      "yahoo_symbol": "BNY",
+      "cik": "0001390777",
+      "entity_name": "BNY Mellon",
+      "date": "1994-05-16",
+      "ratio": 2.0
+    },
+    {
+      "ticker": "BNY",
+      "yahoo_symbol": "BNY",
+      "cik": "0001390777",
+      "entity_name": "BNY Mellon",
+      "date": "1996-08-09",
+      "ratio": 2.0
+    },
+    {
+      "ticker": "BNY",
+      "yahoo_symbol": "BNY",
+      "cik": "0001390777",
+      "entity_name": "BNY Mellon",
+      "date": "1998-08-14",
+      "ratio": 2.0
+    },
+    {
+      "ticker": "BNY",
+      "yahoo_symbol": "BNY",
+      "cik": "0001390777",
+      "entity_name": "BNY Mellon",
+      "date": "2007-07-02",
+      "ratio": 0.9434
+    }
+  ],
+  "missing_fields": [],
+  "empty_reason": null,
+  "attempts_used": 1,
+  "retrieved_at": "2026-11-27T15:58:18.155080+00:00",
+  "error": null
+}

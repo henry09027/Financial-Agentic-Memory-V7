@@ -1,0 +1,114 @@
+{
+  "status": "ok",
+  "records": [
+    {
+      "ticker": "AIG",
+      "yahoo_symbol": "AIG",
+      "cik": "0000005272",
+      "entity_name": "American International Group",
+      "date": "1974-04-01",
+      "ratio": 1.25
+    },
+    {
+      "ticker": "AIG",
+      "yahoo_symbol": "AIG",
+      "cik": "0000005272",
+      "entity_name": "American International Group",
+      "date": "1977-03-29",
+      "ratio": 1.25
+    },
+    {
+      "ticker": "AIG",
+      "yahoo_symbol": "AIG",
+      "cik": "0000005272",
+      "entity_name": "American International Group",
+      "date": "1981-05-28",
+      "ratio": 1.5
+    },
+    {
+      "ticker": "AIG",
+      "yahoo_symbol": "AIG",
+      "cik": "0000005272",
+      "entity_name": "American International Group",
+      "date": "1983-04-26",
+      "ratio": 1.25
+    },
+    {
+      "ticker": "AIG",
+      "yahoo_symbol": "AIG",
+      "cik": "0000005272",
+      "entity_name": "American International Group",
+      "date": "1986-11-18",
+      "ratio": 2.0
+    },
+    {
+      "ticker": "AIG",
+      "yahoo_symbol": "AIG",
+      "cik": "0000005272",
+      "entity_name": "American International Group",
+      "date": "1990-07-23",
+      "ratio": 1.25
+    },
+    {
+      "ticker": "AIG",
+      "yahoo_symbol": "AIG",
+      "cik": "0000005272",
+      "entity_name": "American International Group",
+      "date": "1993-07-30",
+      "ratio": 1.5
+    },
+    {
+      "ticker": "AIG",
+      "yahoo_symbol": "AIG",
+      "cik": "0000005272",
+      "entity_name": "American International Group",
+      "date": "1995-07-31",
+      "ratio": 1.5
+    },
+    {
+      "ticker": "AIG",
+      "yahoo_symbol": "AIG",
+      "cik": "0000005272",
+      "entity_name": "American International Group",
+      "date": "1997-07-28",
+      "ratio": 1.5
+    },
+    {
+      "ticker": "AIG",
+      "yahoo_symbol": "AIG",
+      "cik": "0000005272",
+      "entity_name": "American International Group",
+      "date": "1998-08-03",
+      "ratio": 1.5
+    },
+    {
+      "ticker": "AIG",
+      "yahoo_symbol": "AIG",
+      "cik": "0000005272",
+      "entity_name": "American International Group",
+      "date": "1999-08-02",
+      "ratio": 1.25
+    },
+    {
+      "ticker": "AIG",
+      "yahoo_symbol": "AIG",
+      "cik": "0000005272",
+      "entity_name": "American International Group",
+      "date": "2000-07-31",
+      "ratio": 1.5
+    },
+    {
+      "ticker": "AIG",
+      "yahoo_symbol": "AIG",
+      "cik": "0000005272",
+      "entity_name": "American International Group",
+      "date": "2009-07-01",
+      "ratio": 0.05
+    }
+  ],
+  "missing_fields": [],
+  "empty_reason": null,
+  "attempts_used": 1,
+  "retrieved_at": "2026-11-27T15:55:38.220918+00:00",
+  "error": null
+}

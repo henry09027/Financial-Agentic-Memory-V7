@@ -1,0 +1,82 @@
+{
+  "status": "ok",
+  "records": [
+    {
+      "ticker": "SYK",
+      "yahoo_symbol": "SYK",
+      "cik": "0000310764",
+      "entity_name": "Stryker Corporation",
+      "date": "1980-11-12",
+      "ratio": 1.5
+    },
+    {
+      "ticker": "SYK",
+      "yahoo_symbol": "SYK",
+      "cik": "0000310764",
+      "entity_name": "Stryker Corporation",
+      "date": "1982-11-15",
+      "ratio": 1.5
+    },
+    {
+      "ticker": "SYK",
+      "yahoo_symbol": "SYK",
+      "cik": "0000310764",
+      "entity_name": "Stryker Corporation",
+      "date": "1985-09-17",
+      "ratio": 1.5
+    },
+    {
+      "ticker": "SYK",
+      "yahoo_symbol": "SYK",
+      "cik": "0000310764",
+      "entity_name": "Stryker Corporation",
+      "date": "1987-06-12",
+      "ratio": 2.0
+    },
+    {
+      "ticker": "SYK",
+      "yahoo_symbol": "SYK",
+      "cik": "0000310764",
+      "entity_name": "Stryker Corporation",
+      "date": "1989-06-20",
+      "ratio": 1.5
+    },
+    {
+      "ticker": "SYK",
+      "yahoo_symbol": "SYK",
+      "cik": "0000310764",
+      "entity_name": "Stryker Corporation",
+      "date": "1991-06-14",
+      "ratio": 2.0
+    },
+    {
+      "ticker": "SYK",
+      "yahoo_symbol": "SYK",
+      "cik": "0000310764",
+      "entity_name": "Stryker Corporation",
+      "date": "1996-06-11",
+      "ratio": 2.0
+    },
+    {
+      "ticker": "SYK",
+      "yahoo_symbol": "SYK",
+      "cik": "0000310764",
+      "entity_name": "Stryker Corporation",
+      "date": "2000-05-15",
+      "ratio": 2.0
+    },
+    {
+      "ticker": "SYK",
+      "yahoo_symbol": "SYK",
+      "cik": "0000310764",
+      "entity_name": "Stryker Corporation",
+      "date": "2004-05-17",
+      "ratio": 2.0
+    }
+  ],
+  "missing_fields": [],
+  "empty_reason": null,
+  "attempts_used": 1,
+  "retrieved_at": "2026-11-27T16:22:50.930039+00:00",
+  "error": null
+}

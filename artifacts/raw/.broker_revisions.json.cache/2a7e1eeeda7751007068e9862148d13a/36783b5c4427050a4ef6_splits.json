@@ -1,0 +1,26 @@
+{
+  "status": "ok",
+  "records": [
+    {
+      "ticker": "TYL",
+      "yahoo_symbol": "TYL",
+      "cik": "0000860731",
+      "entity_name": "Tyler Technologies",
+      "date": "1985-04-12",
+      "ratio": 2.0
+    },
+    {
+      "ticker": "TYL",
+      "yahoo_symbol": "TYL",
+      "cik": "0000860731",
+      "entity_name": "Tyler Technologies",
+      "date": "1990-05-15",
+      "ratio": 3.0
+    }
+  ],
+  "missing_fields": [],
+  "empty_reason": null,
+  "attempts_used": 1,
+  "retrieved_at": "2026-11-27T16:25:04.136970+00:00",
+  "error": null
+}

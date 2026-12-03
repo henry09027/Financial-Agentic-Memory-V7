@@ -1,0 +1,66 @@
+{
+  "status": "ok",
+  "records": [
+    {
+      "ticker": "MO",
+      "yahoo_symbol": "MO",
+      "cik": "0000764180",
+      "entity_name": "Altria",
+      "date": "1966-05-19",
+      "ratio": 3.0
+    },
+    {
+      "ticker": "MO",
+      "yahoo_symbol": "MO",
+      "cik": "0000764180",
+      "entity_name": "Altria",
+      "date": "1969-05-22",
+      "ratio": 2.0
+    },
+    {
+      "ticker": "MO",
+      "yahoo_symbol": "MO",
+      "cik": "0000764180",
+      "entity_name": "Altria",
+      "date": "1974-06-03",
+      "ratio": 2.0
+    },
+    {
+      "ticker": "MO",
+      "yahoo_symbol": "MO",
+      "cik": "0000764180",
+      "entity_name": "Altria",
+      "date": "1979-06-01",
+      "ratio": 2.0
+    },
+    {
+      "ticker": "MO",
+      "yahoo_symbol": "MO",
+      "cik": "0000764180",
+      "entity_name": "Altria",
+      "date": "1986-04-11",
+      "ratio": 2.0
+    },
+    {
+      "ticker": "MO",
+      "yahoo_symbol": "MO",
+      "cik": "0000764180",
+      "entity_name": "Altria",
+      "date": "1989-10-11",
+      "ratio": 4.0
+    },
+    {
+      "ticker": "MO",
+      "yahoo_symbol": "MO",
+      "cik": "0000764180",
+      "entity_name": "Altria",
+      "date": "1997-04-11",
+      "ratio": 3.0
+    }
+  ],
+  "missing_fields": [],
+  "empty_reason": null,
+  "attempts_used": 1,
+  "retrieved_at": "2026-11-27T16:14:34.576644+00:00",
+  "error": null
+}

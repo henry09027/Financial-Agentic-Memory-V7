@@ -1,0 +1,26 @@
+{
+  "status": "ok",
+  "records": [
+    {
+      "ticker": "FRT",
+      "yahoo_symbol": "FRT",
+      "cik": "0000034903",
+      "entity_name": "Federal Realty Investment Trust",
+      "date": "1982-09-01",
+      "ratio": 2.0
+    },
+    {
+      "ticker": "FRT",
+      "yahoo_symbol": "FRT",
+      "cik": "0000034903",
+      "entity_name": "Federal Realty Investment Trust",
+      "date": "1985-11-06",
+      "ratio": 1.5
+    }
+  ],
+  "missing_fields": [],
+  "empty_reason": null,
+  "attempts_used": 1,
+  "retrieved_at": "2026-11-27T16:07:53.800504+00:00",
+  "error": null
+}

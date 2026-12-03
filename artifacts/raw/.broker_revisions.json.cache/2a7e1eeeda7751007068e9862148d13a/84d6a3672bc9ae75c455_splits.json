@@ -1,0 +1,50 @@
+{
+  "status": "ok",
+  "records": [
+    {
+      "ticker": "UNP",
+      "yahoo_symbol": "UNP",
+      "cik": "0000100885",
+      "entity_name": "Union Pacific Corporation",
+      "date": "1980-05-12",
+      "ratio": 2.0
+    },
+    {
+      "ticker": "UNP",
+      "yahoo_symbol": "UNP",
+      "cik": "0000100885",
+      "entity_name": "Union Pacific Corporation",
+      "date": "1991-10-02",
+      "ratio": 2.0
+    },
+    {
+      "ticker": "UNP",
+      "yahoo_symbol": "UNP",
+      "cik": "0000100885",
+      "entity_name": "Union Pacific Corporation",
+      "date": "1996-10-16",
+      "ratio": 1.48720999405116
+    },
+    {
+      "ticker": "UNP",
+      "yahoo_symbol": "UNP",
+      "cik": "0000100885",
+      "entity_name": "Union Pacific Corporation",
+      "date": "2008-05-29",
+      "ratio": 2.0
+    },
+    {
+      "ticker": "UNP",
+      "yahoo_symbol": "UNP",
+      "cik": "0000100885",
+      "entity_name": "Union Pacific Corporation",
+      "date": "2014-06-09",
+      "ratio": 2.0
+    }
+  ],
+  "missing_fields": [],
+  "empty_reason": null,
+  "attempts_used": 1,
+  "retrieved_at": "2026-11-27T16:25:37.478674+00:00",
+  "error": null
+}

@@ -1,0 +1,58 @@
+{
+  "status": "ok",
+  "records": [
+    {
+      "ticker": "JKHY",
+      "yahoo_symbol": "JKHY",
+      "cik": "0000779152",
+      "entity_name": "Jack Henry & Associates",
+      "date": "1992-03-04",
+      "ratio": 1.5
+    },
+    {
+      "ticker": "JKHY",
+      "yahoo_symbol": "JKHY",
+      "cik": "0000779152",
+      "entity_name": "Jack Henry & Associates",
+      "date": "1993-03-09",
+      "ratio": 1.5
+    },
+    {
+      "ticker": "JKHY",
+      "yahoo_symbol": "JKHY",
+      "cik": "0000779152",
+      "entity_name": "Jack Henry & Associates",
+      "date": "1994-03-11",
+      "ratio": 1.3333333333333333
+    },
+    {
+      "ticker": "JKHY",
+      "yahoo_symbol": "JKHY",
+      "cik": "0000779152",
+      "entity_name": "Jack Henry & Associates",
+      "date": "1997-03-14",
+      "ratio": 1.5
+    },
+    {
+      "ticker": "JKHY",
+      "yahoo_symbol": "JKHY",
+      "cik": "0000779152",
+      "entity_name": "Jack Henry & Associates",
+      "date": "2000-03-03",
+      "ratio": 2.0
+    },
+    {
+      "ticker": "JKHY",
+      "yahoo_symbol": "JKHY",
+      "cik": "0000779152",
+      "entity_name": "Jack Henry & Associates",
+      "date": "2001-03-05",
+      "ratio": 2.0
+    }
+  ],
+  "missing_fields": [],
+  "empty_reason": null,
+  "attempts_used": 1,
+  "retrieved_at": "2026-11-27T16:11:38.519391+00:00",
+  "error": null
+}

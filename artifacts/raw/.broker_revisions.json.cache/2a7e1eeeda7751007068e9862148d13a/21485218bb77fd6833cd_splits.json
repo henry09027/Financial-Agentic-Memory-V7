@@ -1,0 +1,66 @@
+{
+  "status": "ok",
+  "records": [
+    {
+      "ticker": "ADP",
+      "yahoo_symbol": "ADP",
+      "cik": "0000008670",
+      "entity_name": "Automatic Data Processing",
+      "date": "1981-05-22",
+      "ratio": 2.0
+    },
+    {
+      "ticker": "ADP",
+      "yahoo_symbol": "ADP",
+      "cik": "0000008670",
+      "entity_name": "Automatic Data Processing",
+      "date": "1986-06-09",
+      "ratio": 2.0
+    },
+    {
+      "ticker": "ADP",
+      "yahoo_symbol": "ADP",
+      "cik": "0000008670",
+      "entity_name": "Automatic Data Processing",
+      "date": "1991-05-01",
+      "ratio": 2.0
+    },
+    {
+      "ticker": "ADP",
+      "yahoo_symbol": "ADP",
+      "cik": "0000008670",
+      "entity_name": "Automatic Data Processing",
+      "date": "1996-01-02",
+      "ratio": 2.0
+    },
+    {
+      "ticker": "ADP",
+      "yahoo_symbol": "ADP",
+      "cik": "0000008670",
+      "entity_name": "Automatic Data Processing",
+      "date": "1999-01-04",
+      "ratio": 2.0
+    },
+    {
+      "ticker": "ADP",
+      "yahoo_symbol": "ADP",
+      "cik": "0000008670",
+      "entity_name": "Automatic Data Processing",
+      "date": "2007-04-02",
+      "ratio": 1.1070519207350824
+    },
+    {
+      "ticker": "ADP",
+      "yahoo_symbol": "ADP",
+      "cik": "0000008670",
+      "entity_name": "Automatic Data Processing",
+      "date": "2014-10-01",
+      "ratio": 1.139
+    }
+  ],
+  "missing_fields": [],
+  "empty_reason": null,
+  "attempts_used": 1,
+  "retrieved_at": "2026-11-27T15:55:02.940887+00:00",
+  "error": null
+}

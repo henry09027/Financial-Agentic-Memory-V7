@@ -1,0 +1,26 @@
+{
+  "status": "ok",
+  "records": [
+    {
+      "ticker": "CCL",
+      "yahoo_symbol": "CCL",
+      "cik": "0000815097",
+      "entity_name": "Carnival Corporation",
+      "date": "1994-12-15",
+      "ratio": 2.0
+    },
+    {
+      "ticker": "CCL",
+      "yahoo_symbol": "CCL",
+      "cik": "0000815097",
+      "entity_name": "Carnival Corporation",
+      "date": "1998-06-15",
+      "ratio": 2.0
+    }
+  ],
+  "missing_fields": [],
+  "empty_reason": null,
+  "attempts_used": 1,
+  "retrieved_at": "2026-11-27T15:59:43.940277+00:00",
+  "error": null
+}

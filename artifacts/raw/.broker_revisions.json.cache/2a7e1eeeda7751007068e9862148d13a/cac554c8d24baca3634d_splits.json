@@ -1,0 +1,42 @@
+{
+  "status": "ok",
+  "records": [
+    {
+      "ticker": "GLW",
+      "yahoo_symbol": "GLW",
+      "cik": "0000024741",
+      "entity_name": "Corning Inc.",
+      "date": "1985-02-13",
+      "ratio": 2.0
+    },
+    {
+      "ticker": "GLW",
+      "yahoo_symbol": "GLW",
+      "cik": "0000024741",
+      "entity_name": "Corning Inc.",
+      "date": "1989-02-15",
+      "ratio": 2.0
+    },
+    {
+      "ticker": "GLW",
+      "yahoo_symbol": "GLW",
+      "cik": "0000024741",
+      "entity_name": "Corning Inc.",
+      "date": "1992-02-11",
+      "ratio": 2.0
+    },
+    {
+      "ticker": "GLW",
+      "yahoo_symbol": "GLW",
+      "cik": "0000024741",
+      "entity_name": "Corning Inc.",
+      "date": "2000-10-04",
+      "ratio": 3.0
+    }
+  ],
+  "missing_fields": [],
+  "empty_reason": null,
+  "attempts_used": 1,
+  "retrieved_at": "2026-11-27T16:08:33.388427+00:00",
+  "error": null
+}

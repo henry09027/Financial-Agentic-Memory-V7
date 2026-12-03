@@ -1,0 +1,42 @@
+{
+  "status": "ok",
+  "records": [
+    {
+      "ticker": "ORLY",
+      "yahoo_symbol": "ORLY",
+      "cik": "0000898173",
+      "entity_name": "O'Reilly Automotive",
+      "date": "1997-09-02",
+      "ratio": 2.0
+    },
+    {
+      "ticker": "ORLY",
+      "yahoo_symbol": "ORLY",
+      "cik": "0000898173",
+      "entity_name": "O'Reilly Automotive",
+      "date": "1999-12-01",
+      "ratio": 2.0
+    },
+    {
+      "ticker": "ORLY",
+      "yahoo_symbol": "ORLY",
+      "cik": "0000898173",
+      "entity_name": "O'Reilly Automotive",
+      "date": "2005-06-16",
+      "ratio": 2.0
+    },
+    {
+      "ticker": "ORLY",
+      "yahoo_symbol": "ORLY",
+      "cik": "0000898173",
+      "entity_name": "O'Reilly Automotive",
+      "date": "2025-06-10",
+      "ratio": 15.0
+    }
+  ],
+  "missing_fields": [],
+  "empty_reason": null,
+  "attempts_used": 1,
+  "retrieved_at": "2026-11-27T16:17:40.891188+00:00",
+  "error": null
+}

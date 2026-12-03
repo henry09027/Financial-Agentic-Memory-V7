@@ -1,0 +1,58 @@
+{
+  "status": "ok",
+  "records": [
+    {
+      "ticker": "PG",
+      "yahoo_symbol": "PG",
+      "cik": "0000080424",
+      "entity_name": "Procter & Gamble",
+      "date": "1970-05-19",
+      "ratio": 2.0
+    },
+    {
+      "ticker": "PG",
+      "yahoo_symbol": "PG",
+      "cik": "0000080424",
+      "entity_name": "Procter & Gamble",
+      "date": "1983-02-22",
+      "ratio": 2.0
+    },
+    {
+      "ticker": "PG",
+      "yahoo_symbol": "PG",
+      "cik": "0000080424",
+      "entity_name": "Procter & Gamble",
+      "date": "1989-11-20",
+      "ratio": 2.0
+    },
+    {
+      "ticker": "PG",
+      "yahoo_symbol": "PG",
+      "cik": "0000080424",
+      "entity_name": "Procter & Gamble",
+      "date": "1992-06-15",
+      "ratio": 2.0
+    },
+    {
+      "ticker": "PG",
+      "yahoo_symbol": "PG",
+      "cik": "0000080424",
+      "entity_name": "Procter & Gamble",
+      "date": "1997-09-22",
+      "ratio": 2.0
+    },
+    {
+      "ticker": "PG",
+      "yahoo_symbol": "PG",
+      "cik": "0000080424",
+      "entity_name": "Procter & Gamble",
+      "date": "2004-06-21",
+      "ratio": 2.0
+    }
+  ],
+  "missing_fields": [],
+  "empty_reason": null,
+  "attempts_used": 1,
+  "retrieved_at": "2026-11-27T16:18:30.449263+00:00",
+  "error": null
+}

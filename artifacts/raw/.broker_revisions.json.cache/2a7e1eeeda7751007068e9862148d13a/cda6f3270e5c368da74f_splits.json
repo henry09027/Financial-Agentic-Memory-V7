@@ -1,0 +1,26 @@
+{
+  "status": "ok",
+  "records": [
+    {
+      "ticker": "CHRW",
+      "yahoo_symbol": "CHRW",
+      "cik": "0001043277",
+      "entity_name": "C.H. Robinson",
+      "date": "2000-12-04",
+      "ratio": 2.0
+    },
+    {
+      "ticker": "CHRW",
+      "yahoo_symbol": "CHRW",
+      "cik": "0001043277",
+      "entity_name": "C.H. Robinson",
+      "date": "2005-10-17",
+      "ratio": 2.0
+    }
+  ],
+  "missing_fields": [],
+  "empty_reason": null,
+  "attempts_used": 1,
+  "retrieved_at": "2026-11-27T16:00:00.368473+00:00",
+  "error": null
+}

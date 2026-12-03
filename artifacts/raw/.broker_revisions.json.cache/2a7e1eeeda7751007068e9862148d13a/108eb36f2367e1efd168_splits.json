@@ -1,0 +1,82 @@
+{
+  "status": "ok",
+  "records": [
+    {
+      "ticker": "CSCO",
+      "yahoo_symbol": "CSCO",
+      "cik": "0000858877",
+      "entity_name": "Cisco",
+      "date": "1991-03-18",
+      "ratio": 2.0
+    },
+    {
+      "ticker": "CSCO",
+      "yahoo_symbol": "CSCO",
+      "cik": "0000858877",
+      "entity_name": "Cisco",
+      "date": "1992-03-23",
+      "ratio": 2.0
+    },
+    {
+      "ticker": "CSCO",
+      "yahoo_symbol": "CSCO",
+      "cik": "0000858877",
+      "entity_name": "Cisco",
+      "date": "1993-03-22",
+      "ratio": 2.0
+    },
+    {
+      "ticker": "CSCO",
+      "yahoo_symbol": "CSCO",
+      "cik": "0000858877",
+      "entity_name": "Cisco",
+      "date": "1994-03-21",
+      "ratio": 2.0
+    },
+    {
+      "ticker": "CSCO",
+      "yahoo_symbol": "CSCO",
+      "cik": "0000858877",
+      "entity_name": "Cisco",
+      "date": "1996-02-20",
+      "ratio": 2.0
+    },
+    {
+      "ticker": "CSCO",
+      "yahoo_symbol": "CSCO",
+      "cik": "0000858877",
+      "entity_name": "Cisco",
+      "date": "1997-12-17",
+      "ratio": 1.5
+    },
+    {
+      "ticker": "CSCO",
+      "yahoo_symbol": "CSCO",
+      "cik": "0000858877",
+      "entity_name": "Cisco",
+      "date": "1998-09-16",
+      "ratio": 1.5
+    },
+    {
+      "ticker": "CSCO",
+      "yahoo_symbol": "CSCO",
+      "cik": "0000858877",
+      "entity_name": "Cisco",
+      "date": "1999-06-22",
+      "ratio": 2.0
+    },
+    {
+      "ticker": "CSCO",
+      "yahoo_symbol": "CSCO",
+      "cik": "0000858877",
+      "entity_name": "Cisco",
+      "date": "2000-03-23",
+      "ratio": 2.0
+    }
+  ],
+  "missing_fields": [],
+  "empty_reason": null,
+  "attempts_used": 1,
+  "retrieved_at": "2026-11-27T16:01:52.325746+00:00",
+  "error": null
+}

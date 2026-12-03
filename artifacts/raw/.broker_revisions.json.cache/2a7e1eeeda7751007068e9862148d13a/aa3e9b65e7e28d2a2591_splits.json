@@ -1,0 +1,26 @@
+{
+  "status": "ok",
+  "records": [
+    {
+      "ticker": "WDC",
+      "yahoo_symbol": "WDC",
+      "cik": "0000106040",
+      "entity_name": "Western Digital",
+      "date": "1997-06-04",
+      "ratio": 2.0
+    },
+    {
+      "ticker": "WDC",
+      "yahoo_symbol": "WDC",
+      "cik": "0000106040",
+      "entity_name": "Western Digital",
+      "date": "2025-02-24",
+      "ratio": 1.323
+    }
+  ],
+  "missing_fields": [],
+  "empty_reason": null,
+  "attempts_used": 1,
+  "retrieved_at": "2026-11-27T16:27:07.133332+00:00",
+  "error": null
+}

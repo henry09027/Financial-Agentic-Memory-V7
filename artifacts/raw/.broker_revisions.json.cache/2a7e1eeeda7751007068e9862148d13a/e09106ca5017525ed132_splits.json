@@ -1,0 +1,18 @@
+{
+  "status": "ok",
+  "records": [
+    {
+      "ticker": "NOW",
+      "yahoo_symbol": "NOW",
+      "cik": "0001373715",
+      "entity_name": "ServiceNow",
+      "date": "2025-12-18",
+      "ratio": 5.0
+    }
+  ],
+  "missing_fields": [],
+  "empty_reason": null,
+  "attempts_used": 1,
+  "retrieved_at": "2026-11-27T16:16:18.157156+00:00",
+  "error": null
+}

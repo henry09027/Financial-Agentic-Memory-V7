@@ -1,0 +1,26 @@
+{
+  "status": "ok",
+  "records": [
+    {
+      "ticker": "ACGL",
+      "yahoo_symbol": "ACGL",
+      "cik": "0000947484",
+      "entity_name": "Arch Capital Group",
+      "date": "2011-05-12",
+      "ratio": 3.0
+    },
+    {
+      "ticker": "ACGL",
+      "yahoo_symbol": "ACGL",
+      "cik": "0000947484",
+      "entity_name": "Arch Capital Group",
+      "date": "2018-06-21",
+      "ratio": 3.0
+    }
+  ],
+  "missing_fields": [],
+  "empty_reason": null,
+  "attempts_used": 1,
+  "retrieved_at": "2026-11-27T15:54:31.296925+00:00",
+  "error": null
+}

@@ -1,0 +1,74 @@
+{
+  "status": "ok",
+  "records": [
+    {
+      "ticker": "IBM",
+      "yahoo_symbol": "IBM",
+      "cik": "0000051143",
+      "entity_name": "IBM",
+      "date": "1964-05-18",
+      "ratio": 1.25
+    },
+    {
+      "ticker": "IBM",
+      "yahoo_symbol": "IBM",
+      "cik": "0000051143",
+      "entity_name": "IBM",
+      "date": "1966-05-18",
+      "ratio": 1.5
+    },
+    {
+      "ticker": "IBM",
+      "yahoo_symbol": "IBM",
+      "cik": "0000051143",
+      "entity_name": "IBM",
+      "date": "1968-04-23",
+      "ratio": 2.0
+    },
+    {
+      "ticker": "IBM",
+      "yahoo_symbol": "IBM",
+      "cik": "0000051143",
+      "entity_name": "IBM",
+      "date": "1973-05-29",
+      "ratio": 1.25
+    },
+    {
+      "ticker": "IBM",
+      "yahoo_symbol": "IBM",
+      "cik": "0000051143",
+      "entity_name": "IBM",
+      "date": "1979-06-01",
+      "ratio": 4.0
+    },
+    {
+      "ticker": "IBM",
+      "yahoo_symbol": "IBM",
+      "cik": "0000051143",
+      "entity_name": "IBM",
+      "date": "1997-05-28",
+      "ratio": 2.0
+    },
+    {
+      "ticker": "IBM",
+      "yahoo_symbol": "IBM",
+      "cik": "0000051143",
+      "entity_name": "IBM",
+      "date": "1999-05-27",
+      "ratio": 2.0
+    },
+    {
+      "ticker": "IBM",
+      "yahoo_symbol": "IBM",
+      "cik": "0000051143",
+      "entity_name": "IBM",
+      "date": "2021-11-04",
+      "ratio": 1.046
+    }
+  ],
+  "missing_fields": [],
+  "empty_reason": null,
+  "attempts_used": 1,
+  "retrieved_at": "2026-11-27T16:10:14.560939+00:00",
+  "error": null
+}

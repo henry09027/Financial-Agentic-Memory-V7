@@ -1,0 +1,42 @@
+{
+  "status": "ok",
+  "records": [
+    {
+      "ticker": "ADSK",
+      "yahoo_symbol": "ADSK",
+      "cik": "0000769397",
+      "entity_name": "Autodesk",
+      "date": "1987-03-30",
+      "ratio": 3.0
+    },
+    {
+      "ticker": "ADSK",
+      "yahoo_symbol": "ADSK",
+      "cik": "0000769397",
+      "entity_name": "Autodesk",
+      "date": "1994-10-31",
+      "ratio": 2.0
+    },
+    {
+      "ticker": "ADSK",
+      "yahoo_symbol": "ADSK",
+      "cik": "0000769397",
+      "entity_name": "Autodesk",
+      "date": "2002-04-19",
+      "ratio": 2.0
+    },
+    {
+      "ticker": "ADSK",
+      "yahoo_symbol": "ADSK",
+      "cik": "0000769397",
+      "entity_name": "Autodesk",
+      "date": "2004-12-21",
+      "ratio": 2.0
+    }
+  ],
+  "missing_fields": [],
+  "empty_reason": null,
+  "attempts_used": 1,
+  "retrieved_at": "2026-11-27T15:55:04.833960+00:00",
+  "error": null
+}

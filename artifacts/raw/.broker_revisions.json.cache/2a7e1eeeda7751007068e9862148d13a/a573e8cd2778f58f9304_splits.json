@@ -1,0 +1,18 @@
+{
+  "status": "ok",
+  "records": [
+    {
+      "ticker": "CRM",
+      "yahoo_symbol": "CRM",
+      "cik": "0001108524",
+      "entity_name": "Salesforce",
+      "date": "2013-04-18",
+      "ratio": 4.0
+    }
+  ],
+  "missing_fields": [],
+  "empty_reason": null,
+  "attempts_used": 1,
+  "retrieved_at": "2026-11-27T16:01:43.864061+00:00",
+  "error": null
+}

@@ -1,0 +1,66 @@
+{
+  "status": "ok",
+  "records": [
+    {
+      "ticker": "CINF",
+      "yahoo_symbol": "CINF",
+      "cik": "0000020286",
+      "entity_name": "Cincinnati Financial",
+      "date": "1985-05-01",
+      "ratio": 2.0
+    },
+    {
+      "ticker": "CINF",
+      "yahoo_symbol": "CINF",
+      "cik": "0000020286",
+      "entity_name": "Cincinnati Financial",
+      "date": "1992-05-18",
+      "ratio": 3.0
+    },
+    {
+      "ticker": "CINF",
+      "yahoo_symbol": "CINF",
+      "cik": "0000020286",
+      "entity_name": "Cincinnati Financial",
+      "date": "1995-03-13",
+      "ratio": 1.05
+    },
+    {
+      "ticker": "CINF",
+      "yahoo_symbol": "CINF",
+      "cik": "0000020286",
+      "entity_name": "Cincinnati Financial",
+      "date": "1996-03-13",
+      "ratio": 1.05
+    },
+    {
+      "ticker": "CINF",
+      "yahoo_symbol": "CINF",
+      "cik": "0000020286",
+      "entity_name": "Cincinnati Financial",
+      "date": "1998-05-18",
+      "ratio": 3.0
+    },
+    {
+      "ticker": "CINF",
+      "yahoo_symbol": "CINF",
+      "cik": "0000020286",
+      "entity_name": "Cincinnati Financial",
+      "date": "2004-04-28",
+      "ratio": 1.05
+    },
+    {
+      "ticker": "CINF",
+      "yahoo_symbol": "CINF",
+      "cik": "0000020286",
+      "entity_name": "Cincinnati Financial",
+      "date": "2005-04-04",
+      "ratio": 1.05
+    }
+  ],
+  "missing_fields": [],
+  "empty_reason": null,
+  "attempts_used": 1,
+  "retrieved_at": "2026-11-27T16:00:10.795880+00:00",
+  "error": null
+}

@@ -1,0 +1,34 @@
+{
+  "status": "ok",
+  "records": [
+    {
+      "ticker": "COO",
+      "yahoo_symbol": "COO",
+      "cik": "0000711404",
+      "entity_name": "Cooper Companies (The)",
+      "date": "1995-09-22",
+      "ratio": 0.3333333333333333
+    },
+    {
+      "ticker": "COO",
+      "yahoo_symbol": "COO",
+      "cik": "0000711404",
+      "entity_name": "Cooper Companies (The)",
+      "date": "2002-11-25",
+      "ratio": 2.0
+    },
+    {
+      "ticker": "COO",
+      "yahoo_symbol": "COO",
+      "cik": "0000711404",
+      "entity_name": "Cooper Companies (The)",
+      "date": "2024-02-20",
+      "ratio": 4.0
+    }
+  ],
+  "missing_fields": [],
+  "empty_reason": null,
+  "attempts_used": 1,
+  "retrieved_at": "2026-11-27T16:01:11.311130+00:00",
+  "error": null
+}

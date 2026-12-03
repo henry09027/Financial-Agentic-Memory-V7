@@ -1,0 +1,18 @@
+{
+  "status": "ok",
+  "records": [
+    {
+      "ticker": "ERIE",
+      "yahoo_symbol": "ERIE",
+      "cik": "0000922621",
+      "entity_name": "Erie Indemnity",
+      "date": "1996-05-13",
+      "ratio": 3.0
+    }
+  ],
+  "missing_fields": [],
+  "empty_reason": null,
+  "attempts_used": 1,
+  "retrieved_at": "2026-11-27T16:05:14.202468+00:00",
+  "error": null
+}

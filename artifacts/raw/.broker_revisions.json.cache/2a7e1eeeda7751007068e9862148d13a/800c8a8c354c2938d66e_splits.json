@@ -1,0 +1,18 @@
+{
+  "status": "ok",
+  "records": [
+    {
+      "ticker": "CME",
+      "yahoo_symbol": "CME",
+      "cik": "0001156375",
+      "entity_name": "CME Group",
+      "date": "2012-07-23",
+      "ratio": 5.0
+    }
+  ],
+  "missing_fields": [],
+  "empty_reason": null,
+  "attempts_used": 1,
+  "retrieved_at": "2026-11-27T16:00:26.212559+00:00",
+  "error": null
+}

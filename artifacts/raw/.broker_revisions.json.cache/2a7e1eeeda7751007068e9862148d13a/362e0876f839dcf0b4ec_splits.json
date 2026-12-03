@@ -1,0 +1,66 @@
+{
+  "status": "ok",
+  "records": [
+    {
+      "ticker": "JCI",
+      "yahoo_symbol": "JCI",
+      "cik": "0000833444",
+      "entity_name": "Johnson Controls",
+      "date": "1987-09-28",
+      "ratio": 2.0
+    },
+    {
+      "ticker": "JCI",
+      "yahoo_symbol": "JCI",
+      "cik": "0000833444",
+      "entity_name": "Johnson Controls",
+      "date": "1995-11-15",
+      "ratio": 2.0
+    },
+    {
+      "ticker": "JCI",
+      "yahoo_symbol": "JCI",
+      "cik": "0000833444",
+      "entity_name": "Johnson Controls",
+      "date": "1997-10-23",
+      "ratio": 2.0
+    },
+    {
+      "ticker": "JCI",
+      "yahoo_symbol": "JCI",
+      "cik": "0000833444",
+      "entity_name": "Johnson Controls",
+      "date": "1999-10-22",
+      "ratio": 2.0
+    },
+    {
+      "ticker": "JCI",
+      "yahoo_symbol": "JCI",
+      "cik": "0000833444",
+      "entity_name": "Johnson Controls",
+      "date": "2007-07-02",
+      "ratio": 0.25
+    },
+    {
+      "ticker": "JCI",
+      "yahoo_symbol": "JCI",
+      "cik": "0000833444",
+      "entity_name": "Johnson Controls",
+      "date": "2012-10-01",
+      "ratio": 2.011667672500503
+    },
+    {
+      "ticker": "JCI",
+      "yahoo_symbol": "JCI",
+      "cik": "0000833444",
+      "entity_name": "Johnson Controls",
+      "date": "2016-09-06",
+      "ratio": 0.955
+    }
+  ],
+  "missing_fields": [],
+  "empty_reason": null,
+  "attempts_used": 1,
+  "retrieved_at": "2026-11-27T16:11:31.356218+00:00",
+  "error": null
+}

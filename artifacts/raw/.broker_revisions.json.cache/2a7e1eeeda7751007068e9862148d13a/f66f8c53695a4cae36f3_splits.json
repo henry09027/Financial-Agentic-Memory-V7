@@ -1,0 +1,18 @@
+{
+  "status": "ok",
+  "records": [
+    {
+      "ticker": "AMCR",
+      "yahoo_symbol": "AMCR",
+      "cik": "0001748790",
+      "entity_name": "Amcor",
+      "date": "2026-01-15",
+      "ratio": 0.2
+    }
+  ],
+  "missing_fields": [],
+  "empty_reason": null,
+  "attempts_used": 1,
+  "retrieved_at": "2026-11-27T15:56:17.761099+00:00",
+  "error": null
+}

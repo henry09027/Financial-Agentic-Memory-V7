@@ -1,0 +1,26 @@
+{
+  "status": "ok",
+  "records": [
+    {
+      "ticker": "O",
+      "yahoo_symbol": "O",
+      "cik": "0000726728",
+      "entity_name": "Realty Income",
+      "date": "2005-01-03",
+      "ratio": 2.0
+    },
+    {
+      "ticker": "O",
+      "yahoo_symbol": "O",
+      "cik": "0000726728",
+      "entity_name": "Realty Income",
+      "date": "2021-11-15",
+      "ratio": 1.032
+    }
+  ],
+  "missing_fields": [],
+  "empty_reason": null,
+  "attempts_used": 1,
+  "retrieved_at": "2026-11-27T16:16:57.174416+00:00",
+  "error": null
+}

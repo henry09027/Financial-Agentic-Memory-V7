@@ -1,0 +1,42 @@
+{
+  "status": "ok",
+  "records": [
+    {
+      "ticker": "TER",
+      "yahoo_symbol": "TER",
+      "cik": "0000097210",
+      "entity_name": "Teradyne",
+      "date": "1982-10-25",
+      "ratio": 2.0
+    },
+    {
+      "ticker": "TER",
+      "yahoo_symbol": "TER",
+      "cik": "0000097210",
+      "entity_name": "Teradyne",
+      "date": "1983-08-01",
+      "ratio": 2.0
+    },
+    {
+      "ticker": "TER",
+      "yahoo_symbol": "TER",
+      "cik": "0000097210",
+      "entity_name": "Teradyne",
+      "date": "1995-08-30",
+      "ratio": 2.0
+    },
+    {
+      "ticker": "TER",
+      "yahoo_symbol": "TER",
+      "cik": "0000097210",
+      "entity_name": "Teradyne",
+      "date": "1999-09-01",
+      "ratio": 2.0
+    }
+  ],
+  "missing_fields": [],
+  "empty_reason": null,
+  "attempts_used": 1,
+  "retrieved_at": "2026-11-27T16:23:19.630658+00:00",
+  "error": null
+}

@@ -1,0 +1,58 @@
+{
+  "status": "ok",
+  "records": [
+    {
+      "ticker": "DOV",
+      "yahoo_symbol": "DOV",
+      "cik": "0000029905",
+      "entity_name": "Dover Corporation",
+      "date": "1981-09-28",
+      "ratio": 2.0
+    },
+    {
+      "ticker": "DOV",
+      "yahoo_symbol": "DOV",
+      "cik": "0000029905",
+      "entity_name": "Dover Corporation",
+      "date": "1988-09-26",
+      "ratio": 2.0
+    },
+    {
+      "ticker": "DOV",
+      "yahoo_symbol": "DOV",
+      "cik": "0000029905",
+      "entity_name": "Dover Corporation",
+      "date": "1995-09-18",
+      "ratio": 2.0
+    },
+    {
+      "ticker": "DOV",
+      "yahoo_symbol": "DOV",
+      "cik": "0000029905",
+      "entity_name": "Dover Corporation",
+      "date": "1997-12-16",
+      "ratio": 2.0
+    },
+    {
+      "ticker": "DOV",
+      "yahoo_symbol": "DOV",
+      "cik": "0000029905",
+      "entity_name": "Dover Corporation",
+      "date": "2014-03-03",
+      "ratio": 1.205
+    },
+    {
+      "ticker": "DOV",
+      "yahoo_symbol": "DOV",
+      "cik": "0000029905",
+      "entity_name": "Dover Corporation",
+      "date": "2018-05-09",
+      "ratio": 1.238
+    }
+  ],
+  "missing_fields": [],
+  "empty_reason": null,
+  "attempts_used": 1,
+  "retrieved_at": "2026-11-27T16:03:12.913251+00:00",
+  "error": null
+}

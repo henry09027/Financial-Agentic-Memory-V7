@@ -1,0 +1,26 @@
+{
+  "status": "ok",
+  "records": [
+    {
+      "ticker": "MS",
+      "yahoo_symbol": "MS",
+      "cik": "0000895421",
+      "entity_name": "Morgan Stanley",
+      "date": "1997-01-15",
+      "ratio": 2.0
+    },
+    {
+      "ticker": "MS",
+      "yahoo_symbol": "MS",
+      "cik": "0000895421",
+      "entity_name": "Morgan Stanley",
+      "date": "2000-01-27",
+      "ratio": 2.0
+    }
+  ],
+  "missing_fields": [],
+  "empty_reason": null,
+  "attempts_used": 1,
+  "retrieved_at": "2026-11-27T16:15:03.875452+00:00",
+  "error": null
+}

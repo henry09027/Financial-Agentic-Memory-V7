@@ -1,0 +1,18 @@
+{
+  "status": "ok",
+  "records": [
+    {
+      "ticker": "TMUS",
+      "yahoo_symbol": "TMUS",
+      "cik": "0001283699",
+      "entity_name": "T-Mobile US",
+      "date": "2013-05-01",
+      "ratio": 0.5
+    }
+  ],
+  "missing_fields": [],
+  "empty_reason": null,
+  "attempts_used": 1,
+  "retrieved_at": "2026-11-27T16:23:59.577954+00:00",
+  "error": null
+}

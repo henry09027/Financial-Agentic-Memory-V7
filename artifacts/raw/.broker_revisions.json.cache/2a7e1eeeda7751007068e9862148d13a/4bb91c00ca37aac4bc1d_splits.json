@@ -1,0 +1,26 @@
+{
+  "status": "ok",
+  "records": [
+    {
+      "ticker": "DECK",
+      "yahoo_symbol": "DECK",
+      "cik": "0000910521",
+      "entity_name": "Deckers Brands",
+      "date": "2010-07-06",
+      "ratio": 3.0
+    },
+    {
+      "ticker": "DECK",
+      "yahoo_symbol": "DECK",
+      "cik": "0000910521",
+      "entity_name": "Deckers Brands",
+      "date": "2024-09-17",
+      "ratio": 6.0
+    }
+  ],
+  "missing_fields": [],
+  "empty_reason": null,
+  "attempts_used": 1,
+  "retrieved_at": "2026-11-27T16:02:45.588871+00:00",
+  "error": null
+}

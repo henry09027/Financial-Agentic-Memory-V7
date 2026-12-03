@@ -1,0 +1,50 @@
+{
+  "status": "ok",
+  "records": [
+    {
+      "ticker": "TSCO",
+      "yahoo_symbol": "TSCO",
+      "cik": "0000916365",
+      "entity_name": "Tractor Supply",
+      "date": "2002-08-20",
+      "ratio": 2.0
+    },
+    {
+      "ticker": "TSCO",
+      "yahoo_symbol": "TSCO",
+      "cik": "0000916365",
+      "entity_name": "Tractor Supply",
+      "date": "2003-08-22",
+      "ratio": 2.0
+    },
+    {
+      "ticker": "TSCO",
+      "yahoo_symbol": "TSCO",
+      "cik": "0000916365",
+      "entity_name": "Tractor Supply",
+      "date": "2010-09-03",
+      "ratio": 2.0
+    },
+    {
+      "ticker": "TSCO",
+      "yahoo_symbol": "TSCO",
+      "cik": "0000916365",
+      "entity_name": "Tractor Supply",
+      "date": "2013-09-27",
+      "ratio": 2.0
+    },
+    {
+      "ticker": "TSCO",
+      "yahoo_symbol": "TSCO",
+      "cik": "0000916365",
+      "entity_name": "Tractor Supply",
+      "date": "2024-12-20",
+      "ratio": 5.0
+    }
+  ],
+  "missing_fields": [],
+  "empty_reason": null,
+  "attempts_used": 1,
+  "retrieved_at": "2026-11-27T16:24:39.788550+00:00",
+  "error": null
+}

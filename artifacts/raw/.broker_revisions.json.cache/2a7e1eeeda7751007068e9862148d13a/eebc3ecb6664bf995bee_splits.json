@@ -1,0 +1,18 @@
+{
+  "status": "ok",
+  "records": [
+    {
+      "ticker": "AEP",
+      "yahoo_symbol": "AEP",
+      "cik": "0000004904",
+      "entity_name": "American Electric Power",
+      "date": "1962-10-31",
+      "ratio": 2.0
+    }
+  ],
+  "missing_fields": [],
+  "empty_reason": null,
+  "attempts_used": 1,
+  "retrieved_at": "2026-11-27T15:55:24.012521+00:00",
+  "error": null
+}

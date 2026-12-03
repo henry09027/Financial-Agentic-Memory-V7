@@ -1,0 +1,42 @@
+{
+  "status": "ok",
+  "records": [
+    {
+      "ticker": "AMZN",
+      "yahoo_symbol": "AMZN",
+      "cik": "0001018724",
+      "entity_name": "Amazon",
+      "date": "1998-06-02",
+      "ratio": 2.0
+    },
+    {
+      "ticker": "AMZN",
+      "yahoo_symbol": "AMZN",
+      "cik": "0001018724",
+      "entity_name": "Amazon",
+      "date": "1999-01-05",
+      "ratio": 3.0
+    },
+    {
+      "ticker": "AMZN",
+      "yahoo_symbol": "AMZN",
+      "cik": "0001018724",
+      "entity_name": "Amazon",
+      "date": "1999-09-02",
+      "ratio": 2.0
+    },
+    {
+      "ticker": "AMZN",
+      "yahoo_symbol": "AMZN",
+      "cik": "0001018724",
+      "entity_name": "Amazon",
+      "date": "2022-06-06",
+      "ratio": 20.0
+    }
+  ],
+  "missing_fields": [],
+  "empty_reason": null,
+  "attempts_used": 1,
+  "retrieved_at": "2026-11-27T15:56:33.369649+00:00",
+  "error": null
+}

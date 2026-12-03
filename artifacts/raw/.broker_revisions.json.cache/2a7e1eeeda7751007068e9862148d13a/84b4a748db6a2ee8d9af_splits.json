@@ -1,0 +1,50 @@
+{
+  "status": "ok",
+  "records": [
+    {
+      "ticker": "USB",
+      "yahoo_symbol": "USB",
+      "cik": "0000036104",
+      "entity_name": "U.S. Bancorp",
+      "date": "1979-02-22",
+      "ratio": 1.25
+    },
+    {
+      "ticker": "USB",
+      "yahoo_symbol": "USB",
+      "cik": "0000036104",
+      "entity_name": "U.S. Bancorp",
+      "date": "1985-04-16",
+      "ratio": 2.0
+    },
+    {
+      "ticker": "USB",
+      "yahoo_symbol": "USB",
+      "cik": "0000036104",
+      "entity_name": "U.S. Bancorp",
+      "date": "1989-04-17",
+      "ratio": 2.0
+    },
+    {
+      "ticker": "USB",
+      "yahoo_symbol": "USB",
+      "cik": "0000036104",
+      "entity_name": "U.S. Bancorp",
+      "date": "1997-01-16",
+      "ratio": 3.0
+    },
+    {
+      "ticker": "USB",
+      "yahoo_symbol": "USB",
+      "cik": "0000036104",
+      "entity_name": "U.S. Bancorp",
+      "date": "1999-04-16",
+      "ratio": 3.0
+    }
+  ],
+  "missing_fields": [],
+  "empty_reason": null,
+  "attempts_used": 1,
+  "retrieved_at": "2026-11-27T16:25:49.689809+00:00",
+  "error": null
+}

@@ -1,0 +1,74 @@
+{
+  "status": "ok",
+  "records": [
+    {
+      "ticker": "FISV",
+      "yahoo_symbol": "FISV",
+      "cik": "0000798354",
+      "entity_name": "Fiserv",
+      "date": "1991-07-02",
+      "ratio": 1.5
+    },
+    {
+      "ticker": "FISV",
+      "yahoo_symbol": "FISV",
+      "cik": "0000798354",
+      "entity_name": "Fiserv",
+      "date": "1992-06-01",
+      "ratio": 1.5
+    },
+    {
+      "ticker": "FISV",
+      "yahoo_symbol": "FISV",
+      "cik": "0000798354",
+      "entity_name": "Fiserv",
+      "date": "1993-05-03",
+      "ratio": 1.5
+    },
+    {
+      "ticker": "FISV",
+      "yahoo_symbol": "FISV",
+      "cik": "0000798354",
+      "entity_name": "Fiserv",
+      "date": "1998-06-01",
+      "ratio": 1.5
+    },
+    {
+      "ticker": "FISV",
+      "yahoo_symbol": "FISV",
+      "cik": "0000798354",
+      "entity_name": "Fiserv",
+      "date": "1999-05-03",
+      "ratio": 1.5
+    },
+    {
+      "ticker": "FISV",
+      "yahoo_symbol": "FISV",
+      "cik": "0000798354",
+      "entity_name": "Fiserv",
+      "date": "2001-09-04",
+      "ratio": 1.5
+    },
+    {
+      "ticker": "FISV",
+      "yahoo_symbol": "FISV",
+      "cik": "0000798354",
+      "entity_name": "Fiserv",
+      "date": "2013-12-17",
+      "ratio": 2.0
+    },
+    {
+      "ticker": "FISV",
+      "yahoo_symbol": "FISV",
+      "cik": "0000798354",
+      "entity_name": "Fiserv",
+      "date": "2018-03-20",
+      "ratio": 2.0
+    }
+  ],
+  "missing_fields": [],
+  "empty_reason": null,
+  "attempts_used": 1,
+  "retrieved_at": "2026-11-27T16:07:28.737033+00:00",
+  "error": null
+}

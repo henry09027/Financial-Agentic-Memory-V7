@@ -1,0 +1,66 @@
+{
+  "status": "ok",
+  "records": [
+    {
+      "ticker": "DHR",
+      "yahoo_symbol": "DHR",
+      "cik": "0000313616",
+      "entity_name": "Danaher Corporation",
+      "date": "1987-09-09",
+      "ratio": 2.0
+    },
+    {
+      "ticker": "DHR",
+      "yahoo_symbol": "DHR",
+      "cik": "0000313616",
+      "entity_name": "Danaher Corporation",
+      "date": "1995-01-23",
+      "ratio": 2.0
+    },
+    {
+      "ticker": "DHR",
+      "yahoo_symbol": "DHR",
+      "cik": "0000313616",
+      "entity_name": "Danaher Corporation",
+      "date": "1998-06-01",
+      "ratio": 2.0
+    },
+    {
+      "ticker": "DHR",
+      "yahoo_symbol": "DHR",
+      "cik": "0000313616",
+      "entity_name": "Danaher Corporation",
+      "date": "2004-05-21",
+      "ratio": 2.0
+    },
+    {
+      "ticker": "DHR",
+      "yahoo_symbol": "DHR",
+      "cik": "0000313616",
+      "entity_name": "Danaher Corporation",
+      "date": "2010-06-14",
+      "ratio": 2.0
+    },
+    {
+      "ticker": "DHR",
+      "yahoo_symbol": "DHR",
+      "cik": "0000313616",
+      "entity_name": "Danaher Corporation",
+      "date": "2016-07-05",
+      "ratio": 1.319
+    },
+    {
+      "ticker": "DHR",
+      "yahoo_symbol": "DHR",
+      "cik": "0000313616",
+      "entity_name": "Danaher Corporation",
+      "date": "2023-10-02",
+      "ratio": 1.128
+    }
+  ],
+  "missing_fields": [],
+  "empty_reason": null,
+  "attempts_used": 1,
+  "retrieved_at": "2026-11-27T16:03:00.180993+00:00",
+  "error": null
+}

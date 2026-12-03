@@ -1,0 +1,42 @@
+{
+  "status": "ok",
+  "records": [
+    {
+      "ticker": "UHS",
+      "yahoo_symbol": "UHS",
+      "cik": "0000352915",
+      "entity_name": "Universal Health Services",
+      "date": "1983-07-05",
+      "ratio": 2.0
+    },
+    {
+      "ticker": "UHS",
+      "yahoo_symbol": "UHS",
+      "cik": "0000352915",
+      "entity_name": "Universal Health Services",
+      "date": "1996-05-20",
+      "ratio": 2.0
+    },
+    {
+      "ticker": "UHS",
+      "yahoo_symbol": "UHS",
+      "cik": "0000352915",
+      "entity_name": "Universal Health Services",
+      "date": "2001-06-04",
+      "ratio": 2.0
+    },
+    {
+      "ticker": "UHS",
+      "yahoo_symbol": "UHS",
+      "cik": "0000352915",
+      "entity_name": "Universal Health Services",
+      "date": "2009-12-16",
+      "ratio": 2.0
+    }
+  ],
+  "missing_fields": [],
+  "empty_reason": null,
+  "attempts_used": 1,
+  "retrieved_at": "2026-11-27T16:25:24.906165+00:00",
+  "error": null
+}

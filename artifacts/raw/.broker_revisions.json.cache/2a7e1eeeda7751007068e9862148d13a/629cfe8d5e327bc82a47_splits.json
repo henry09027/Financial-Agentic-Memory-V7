@@ -1,0 +1,26 @@
+{
+  "status": "ok",
+  "records": [
+    {
+      "ticker": "EXC",
+      "yahoo_symbol": "EXC",
+      "cik": "0001109357",
+      "entity_name": "Exelon",
+      "date": "2004-05-06",
+      "ratio": 2.0
+    },
+    {
+      "ticker": "EXC",
+      "yahoo_symbol": "EXC",
+      "cik": "0001109357",
+      "entity_name": "Exelon",
+      "date": "2022-02-02",
+      "ratio": 1.402
+    }
+  ],
+  "missing_fields": [],
+  "empty_reason": null,
+  "attempts_used": 1,
+  "retrieved_at": "2026-11-27T16:06:13.396691+00:00",
+  "error": null
+}

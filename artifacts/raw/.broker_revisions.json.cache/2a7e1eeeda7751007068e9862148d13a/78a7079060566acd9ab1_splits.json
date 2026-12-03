@@ -1,0 +1,34 @@
+{
+  "status": "ok",
+  "records": [
+    {
+      "ticker": "VMC",
+      "yahoo_symbol": "VMC",
+      "cik": "0001396009",
+      "entity_name": "Vulcan Materials Company",
+      "date": "1976-05-17",
+      "ratio": 2.0
+    },
+    {
+      "ticker": "VMC",
+      "yahoo_symbol": "VMC",
+      "cik": "0001396009",
+      "entity_name": "Vulcan Materials Company",
+      "date": "1989-03-13",
+      "ratio": 4.0
+    },
+    {
+      "ticker": "VMC",
+      "yahoo_symbol": "VMC",
+      "cik": "0001396009",
+      "entity_name": "Vulcan Materials Company",
+      "date": "1999-03-11",
+      "ratio": 3.0
+    }
+  ],
+  "missing_fields": [],
+  "empty_reason": null,
+  "attempts_used": 1,
+  "retrieved_at": "2026-11-27T16:26:17.999063+00:00",
+  "error": null
+}

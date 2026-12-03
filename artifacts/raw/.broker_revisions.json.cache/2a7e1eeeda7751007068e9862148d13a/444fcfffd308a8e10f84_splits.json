@@ -1,0 +1,50 @@
+{
+  "status": "ok",
+  "records": [
+    {
+      "ticker": "EBAY",
+      "yahoo_symbol": "EBAY",
+      "cik": "0001065088",
+      "entity_name": "eBay Inc.",
+      "date": "1999-03-02",
+      "ratio": 3.0
+    },
+    {
+      "ticker": "EBAY",
+      "yahoo_symbol": "EBAY",
+      "cik": "0001065088",
+      "entity_name": "eBay Inc.",
+      "date": "2000-05-25",
+      "ratio": 2.0
+    },
+    {
+      "ticker": "EBAY",
+      "yahoo_symbol": "EBAY",
+      "cik": "0001065088",
+      "entity_name": "eBay Inc.",
+      "date": "2003-08-29",
+      "ratio": 2.0
+    },
+    {
+      "ticker": "EBAY",
+      "yahoo_symbol": "EBAY",
+      "cik": "0001065088",
+      "entity_name": "eBay Inc.",
+      "date": "2005-02-17",
+      "ratio": 2.0
+    },
+    {
+      "ticker": "EBAY",
+      "yahoo_symbol": "EBAY",
+      "cik": "0001065088",
+      "entity_name": "eBay Inc.",
+      "date": "2015-07-20",
+      "ratio": 2.376
+    }
+  ],
+  "missing_fields": [],
+  "empty_reason": null,
+  "attempts_used": 1,
+  "retrieved_at": "2026-11-27T16:03:46.527948+00:00",
+  "error": null
+}

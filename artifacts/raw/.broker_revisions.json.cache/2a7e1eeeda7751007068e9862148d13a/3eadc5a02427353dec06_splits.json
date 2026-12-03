@@ -1,0 +1,50 @@
+{
+  "status": "ok",
+  "records": [
+    {
+      "ticker": "SPGI",
+      "yahoo_symbol": "SPGI",
+      "cik": "0000064040",
+      "entity_name": "S&P Global",
+      "date": "1983-06-02",
+      "ratio": 2.0
+    },
+    {
+      "ticker": "SPGI",
+      "yahoo_symbol": "SPGI",
+      "cik": "0000064040",
+      "entity_name": "S&P Global",
+      "date": "1996-04-29",
+      "ratio": 2.0
+    },
+    {
+      "ticker": "SPGI",
+      "yahoo_symbol": "SPGI",
+      "cik": "0000064040",
+      "entity_name": "S&P Global",
+      "date": "1999-03-09",
+      "ratio": 2.0
+    },
+    {
+      "ticker": "SPGI",
+      "yahoo_symbol": "SPGI",
+      "cik": "0000064040",
+      "entity_name": "S&P Global",
+      "date": "2005-05-18",
+      "ratio": 2.0
+    },
+    {
+      "ticker": "SPGI",
+      "yahoo_symbol": "SPGI",
+      "cik": "0000064040",
+      "entity_name": "S&P Global",
+      "date": "2026-07-01",
+      "ratio": 1.057
+    }
+  ],
+  "missing_fields": [],
+  "empty_reason": null,
+  "attempts_used": 1,
+  "retrieved_at": "2026-11-27T16:22:10.641640+00:00",
+  "error": null
+}

@@ -1,0 +1,34 @@
+{
+  "status": "ok",
+  "records": [
+    {
+      "ticker": "SPG",
+      "yahoo_symbol": "SPG",
+      "cik": "0001063761",
+      "entity_name": "Simon Property Group",
+      "date": "2009-08-13",
+      "ratio": 1.00722
+    },
+    {
+      "ticker": "SPG",
+      "yahoo_symbol": "SPG",
+      "cik": "0001063761",
+      "entity_name": "Simon Property Group",
+      "date": "2009-11-12",
+      "ratio": 1.0063
+    },
+    {
+      "ticker": "SPG",
+      "yahoo_symbol": "SPG",
+      "cik": "0001063761",
+      "entity_name": "Simon Property Group",
+      "date": "2014-05-29",
+      "ratio": 1.063
+    }
+  ],
+  "missing_fields": [],
+  "empty_reason": null,
+  "attempts_used": 1,
+  "retrieved_at": "2026-11-27T16:22:08.493542+00:00",
+  "error": null
+}

@@ -1,0 +1,26 @@
+{
+  "status": "ok",
+  "records": [
+    {
+      "ticker": "IVZ",
+      "yahoo_symbol": "IVZ",
+      "cik": "0000914208",
+      "entity_name": "Invesco",
+      "date": "1998-04-27",
+      "ratio": 2.0
+    },
+    {
+      "ticker": "IVZ",
+      "yahoo_symbol": "IVZ",
+      "cik": "0000914208",
+      "entity_name": "Invesco",
+      "date": "2000-11-08",
+      "ratio": 2.5
+    }
+  ],
+  "missing_fields": [],
+  "empty_reason": null,
+  "attempts_used": 1,
+  "retrieved_at": "2026-11-27T16:11:19.211670+00:00",
+  "error": null
+}

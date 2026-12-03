@@ -1,0 +1,42 @@
+{
+  "status": "ok",
+  "records": [
+    {
+      "ticker": "T",
+      "yahoo_symbol": "T",
+      "cik": "0000732717",
+      "entity_name": "AT&T",
+      "date": "1987-05-26",
+      "ratio": 3.0
+    },
+    {
+      "ticker": "T",
+      "yahoo_symbol": "T",
+      "cik": "0000732717",
+      "entity_name": "AT&T",
+      "date": "1993-05-26",
+      "ratio": 2.0
+    },
+    {
+      "ticker": "T",
+      "yahoo_symbol": "T",
+      "cik": "0000732717",
+      "entity_name": "AT&T",
+      "date": "1998-03-20",
+      "ratio": 2.0
+    },
+    {
+      "ticker": "T",
+      "yahoo_symbol": "T",
+      "cik": "0000732717",
+      "entity_name": "AT&T",
+      "date": "2022-04-11",
+      "ratio": 1.324
+    }
+  ],
+  "missing_fields": [],
+  "empty_reason": null,
+  "attempts_used": 1,
+  "retrieved_at": "2026-11-27T16:22:55.776205+00:00",
+  "error": null
+}

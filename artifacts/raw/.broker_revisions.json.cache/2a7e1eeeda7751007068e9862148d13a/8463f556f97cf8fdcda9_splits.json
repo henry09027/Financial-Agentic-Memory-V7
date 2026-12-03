@@ -1,0 +1,50 @@
+{
+  "status": "ok",
+  "records": [
+    {
+      "ticker": "L",
+      "yahoo_symbol": "L",
+      "cik": "0000060086",
+      "entity_name": "Loews Corporation",
+      "date": "1984-04-17",
+      "ratio": 2.5
+    },
+    {
+      "ticker": "L",
+      "yahoo_symbol": "L",
+      "cik": "0000060086",
+      "entity_name": "Loews Corporation",
+      "date": "1985-03-04",
+      "ratio": 3.0
+    },
+    {
+      "ticker": "L",
+      "yahoo_symbol": "L",
+      "cik": "0000060086",
+      "entity_name": "Loews Corporation",
+      "date": "1995-12-04",
+      "ratio": 2.0
+    },
+    {
+      "ticker": "L",
+      "yahoo_symbol": "L",
+      "cik": "0000060086",
+      "entity_name": "Loews Corporation",
+      "date": "2001-03-21",
+      "ratio": 2.0
+    },
+    {
+      "ticker": "L",
+      "yahoo_symbol": "L",
+      "cik": "0000060086",
+      "entity_name": "Loews Corporation",
+      "date": "2006-05-09",
+      "ratio": 3.0
+    }
+  ],
+  "missing_fields": [],
+  "empty_reason": null,
+  "attempts_used": 1,
+  "retrieved_at": "2026-11-27T16:12:27.533006+00:00",
+  "error": null
+}

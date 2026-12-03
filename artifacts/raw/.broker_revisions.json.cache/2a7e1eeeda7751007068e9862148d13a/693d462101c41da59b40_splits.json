@@ -1,0 +1,9 @@
+{
+  "status": "empty",
+  "records": [],
+  "missing_fields": [],
+  "empty_reason": "No stock splits in price history",
+  "attempts_used": 1,
+  "retrieved_at": "2026-11-27T16:09:28.905349+00:00",
+  "error": null
+}

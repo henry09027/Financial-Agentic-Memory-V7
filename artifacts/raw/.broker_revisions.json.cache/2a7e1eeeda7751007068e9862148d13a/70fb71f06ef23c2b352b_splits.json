@@ -1,0 +1,90 @@
+{
+  "status": "ok",
+  "records": [
+    {
+      "ticker": "ROL",
+      "yahoo_symbol": "ROL",
+      "cik": "0000084839",
+      "entity_name": "Rollins, Inc.",
+      "date": "1981-03-11",
+      "ratio": 2.0
+    },
+    {
+      "ticker": "ROL",
+      "yahoo_symbol": "ROL",
+      "cik": "0000084839",
+      "entity_name": "Rollins, Inc.",
+      "date": "1984-07-02",
+      "ratio": 2.198
+    },
+    {
+      "ticker": "ROL",
+      "yahoo_symbol": "ROL",
+      "cik": "0000084839",
+      "entity_name": "Rollins, Inc.",
+      "date": "1992-12-11",
+      "ratio": 1.5
+    },
+    {
+      "ticker": "ROL",
+      "yahoo_symbol": "ROL",
+      "cik": "0000084839",
+      "entity_name": "Rollins, Inc.",
+      "date": "2003-03-11",
+      "ratio": 1.5
+    },
+    {
+      "ticker": "ROL",
+      "yahoo_symbol": "ROL",
+      "cik": "0000084839",
+      "entity_name": "Rollins, Inc.",
+      "date": "2005-03-11",
+      "ratio": 1.5
+    },
+    {
+      "ticker": "ROL",
+      "yahoo_symbol": "ROL",
+      "cik": "0000084839",
+      "entity_name": "Rollins, Inc.",
+      "date": "2007-12-11",
+      "ratio": 1.5
+    },
+    {
+      "ticker": "ROL",
+      "yahoo_symbol": "ROL",
+      "cik": "0000084839",
+      "entity_name": "Rollins, Inc.",
+      "date": "2010-12-13",
+      "ratio": 1.5
+    },
+    {
+      "ticker": "ROL",
+      "yahoo_symbol": "ROL",
+      "cik": "0000084839",
+      "entity_name": "Rollins, Inc.",
+      "date": "2015-03-11",
+      "ratio": 1.5
+    },
+    {
+      "ticker": "ROL",
+      "yahoo_symbol": "ROL",
+      "cik": "0000084839",
+      "entity_name": "Rollins, Inc.",
+      "date": "2018-12-11",
+      "ratio": 1.5
+    },
+    {
+      "ticker": "ROL",
+      "yahoo_symbol": "ROL",
+      "cik": "0000084839",
+      "entity_name": "Rollins, Inc.",
+      "date": "2020-12-11",
+      "ratio": 1.5
+    }
+  ],
+  "missing_fields": [],
+  "empty_reason": null,
+  "attempts_used": 1,
+  "retrieved_at": "2026-11-27T16:20:40.472989+00:00",
+  "error": null
+}

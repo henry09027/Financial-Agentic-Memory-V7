@@ -1,0 +1,18 @@
+{
+  "status": "ok",
+  "records": [
+    {
+      "ticker": "MCK",
+      "yahoo_symbol": "MCK",
+      "cik": "0000927653",
+      "entity_name": "McKesson",
+      "date": "1998-01-05",
+      "ratio": 2.0
+    }
+  ],
+  "missing_fields": [],
+  "empty_reason": null,
+  "attempts_used": 1,
+  "retrieved_at": "2026-11-27T16:13:48.800297+00:00",
+  "error": null
+}

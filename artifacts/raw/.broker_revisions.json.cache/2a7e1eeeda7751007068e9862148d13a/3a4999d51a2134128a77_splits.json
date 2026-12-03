@@ -1,0 +1,42 @@
+{
+  "status": "ok",
+  "records": [
+    {
+      "ticker": "GPC",
+      "yahoo_symbol": "GPC",
+      "cik": "0000040987",
+      "entity_name": "Genuine Parts Company",
+      "date": "1984-04-10",
+      "ratio": 1.5
+    },
+    {
+      "ticker": "GPC",
+      "yahoo_symbol": "GPC",
+      "cik": "0000040987",
+      "entity_name": "Genuine Parts Company",
+      "date": "1987-05-28",
+      "ratio": 1.5
+    },
+    {
+      "ticker": "GPC",
+      "yahoo_symbol": "GPC",
+      "cik": "0000040987",
+      "entity_name": "Genuine Parts Company",
+      "date": "1992-04-20",
+      "ratio": 1.5
+    },
+    {
+      "ticker": "GPC",
+      "yahoo_symbol": "GPC",
+      "cik": "0000040987",
+      "entity_name": "Genuine Parts Company",
+      "date": "1997-04-15",
+      "ratio": 1.5
+    }
+  ],
+  "missing_fields": [],
+  "empty_reason": null,
+  "attempts_used": 1,
+  "retrieved_at": "2026-11-27T16:08:44.729469+00:00",
+  "error": null
+}

@@ -1,0 +1,42 @@
+{
+  "status": "ok",
+  "records": [
+    {
+      "ticker": "OKE",
+      "yahoo_symbol": "OKE",
+      "cik": "0001039684",
+      "entity_name": "Oneok",
+      "date": "1990-03-01",
+      "ratio": 2.0
+    },
+    {
+      "ticker": "OKE",
+      "yahoo_symbol": "OKE",
+      "cik": "0001039684",
+      "entity_name": "Oneok",
+      "date": "2001-06-12",
+      "ratio": 2.0
+    },
+    {
+      "ticker": "OKE",
+      "yahoo_symbol": "OKE",
+      "cik": "0001039684",
+      "entity_name": "Oneok",
+      "date": "2012-06-04",
+      "ratio": 2.0
+    },
+    {
+      "ticker": "OKE",
+      "yahoo_symbol": "OKE",
+      "cik": "0001039684",
+      "entity_name": "Oneok",
+      "date": "2014-02-03",
+      "ratio": 1.1422
+    }
+  ],
+  "missing_fields": [],
+  "empty_reason": null,
+  "attempts_used": 1,
+  "retrieved_at": "2026-11-27T16:17:03.256606+00:00",
+  "error": null
+}

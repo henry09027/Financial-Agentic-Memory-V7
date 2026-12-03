@@ -1,0 +1,58 @@
+{
+  "status": "ok",
+  "records": [
+    {
+      "ticker": "TMO",
+      "yahoo_symbol": "TMO",
+      "cik": "0000097745",
+      "entity_name": "Thermo Fisher Scientific",
+      "date": "1984-01-04",
+      "ratio": 1.5
+    },
+    {
+      "ticker": "TMO",
+      "yahoo_symbol": "TMO",
+      "cik": "0000097745",
+      "entity_name": "Thermo Fisher Scientific",
+      "date": "1985-09-17",
+      "ratio": 1.5
+    },
+    {
+      "ticker": "TMO",
+      "yahoo_symbol": "TMO",
+      "cik": "0000097745",
+      "entity_name": "Thermo Fisher Scientific",
+      "date": "1986-11-03",
+      "ratio": 1.5
+    },
+    {
+      "ticker": "TMO",
+      "yahoo_symbol": "TMO",
+      "cik": "0000097745",
+      "entity_name": "Thermo Fisher Scientific",
+      "date": "1993-10-29",
+      "ratio": 1.5
+    },
+    {
+      "ticker": "TMO",
+      "yahoo_symbol": "TMO",
+      "cik": "0000097745",
+      "entity_name": "Thermo Fisher Scientific",
+      "date": "1995-05-25",
+      "ratio": 1.5
+    },
+    {
+      "ticker": "TMO",
+      "yahoo_symbol": "TMO",
+      "cik": "0000097745",
+      "entity_name": "Thermo Fisher Scientific",
+      "date": "1996-06-06",
+      "ratio": 1.5
+    }
+  ],
+  "missing_fields": [],
+  "empty_reason": null,
+  "attempts_used": 1,
+  "retrieved_at": "2026-11-27T16:23:52.001499+00:00",
+  "error": null
+}

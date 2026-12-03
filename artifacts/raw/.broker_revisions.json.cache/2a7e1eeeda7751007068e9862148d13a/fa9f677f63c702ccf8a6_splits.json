@@ -1,0 +1,58 @@
+{
+  "status": "ok",
+  "records": [
+    {
+      "ticker": "NUE",
+      "yahoo_symbol": "NUE",
+      "cik": "0000073309",
+      "entity_name": "Nucor",
+      "date": "1983-09-21",
+      "ratio": 2.0
+    },
+    {
+      "ticker": "NUE",
+      "yahoo_symbol": "NUE",
+      "cik": "0000073309",
+      "entity_name": "Nucor",
+      "date": "1986-06-18",
+      "ratio": 1.5
+    },
+    {
+      "ticker": "NUE",
+      "yahoo_symbol": "NUE",
+      "cik": "0000073309",
+      "entity_name": "Nucor",
+      "date": "1992-06-22",
+      "ratio": 2.0
+    },
+    {
+      "ticker": "NUE",
+      "yahoo_symbol": "NUE",
+      "cik": "0000073309",
+      "entity_name": "Nucor",
+      "date": "1993-09-20",
+      "ratio": 2.0
+    },
+    {
+      "ticker": "NUE",
+      "yahoo_symbol": "NUE",
+      "cik": "0000073309",
+      "entity_name": "Nucor",
+      "date": "2004-10-18",
+      "ratio": 2.0
+    },
+    {
+      "ticker": "NUE",
+      "yahoo_symbol": "NUE",
+      "cik": "0000073309",
+      "entity_name": "Nucor",
+      "date": "2006-06-01",
+      "ratio": 2.0
+    }
+  ],
+  "missing_fields": [],
+  "empty_reason": null,
+  "attempts_used": 1,
+  "retrieved_at": "2026-11-27T16:16:30.776214+00:00",
+  "error": null
+}

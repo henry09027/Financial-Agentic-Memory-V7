@@ -1,0 +1,58 @@
+{
+  "status": "ok",
+  "records": [
+    {
+      "ticker": "NVDA",
+      "yahoo_symbol": "NVDA",
+      "cik": "0001045810",
+      "entity_name": "Nvidia",
+      "date": "2000-06-27",
+      "ratio": 2.0
+    },
+    {
+      "ticker": "NVDA",
+      "yahoo_symbol": "NVDA",
+      "cik": "0001045810",
+      "entity_name": "Nvidia",
+      "date": "2001-09-10",
+      "ratio": 2.0
+    },
+    {
+      "ticker": "NVDA",
+      "yahoo_symbol": "NVDA",
+      "cik": "0001045810",
+      "entity_name": "Nvidia",
+      "date": "2006-04-07",
+      "ratio": 2.0
+    },
+    {
+      "ticker": "NVDA",
+      "yahoo_symbol": "NVDA",
+      "cik": "0001045810",
+      "entity_name": "Nvidia",
+      "date": "2007-09-11",
+      "ratio": 1.5
+    },
+    {
+      "ticker": "NVDA",
+      "yahoo_symbol": "NVDA",
+      "cik": "0001045810",
+      "entity_name": "Nvidia",
+      "date": "2021-07-20",
+      "ratio": 4.0
+    },
+    {
+      "ticker": "NVDA",
+      "yahoo_symbol": "NVDA",
+      "cik": "0001045810",
+      "entity_name": "Nvidia",
+      "date": "2024-06-10",
+      "ratio": 10.0
+    }
+  ],
+  "missing_fields": [],
+  "empty_reason": null,
+  "attempts_used": 1,
+  "retrieved_at": "2026-11-27T16:16:32.661147+00:00",
+  "error": null
+}
