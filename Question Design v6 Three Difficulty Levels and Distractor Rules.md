@@ -1,6 +1,6 @@
 # Question Design v6: Three Difficulty Levels and Distractor Rules
 
-Dec 2, 2026 · @Henry
+Dec 2, 2026 · @Henry · revised Dec 3, 2026 (distractor ladder and fill contexts)
 
 ## Overview
 
@@ -22,17 +22,40 @@ Every distractor must pass all of these checks. The level sections below list wh
 - Leaves the gold unchanged when added to the context.
 - At least one distractor per question changes `private_answer` when swapped in for its paired gold. Otherwise the question is rejected.
 - Where available, distractors fall both before and after the gold dates.
-- Selection is deterministic: rank by answer-flipping first, then days from gold, then SHA-256 hash.
+- Selection is deterministic: the nearest answer-flipping distractor first, then every other distractor by days from the nearest gold date, ties broken by `evidence_id` (a SHA-256 content hash).
 
 ## Generation parameters
 
-A context is the gold records plus every pool distractor dated within *r* days of any gold date, for each radius *r*. Contexts nest by radius; a context over the size cap is rejected, never trimmed.
+### Contexts: one distractor ladder per question
+
+Each base question ranks its checked distractors once, keeping only those within the widest radius of a gold date:
+
+1. The nearest answer-flipping distractor is rank 1.
+2. Every other distractor follows, ordered by days from the nearest gold date, with ties broken by `evidence_id`.
+
+A context of size *k* is the gold plus the first *k* − gold_count ranks. Every context is therefore a prefix of the same ladder: contexts nest, and each one contains an answer-flipping distractor.
+
+- **Anchor contexts** are the sizes the radii produce: gold plus every distractor within *r* days. An anchor larger than the size cap is rejected. Anchors are always emitted, as in the original design.
+- **Fill contexts** are any other size on the ladder. A fill is a rule-ordered trim that drops the farthest distractors first, which is how the small strata are reached: even a radius-0 context includes every record filed on a gold day. Fills are flagged `diagnostics.variant = "fill"`, and `adjacency_radius_days` is the largest day gap actually inside the context.
+
+A fill is emitted only while its difficulty × size stratum is below the stop target. The diversity rules below prevent fills from turning a few easy questions into many near-copies:
+
+| Rule | Flag | Default |
+| --- | --- | --- |
+| Strata with the largest shortfall are filled first (ties by SHA-256 of `base_id` and size) | — | — |
+| At most this many fills per base question | `--max-fills-per-family` | 2 (0 = anchors only) |
+| A fill sits at least this many sizes from every other variant of its question | `--fill-spacing` | 3 |
+| A fill is refused once its stratum holds this many examples sharing one of its facets (EDGAR: company, metric; broker: firm, ticker) | `--max-per-facet` | 4 (0 = no cap) |
+| Balanced subsets (`filtered<N>`) rank anchors before fills, then by SHA-256 of `base_id` | — | — |
+
+Verification rebuilds the ladder from the parameters, so every fill's content is reproducible. Which fills a run emits depends on the live stratum counts, and so on generation order.
 
 | Parameter | Broker | EDGAR |
 | --- | --- | --- |
-| Radii *r* (days) | 0, 7, 14, 30, 60, 90, 180, 300, 365, 600, 730, 900 | 0, 7, 14, 30, 60, 90, 180, 300, 365, 600, 730, 900 |
+| Anchor radii *r* (days) | 0, 14, 180, 380, 750 | 0, 14, 180, 380, 750 |
 | Date used for the radius | report `date` | `filed` |
-| Max context size | 60 | 60 |
+| Max context size | 60 (anchors above it rejected; fills trim to ≤ 60) | 60 (anchors above it rejected; fills trim to ≤ 60) |
+| Fills per base question / spacing / facet cap | 2 / 3 / 4 | 2 / 3 / 4 |
 | Stop a level when every size 5–50 has | 30 examples | 30 examples |
 | Stall stop | 20,000 candidates with no progress | 20,000 candidates with no progress |
 | Candidate cap per level | 400,000 | 200,000 |
@@ -42,6 +65,8 @@ A context is the gold records plus every pool distractor dated within *r* days o
 | Window lengths | `QUESTION_WINDOW_DAYS = (30, 90, 180, 365)` (L3) | — |
 | Fiscal year | — | `ANNUAL_DAYS = (350, 378)`: period length in days |
 | Max fiscal-year gap | — | `MAX_FY_GAP = 3` (L3) |
+
+380 and 750 sit just past the one- and two-year filing cycle: a prior-year 10-K is typically filed about 365 days before the gold, so a 360-day radius would exclude it.
 
 The distractor mix under each level comes from the synthetic self-test data. Replace it with real figures from `python distractor_mix.py <file>.parquet`.
 
