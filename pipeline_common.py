@@ -767,6 +767,15 @@ def add_generator_arguments(parser: argparse.ArgumentParser, *, input_default: P
     parser.add_argument("--stall-attempts", type=int, default=20000,
                         help="Also stop a difficulty after this many consecutive candidates add nothing toward the "
                              "target in sizes still below it (default: 20000; 0 = never)")
+    group = parser.add_argument_group("hardness")
+    group.add_argument("--hardness", choices=HARDNESS_LEVELS, default="hard",
+                       help="hard (default): cutoffs and window ends fall between report/filing days, post-cutoff versions "
+                            "are shown and required, every context holds an answer-flipping hard trap (another version, "
+                            "period or date of the gold's own series) and hard distractors fill small contexts first. "
+                            "standard: the earlier generator (comparable with older benchmarks).")
+    group.add_argument("--max-margin", type=float, default=0.0,
+                       help="Keep only L2/L3 questions whose two compared scores differ by at most this fraction of the "
+                            "larger one, e.g. 0.1 (default: 0 = off)")
     group = parser.add_argument_group("fill contexts (rule-ordered trims for strata below --target-per-size)")
     group.add_argument("--max-fills-per-family", type=int, default=DEFAULT_MAX_FILLS_PER_FAMILY,
                        help="Fill contexts a base question may add beyond its anchor radii "
@@ -861,6 +870,10 @@ def validate_generator_args(parser: argparse.ArgumentParser, args: argparse.Name
         parser.error("--target-per-size must be nonnegative (0 = never stop early)")
     if getattr(args, "stall_attempts", 0) < 0:
         parser.error("--stall-attempts must be nonnegative (0 = never)")
+    if getattr(args, "max_margin", 0) < 0:
+        parser.error("--max-margin must be nonnegative (0 = off)")
+    if hardness(args) == "hard":
+        args.include_post_cutoff = True  # hard mode shows (and requires) post-cutoff versions
     for name in ("max_fills_per_family", "fill_spacing", "max_per_facet"):
         if getattr(args, name, 0) < 0:
             parser.error(f"--{name.replace('_', '-')} must be nonnegative")
@@ -870,6 +883,28 @@ def validate_generator_args(parser: argparse.ArgumentParser, args: argparse.Name
 # Context ladder: anchor radii plus rule-ordered fill contexts
 # ---------------------------------------------------------------------------
 ACCEPTED_REASONS = frozenset({"accepted", "accepted_fill"})
+HARDNESS_LEVELS = ("hard", "standard")
+HARDNESS_POLICY = ("hard: (1) as-of cutoffs and window ends fall strictly between report/filing days, so the stated date "
+                   "never names a record; (2) where the question has a cutoff, the first later version of a gold figure "
+                   "with a different value is in the context and required, so 'newest record of the series' is wrong; "
+                   "(3) every context contains an answer-flipping hard trap (another version, period or date of a gold "
+                   "series, never just another company or metric); (4) within each radius ring hard distractors rank "
+                   "first, so small contexts are dense with them. --max-margin optionally keeps only close comparisons.")
+
+
+def hardness(args: argparse.Namespace) -> str:
+    """Namespaces without the flag (old self-tests, old configs) mean the earlier generator."""
+    return getattr(args, "hardness", "standard")
+
+
+def margin_ok(scores: list, args: argparse.Namespace) -> bool:
+    """True when --max-margin is off or the two compared scores differ by at most that fraction of the larger one."""
+    limit = getattr(args, "max_margin", 0.0)
+    if not limit:
+        return True
+    first, second = (abs(Fraction(score)) for score in scores)
+    top = max(first, second)
+    return top == 0 or abs(Fraction(scores[0]) - Fraction(scores[1])) <= Fraction(str(limit)) * top
 LADDER_POLICY = ("Every checked distractor within the largest radius of a gold date is ranked by (smallest day gap to "
                  "a gold date, evidence_id), with the nearest answer-flipping distractor moved to rank 1. Context size k "
                  "is the gold plus the first k - gold_count ranks, so contexts nest and every context keeps a flipping "
@@ -895,7 +930,7 @@ def facet_cap(cap: int, target: int, facet: str, universe: dict | None) -> int:
 
 
 def fill_config(args: argparse.Namespace) -> dict:
-    return {"max_fills_per_family": getattr(args, "max_fills_per_family", 0),
+    return {"hardness": hardness(args), "max_margin": getattr(args, "max_margin", 0.0), "hardness_policy": HARDNESS_POLICY,"max_fills_per_family": getattr(args, "max_fills_per_family", 0),
             "fill_spacing": getattr(args, "fill_spacing", 0), "max_per_facet": getattr(args, "max_per_facet", 0),
             "ladder_policy": LADDER_POLICY, "fill_policy": FILL_POLICY}
 
@@ -929,6 +964,7 @@ class Ladder:
     neighborhoods: list    # per-radius outcomes for the audit log
     gold_count: int
     max_size: int          # largest fill size: min(gold + ranked, max_context_size)
+    min_size: int = 0      # smallest fill size: gold + the promoted distractors
 
     def chosen(self, size: int) -> list[dict]:
         return [entry for entry, _ in self.ranked[:size - self.gold_count]]
@@ -943,25 +979,53 @@ class Ladder:
         return "anchor" if size in self.anchors else "fill"
 
     def fill_sizes(self) -> list[int]:
-        return [size for size in range(self.gold_count + 1, self.max_size + 1) if size not in self.anchors]
+        low = max(self.gold_count + 1, self.min_size)
+        return [size for size in range(low, self.max_size + 1) if size not in self.anchors]
 
 
 def build_ladder(pool: list[dict], gold_days: list[int], day_of: Callable[[dict], int], radii: list[int],
-                 gold_count: int, max_context_size: int) -> Ladder:
-    """pool: checked-pool entries ({"record", "type", "slot", "flips"}); day_of(record) -> ordinal day."""
-    widest = max(radii)
+                 gold_count: int, max_context_size: int, hard_types: frozenset | None = None,
+                 required_types: frozenset | None = None) -> Ladder:
+    """pool: checked-pool entries ({"record", "type", "slot", "flips"}); day_of(record) -> ordinal day.
+
+    Standard (hard_types None): rank by (gap, evidence_id); the nearest flipping distractor is rank 1.
+    Hard: rank by (radius ring, hard type first, gap, evidence_id); the nearest flipping distractor of a hard type is
+    rank 1 and the nearest distractor of each required type follows it. Ranking ring by ring keeps every anchor (all
+    distractors within r days) a prefix, so contexts still nest. A question without a hard flip or a required type
+    gets no context (reason no_hard_trap / no_required_trap)."""
+    radii = sorted(radii)
+    widest = radii[-1]
     gapped = []
     for entry in pool:
         gap = min(abs(day_of(entry["record"]) - day) for day in gold_days)
         if gap <= widest:
             gapped.append((entry, gap))
-    gapped.sort(key=lambda item: (item[1], item[0]["record"]["evidence_id"]))
-    first_flip = next((index for index, (entry, _) in enumerate(gapped) if entry["flips"]), None)
-    if first_flip is not None:
-        gapped.insert(0, gapped.pop(first_flip))
+    if hard_types is None:
+        gapped.sort(key=lambda item: (item[1], item[0]["record"]["evidence_id"]))
+        flip = next((index for index, (entry, _) in enumerate(gapped) if entry["flips"]), None)
+        promoted = [] if flip is None else [gapped[flip]]
+        missing = "no_flipping_distractor"
+    else:
+        def ring(gap):
+            return next(index for index, radius in enumerate(radii) if gap <= radius)
+        gapped.sort(key=lambda item: (ring(item[1]), item[0]["type"] not in hard_types, item[1],
+                                      item[0]["record"]["evidence_id"]))
+        by_gap = sorted(gapped, key=lambda item: (item[1], item[0]["record"]["evidence_id"]))
+        flip = next((item for item in by_gap if item[0]["flips"] and item[0]["type"] in hard_types), None)
+        promoted, missing = ([], "no_hard_trap") if flip is None else ([flip], None)
+        for kind in sorted(required_types or ()):
+            if promoted and not any(item[0]["type"] == kind for item in promoted):
+                found = next((item for item in by_gap if item[0]["type"] == kind), None)
+                if found is None:
+                    promoted, missing = [], "no_required_trap"
+                else:
+                    promoted.append(found)
+    if promoted:
+        ids = {item[0]["record"]["evidence_id"] for item in promoted}
+        gapped = promoted + [item for item in gapped if item[0]["record"]["evidence_id"] not in ids]
     anchors, neighborhoods, seen = {}, [], set()
-    flip_gap = gapped[0][1] if first_flip is not None else None
-    for radius in sorted(radii):
+    reach = max((gap for _, gap in promoted), default=None)
+    for radius in radii:
         count = sum(1 for _, gap in gapped if gap <= radius)
         size = count + gold_count
         outcome = {"radius_days": radius, "context_size": size}
@@ -974,13 +1038,16 @@ def build_ladder(pool: list[dict], gold_days: list[int], day_of: Callable[[dict]
             outcome["reason"] = "context_too_large"
         elif not count:
             outcome["reason"] = "no_distractor"
-        elif flip_gap is None or flip_gap > radius:
-            outcome["reason"] = "no_flipping_distractor"
+        elif reach is None:
+            outcome["reason"] = missing or "no_flipping_distractor"
+        elif reach > radius:
+            outcome["reason"] = "no_flipping_distractor" if hard_types is None else "trap_outside_radius"
         else:
             outcome["reason"] = "pending"
             anchors[size] = radius
-    max_size = min(len(gapped) + gold_count, max_context_size) if first_flip is not None else gold_count
-    return Ladder(gapped, anchors, neighborhoods, gold_count, max_size)
+    smallest = gold_count + len(promoted)
+    max_size = min(len(gapped) + gold_count, max_context_size) if promoted else gold_count
+    return Ladder(gapped, anchors, neighborhoods, gold_count, max_size, smallest)
 
 
 def plan_fills(*, level: int, base_id: str, ladder: Ladder, taken: list[int], facets: list[str], sink: "ExampleSink",

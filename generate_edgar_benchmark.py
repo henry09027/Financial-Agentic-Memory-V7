@@ -45,6 +45,14 @@ distractor moved to rank 1; context size k = gold + the first k - gold_count ran
           --fill-spacing sizes from its other variants, and refused once --max-per-facet examples of its stratum share
           one of its facets (company / metric; L3: company / metric pair). Flagged diagnostics.variant = "fill".
 
+Hardness (--hardness, default hard; standard = the earlier generator):
+  L2/L3 cutoffs fall strictly between two filings of a gold series whose values differ, on no filing day of the
+  question's series; that later version is in every context (post_cutoff, required), so "newest record of the series"
+  is wrong. Every context holds an answer-flipping hard trap (version, post_cutoff or period; another company or
+  metric never counts), and within each radius ring hard distractors rank first. --max-margin F keeps only L2/L3
+  questions whose compared values (L2) or growth rates (L3) differ by at most F of the larger.
+  diagnostics.traps lists the flipping hard-trap types of each context.
+
 Proposals use no random numbers: proposal n of a level picks its series, filing, companies, fiscal years and
 cutoff from SHA-256 of (level, n) among units that have the needed data; --max-candidates-per-level proposals
 are tried per level.
@@ -66,7 +74,7 @@ from pipeline_common import (BENCHMARK_CODEC, DEFAULT_PATHS, EDGAR_EVIDENCE_SCHE
                              LEVELS, AuditLog, CandidateRejected, DeterministicStream, ExampleSink, FamilyChecker, Ladder,
                              ParquetSpoolWriter, PipelineError, add_generator_arguments, audit_path_for, base_identifier,
                              benchmark_metadata, check_output, check_parquet_support, compose_question, decimal_text,
-                             build_ladder, check_fill_rules, exclusive_lock, filter_all, plan_fills, StratumTarget, filtered_paths, generator_config, get_logger, make_example,
+                             build_ladder, check_fill_rules, exclusive_lock, hardness, margin_ok, filter_all, plan_fills, StratumTarget, filtered_paths, generator_config, get_logger, make_example,
                              metadata_path_for, open_raw_input, publish_benchmark, quiet, reference, require, retriever_payload, run_main,
                              self_test_filter, setup_logging, short_id, stable_hash, stable_order, stable_pick,
                              validate_generator_args, verify_common_example)
@@ -91,6 +99,9 @@ METRIC_PAIRS = (
     ("operating_cash_flow", "capital_expenditure"),              # reinvestment
     ("gross_profit", "selling_general_and_administrative_expense"),
 )
+# Hard traps: another version, a later (post-cutoff) version or another period of a gold figure. series (another
+# metric) and entity (another company) distractors are ruled out by reading one field, so they never count as traps.
+HARD_TYPES = frozenset({"version", "post_cutoff", "period"})
 FACET_UNIVERSE = {"pair": len(METRIC_PAIRS)}  # facet types with a small fixed vocabulary (see facet_cap)
 TEMPLATES = {"L1_filing_lookup": 1, "L2_latest_two_companies": 2, "L3_two_metric_growth": 3}
 TEMPLATE_BY_LEVEL = {level: name for name, level in TEMPLATES.items()}
@@ -281,6 +292,13 @@ def resolve_slots(records: list[dict], level: int, params: dict) -> list[dict]:
     return slots
 
 
+def scores(level: int, slots: list[dict]) -> list[Fraction]:
+    """The two compared scores of an L2/L3 question: values (L2) or growth end / start - 1 (L3)."""
+    if level == 2:
+        return [number(slot) for slot in slots]
+    return [number(slots[index + 1]) / number(slots[index]) - 1 for index in (0, 2)]
+
+
 def decision(level: int, slots: list[dict]):
     """The answer-determining outcome of a slot assignment (used for the answer-flip rule)."""
     if level == 1:
@@ -410,10 +428,25 @@ class Generator:
 
     # -- proposals ----------------------------------------------------------
     def cutoff_for(self, keys: list[tuple], key: list) -> str:
-        """A filing day on or after the first filing of every series, from the union of their filing days."""
+        """Standard: a filing day on or after the first filing of every series, from the union of their filing days.
+        Hard: a day strictly between two consecutive filings of one series whose values differ, and on no filing day
+        of any of the series, so the stated date names no record and that series has a different later version."""
         floor = max(self.data.histories[item][0]["filed"] for item in keys)
-        days = sorted({row["filed"] for item in keys for row in self.data.histories[item] if row["filed"] >= floor})
-        return stable_pick(days, *key, "cutoff")
+        days = {row["filed"] for item in keys for row in self.data.histories[item]}
+        if hardness(self.args) != "hard":
+            return stable_pick(sorted(day for day in days if day >= floor), *key, "cutoff")
+        intervals = sorted({(earlier["filed"], later["filed"]) for item in keys
+                            for earlier, later in zip(self.data.histories[item], self.data.histories[item][1:])
+                            if earlier["filed"] >= floor and number(earlier) != number(later)
+                            and ordinal(later["filed"]) - ordinal(earlier["filed"]) > 1})
+        if not intervals:
+            raise CandidateRejected("no_revision_after_cutoff")
+        earlier, later = stable_pick(intervals, *key, "cutoff_interval")
+        choices = [day for day in (date.fromordinal(number_).isoformat()
+                                   for number_ in range(ordinal(earlier) + 1, ordinal(later))) if day not in days]
+        if not choices:
+            raise CandidateRejected("no_cutoff_between_filings")
+        return stable_pick(choices, *key, "cutoff")
 
     def proposal(self, level: int, attempt: int) -> dict:
         data, key = self.data, [DOMAIN, TEMPLATE_BY_LEVEL[level], attempt]
@@ -466,6 +499,8 @@ class Generator:
             if any(row["item"] == gold["item"] and row["concept"] != gold["concept"]
                    for row in self.data.by_filing_period[(gold["cik"], gold["accn"], gold["start"], gold["end"])]):
                 raise CandidateRejected("ambiguous_metric_concept")
+        if level > 1 and not margin_ok(scores(level, slots), self.args):
+            raise CandidateRejected("margin_too_wide")
         specification = contract(level, params)
         require(evaluate_contract(history, specification) == {slot["evidence_id"] for slot in slots},
                 "Independent source gold mismatch")
@@ -611,8 +646,11 @@ class Generator:
         return [f"cik:{params['cik']}", f"pair:{'+'.join(params['items'])}"]
 
     def ladder(self, level: int, params: dict, slots: list[dict]) -> Ladder:
+        hard = hardness(self.args) == "hard"
         return build_ladder(self.checked_pool(level, params, slots), [ordinal(slot["filed"]) for slot in slots],
-                            lambda record: ordinal(record["filed"]), self.args.radii, len(slots), self.args.max_context_size)
+                            lambda record: ordinal(record["filed"]), self.args.radii, len(slots), self.args.max_context_size,
+                            hard_types=HARD_TYPES if hard else None,
+                            required_types=frozenset({"post_cutoff"}) if hard and level > 1 else None)
 
     def variant(self, level: int, params: dict, slots: list[dict], base: str, specification: dict, answer: dict,
                 history: list[dict], ladder: Ladder, size: int, frozen: list) -> tuple[dict | None, str]:
@@ -629,7 +667,8 @@ class Generator:
         radius, kind = ladder.radius(size), ladder.variant(size)
         item = params["item"] if level < 3 else "+".join(params["items"])
         diagnostics = {
-            "item": item, "variant": kind, "facets": self.facets(level, params),
+            "item": item, "variant": kind, "facets": self.facets(level, params), "hardness": hardness(self.args),
+            "traps": sorted({entry["type"] for entry in chosen if entry["flips"] and entry["type"] in HARD_TYPES}),
             "distractor_types": {entry["record"]["evidence_id"]: entry["type"] for entry in chosen},
             "paired_gold": {entry["record"]["evidence_id"]: gold_ids[entry["slot"]] for entry in chosen},
             "flipping_ids": sorted(entry["record"]["evidence_id"] for entry in chosen if entry["flips"]),
@@ -720,7 +759,7 @@ class Generator:
                                       specification)
         level_, params_, slots, specification, answer, history, ladder, frozen = cache[1]
         size = example["context_size"]
-        require(ladder.gold_count < size <= ladder.max_size or size in ladder.anchors, "Context size not on the ladder")
+        require(ladder.min_size <= size <= ladder.max_size or size in ladder.anchors, "Context size not on the ladder")
         rebuilt, _ = self.variant(level_, params_, slots, example["base_id"], specification, answer, history, ladder,
                                   size, frozen)
         require(rebuilt is not None and rebuilt == example, "Example differs from its rule-defined rebuild")
@@ -742,8 +781,12 @@ POLICIES = {
                 "series and one of its filings; L2 an (item, fiscal year) with >= 2 companies, two companies and a cutoff "
                 "filing day; L3 a company reporting both metrics of a METRIC_PAIRS pair in >= 2 fiscal years, the two "
                 f"years (<= {MAX_FY_GAP} apart) and a cutoff filing day. No random numbers.",
-    "cutoff": "L2/L3: a filing day of the gold series on or after each series' first filing. L1 states no as-of date; "
-              "its cutoff field is the snapshot's last filing date.",
+    "cutoff": "Standard: L2/L3 cutoff is a filing day of the gold series on or after each series' first filing. Hard: "
+              "a day strictly between two consecutive filings (different values) of one gold series and on no filing "
+              "day of the question's series. L1 states no as-of date; its cutoff field is the snapshot's last filing date.",
+    "hardness": "Hard: the first later version of a gold figure is in every L2/L3 context; every context holds an "
+                "answer-flipping version, post_cutoff or period distractor; hard distractors rank first within each "
+                "radius ring. --max-margin optionally keeps only close comparisons.",
     "distractors": "Each distractor pairs with one gold record and differs from it in one of company, metric family, "
                    "period or filing only; its value differs from its paired gold; other concepts of the gold metric family "
                    "are never distractors (L1 questions where one is reported in the same filing and period are rejected; "
@@ -809,6 +852,29 @@ def synthetic_records() -> list[dict]:
     return records
 
 
+def newest_in_context_shortcut(example: dict) -> bool:
+    """True when 'the newest record of each gold series in the context' already is the gold (the cutoff is unused)."""
+    rows = example["evidence_list"]
+    for gold in (row for row in rows if row["evidence_id"] in example["golden_evidence_ids"]):
+        same = [row for row in rows if series(row) == series(gold)]
+        if max(same, key=lambda row: row["filed"])["evidence_id"] != gold["evidence_id"]:
+            return False
+    return True
+
+
+def check_hard_rules(examples: list[dict], dataset: Dataset) -> None:
+    filing_days = {row["filed"] for history in dataset.histories.values() for row in history}
+    for example in examples:
+        diagnostics = example["diagnostics"]
+        require(diagnostics["hardness"] == "hard" and diagnostics["traps"], "Hard context without a flipping hard trap")
+        if example["difficulty"] > 1:
+            require(not newest_in_context_shortcut(example), "Hard L2/L3 context solvable without the cutoff")
+            require(diagnostics["post_cutoff_ids"], "Hard L2/L3 context without a post-cutoff version")
+            series_days = {row["filed"] for row in example["evidence_list"]
+                           if row["cik"] in example["entity_ciks"]} & filing_days
+            require(example["cutoff"] not in series_days, "Hard cutoff falls on a filing day")
+
+
 def self_test() -> None:
     dataset = Dataset(synthetic_records(), 12)
     require(dataset.audit["outside_scope"] == 1 and dataset.revised and dataset.l2_units and dataset.l3_units,
@@ -819,8 +885,8 @@ def self_test() -> None:
                      entity_distractors=DEFAULT_ENTITY_DISTRACTORS, series_distractors=DEFAULT_SERIES_DISTRACTORS,
                      target_per_size=3, stall_attempts=0, filter_per_size=[3], filter_min_size=5, filter_max_size=50,
                      filter_size_step=1, max_fills_per_family=2, fill_spacing=3, max_per_facet=2)
-    for include_post in (False, True):
-        args = argparse.Namespace(**base_args, include_post_cutoff=include_post)
+    for mode, include_post in (("standard", False), ("standard", True), ("hard", True)):
+        args = argparse.Namespace(**base_args, include_post_cutoff=include_post, hardness=mode, max_margin=0.0)
         generator = Generator(dataset, args)
         runs = []
         for _ in range(2):
@@ -842,6 +908,8 @@ def self_test() -> None:
         check_fill_rules(examples, args, FACET_UNIVERSE)
         require({"version", "period", "series", "entity"} <= set(type_mix), f"Distractor types not exercised: {dict(type_mix)}")
         require(include_post == bool(type_mix["post_cutoff"]), "Post-cutoff flag not respected")
+        if mode == "hard":
+            check_hard_rules(examples, dataset)
         for example in examples:
             # concept is hidden from retrieval methods, so item must identify the series inside every context.
             concepts = defaultdict(set)

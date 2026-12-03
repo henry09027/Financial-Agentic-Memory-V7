@@ -42,6 +42,14 @@ distractor moved to rank 1; context size k = gold + the first k - gold_count ran
           --fill-spacing sizes from its other variants, and refused once --max-per-facet examples of its stratum share
           one of its facets (firm / ticker). Flagged diagnostics.variant = "fill".
 
+Hardness (--hardness, default hard; standard = the earlier generator):
+  L2 cutoffs fall on no report day of the firm (any ticker), and the firm's first report after the cutoff
+  (post_cutoff) is required in every context; L3 windows end 1-30 days after the anchor report and neither edge falls
+  on a report day of the ticker, and a report just outside the window (date_boundary) is required. Every context holds
+  an answer-flipping hard trap (date, date_inside, date_boundary or post_cutoff; another firm or ticker never counts),
+  and within each radius ring hard distractors rank first. --max-margin F keeps only L2/L3 questions whose compared
+  % changes differ by at most F of the larger. diagnostics.traps lists the flipping hard-trap types of each context.
+
 Proposals use no random numbers: proposal n of a level derives its anchor, cutoff, firms, tickers and window
 from SHA-256 of (level, n); --max-candidates-per-level proposals are tried per level.
 """
@@ -65,7 +73,7 @@ from pipeline_common import (BENCHMARK_CODEC, BROKER_EVIDENCE_SCHEMA as SCHEMA, 
                              LEVELS, AuditLog, CandidateRejected, DeterministicStream, ExampleSink, FamilyChecker, Ladder,
                              ParquetSpoolWriter, PipelineError, add_generator_arguments, audit_path_for, base_identifier,
                              benchmark_metadata, check_output, check_parquet_support, compose_question, decimal_text,
-                             build_ladder, check_fill_rules, exclusive_lock, filter_all, plan_fills, StratumTarget, filtered_paths, generator_config, get_logger, make_example,
+                             build_ladder, check_fill_rules, exclusive_lock, hardness, margin_ok, filter_all, plan_fills, StratumTarget, filtered_paths, generator_config, get_logger, make_example,
                              metadata_path_for, open_raw_input, publish_benchmark, quiet, reference, require, run_main,
                              self_test_filter, setup_logging, short_id, stable_hash, stable_index, stable_order,
                              stable_pick, stable_sample, validate_generator_args, verify_common_example)
@@ -91,6 +99,11 @@ PREAMBLE = ("Rules: Each record is one analyst price-target report with a date, 
             "date means reports dated on or before that date. A firm's \"latest\" report is its report with the most "
             "recent date. Return only the IDs of the records needed to answer; do not compute the answer.")
 TYPE_PRIORITY = ("date", "date_inside", "date_boundary", "post_cutoff", "series", "entity")
+# Hard traps: another report of the gold firm on the gold ticker (another date, inside or just outside the window, or
+# after the cutoff). series (another firm) and entity (another ticker) are ruled out by reading one field.
+HARD_TYPES = frozenset({"date", "date_inside", "date_boundary", "post_cutoff"})
+REQUIRED_TRAPS = {2: frozenset({"post_cutoff"}), 3: frozenset({"date_boundary"})}
+MAX_WINDOW_END_SHIFT = 30  # hard L3: window end = anchor report day + 1..30 days, on no report day of the ticker
 
 
 # ---------------------------------------------------------------------------
@@ -223,6 +236,13 @@ def resolve_slots(records: list[dict], level: int, params: dict) -> list[dict]:
     if decision(3, slots) == "tie":
         raise CandidateRejected("tied_comparison")
     return slots
+
+
+def scores(level: int, slots: list[dict]) -> list[Fraction]:
+    """The two compared scores of an L2/L3 question: % revisions (L2) or % changes in current target (L3)."""
+    if level == 2:
+        return [revision(slot) for slot in slots]
+    return [percent_change(slots[index]["currentPriceTarget"], slots[index + 1]["currentPriceTarget"]) for index in (0, 2)]
 
 
 def decision(level: int, slots: list[dict]) -> Any:
@@ -453,10 +473,18 @@ class Benchmark:
             others = [ticker for ticker in covered if self.ciks[ticker] != self.ciks[first]]
             if not others:
                 raise CandidateRejected("no_second_company")
-            return {"firm": firm, "tickers": [first, stable_pick(others, *key, "ticker_b")], "cutoff": cutoff}
+            tickers = [first, stable_pick(others, *key, "ticker_b")]
+            if hardness(self.args) == "hard" and any(row["date"] == cutoff for ticker in self.tickers_by_firm[firm]
+                                                     for row in self.by_pair[(firm, ticker)]):
+                raise CandidateRejected("cutoff_on_report_day")
+            return {"firm": firm, "tickers": tickers, "cutoff": cutoff}
         anchor = stable_pick(self.evidence, *key, "anchor")
         ticker, end = anchor["ticker"], anchor["date"]
+        if hardness(self.args) == "hard":  # the stated window end names no report
+            end = (date.fromisoformat(end) + timedelta(days=1 + stable_index(MAX_WINDOW_END_SHIFT, *key, "end_shift"))).isoformat()
         start = (date.fromisoformat(end) - timedelta(days=stable_pick(QUESTION_WINDOW_DAYS, *key, "window"))).isoformat()
+        if hardness(self.args) == "hard" and any(row["date"] in (start, end) for row in self.by_ticker[ticker]):
+            raise CandidateRejected("window_on_report_day")
         if self.splits is not None and any(start < day <= end for day in self.splits.get(ticker, [])):
             raise CandidateRejected("split_in_window")
         firms = sorted({row["firm"] for row in self.by_ticker[ticker] if start <= row["date"] <= end})
@@ -569,8 +597,11 @@ class Benchmark:
         return [f"ticker:{params['ticker']}"] + [f"firm:{firm}" for firm in params["firms"]]
 
     def ladder(self, level: int, params: dict, slots: list[dict]) -> Ladder:
+        hard = hardness(self.args) == "hard"
         return build_ladder(self.checked_pool(level, params, slots), [ordinal(slot["date"]) for slot in slots],
-                            lambda record: ordinal(record["date"]), self.args.radii, len(slots), self.args.max_context_size)
+                            lambda record: ordinal(record["date"]), self.args.radii, len(slots), self.args.max_context_size,
+                            hard_types=HARD_TYPES if hard else None,
+                            required_types=REQUIRED_TRAPS.get(level) if hard else None)
 
     def context_problem(self, level: int, params: dict, contract: dict, gold_ids: list[str], rows: list[dict],
                         chosen: list[dict]) -> str | None:
@@ -597,7 +628,8 @@ class Benchmark:
         if problem:
             return None, problem
         diagnostics = {
-            "variant": ladder.variant(size), "facets": self.facets(level, params),
+            "variant": ladder.variant(size), "facets": self.facets(level, params), "hardness": hardness(self.args),
+            "traps": sorted({entry["type"] for entry in chosen if entry["flips"] and entry["type"] in HARD_TYPES}),
             "distractor_types": {entry["record"]["evidence_id"]: entry["type"] for entry in chosen},
             "paired_gold": {entry["record"]["evidence_id"]: gold_ids[entry["slot"]] for entry in chosen},
             "flipping_ids": sorted(entry["record"]["evidence_id"] for entry in chosen if entry["flips"]),
@@ -648,6 +680,8 @@ class Benchmark:
             raise CandidateRejected("firm_alias_conflict")
         history = self.source_history(params)
         slots = resolve_slots(history, level, params)
+        if level > 1 and not margin_ok(scores(level, slots), self.args):
+            raise CandidateRejected("margin_too_wide")
         contract = golden_conditions(level, params)
         require(evaluate_golden_conditions(history, contract) == {slot["evidence_id"] for slot in slots},
                 "Source gold resolvers disagree")
@@ -704,7 +738,7 @@ class Benchmark:
                                       copy.deepcopy([params, contract, answer])), contract)
         params_, slots, history, ladder, frozen = cache[1]
         size = row["context_size"]
-        require(ladder.gold_count < size <= ladder.max_size or size in ladder.anchors, "Context size not on the ladder")
+        require(ladder.min_size <= size <= ladder.max_size or size in ladder.anchors, "Context size not on the ladder")
         rebuilt, _ = self.variant(level, params_, slots, row["base_id"], cache[2], history, ladder, size, frozen)
         require(rebuilt is not None and rebuilt == row, "Example differs from its rule-defined rebuild")
         records = row["evidence_list"]
@@ -730,6 +764,9 @@ POLICIES = {
                    "(names equal after removing case and punctuation) and share classes (same CIK) are excluded; the "
                    "context must resolve to the same gold; at least one distractor per context changes the answer "
                    "when swapped in for its paired gold. Types are recorded in diagnostics.distractor_types.",
+    "hardness": "Hard: L2 cutoffs and L3 window edges fall on no report day; L2 contexts hold the firm's first report "
+                "after the cutoff and L3 contexts a report just outside the window; every context holds an "
+                "answer-flipping date-type distractor; hard distractors rank first within each radius ring.",
     "neighborhood": "Anchor: gold + every rule-defined distractor dated within radius days of a gold report, for each "
                     "radius. Fill: a prefix of the same distance-ranked ladder (see config.fills.ladder_policy).",
     "fills": "Fills target strata below --target-per-size; per-family budget, size spacing and per-stratum facet caps "
@@ -768,6 +805,23 @@ def synthetic_raw(count: int = 4000) -> list[dict]:
                      "ticker": ticker, "cik": f"{int(ticker[1:]):010d}", "Firm": rng.choice(firms),
                      "currentPriceTarget": prior + rng.choice([-20, -10, -5, 0, 5, 10, 25]), "priorPriceTarget": prior})
     return rows
+
+
+def check_hard_rules(examples: list[dict], evidence: list[dict]) -> None:
+    report_days = defaultdict(set)
+    for row in evidence:
+        report_days[row["ticker"]].add(row["date"])
+    for example in examples:
+        diagnostics, params = example["diagnostics"], example["parameters"]
+        require(diagnostics["hardness"] == "hard" and diagnostics["traps"], "Hard context without a flipping hard trap")
+        types = set(diagnostics["distractor_types"].values())
+        require(REQUIRED_TRAPS.get(example["difficulty"], frozenset()) <= types, "Hard context without its required trap")
+        if example["difficulty"] == 2:
+            require(not any(row["date"] == params["cutoff"] and row["firm"] == params["firm"]
+                            for row in example["evidence_list"]), "Hard cutoff falls on a report day")
+        if example["difficulty"] == 3:
+            require(not {params["window_start"], params["window_end"]} & report_days[params["ticker"]],
+                    "Hard window edge falls on a report day")
 
 
 def run_self_tests() -> None:
@@ -825,8 +879,8 @@ def run_self_tests() -> None:
     else:
         raise PipelineError("Alias of the gold firm was not rejected")
     # End-to-end mini generation, twice (determinism), with and without post-cutoff distractors.
-    for include_post in (False, True):
-        run_args = argparse.Namespace(**dict(vars(args), include_post_cutoff=include_post))
+    for mode, include_post in (("standard", False), ("standard", True), ("hard", True)):
+        run_args = argparse.Namespace(**dict(vars(args), include_post_cutoff=include_post, hardness=mode, max_margin=0.0))
         engine = Benchmark(evidence, audit, ciks, {"T1": ["2020-06-15"]}, run_args)
         runs = []
         for _ in range(2):
@@ -855,6 +909,8 @@ def run_self_tests() -> None:
                     "Split window accepted")
         type_mix = Counter(kind for example in examples for kind in example["diagnostics"]["distractor_types"].values())
         check_fill_rules(examples, run_args)
+        if mode == "hard":
+            check_hard_rules(examples, evidence)
         require({"date", "series", "entity"} <= set(type_mix), f"Distractor types not exercised: {dict(type_mix)}")
         if include_post:
             require(type_mix["post_cutoff"], "Post-cutoff distractors not exercised")
