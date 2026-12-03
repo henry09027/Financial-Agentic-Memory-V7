@@ -69,8 +69,6 @@ Distractors (all pair with the one gold report):
 - **Series:** every report by other firms on the same ticker, any date. Firms equal to the gold firm after removing case and punctuation are excluded.
 - **Entity:** every report by the same firm on up to 5 other tickers with a different CIK. Tickers are ranked by the firm's nearest report to the gold date, ties broken by hash.
 
-Mix (synthetic): date 8.7%, series 37.5%, entity 53.9%. All change the answer; mean context size 24.9.
-
 ### L2: latest report on two tickers (2 gold)
 
 ```text
@@ -88,8 +86,6 @@ Distractors (per ticker, paired with that ticker's gold report unless stated):
 - **Series:** every report by other firms on the ticker as of the cutoff.
 - **Entity:** every report by the firm as of the cutoff on up to 5 other tickers (different CIK, nearest report to the cutoff first). Pairs with whichever gold it flips.
 
-Mix (synthetic): date 9.5%, series 52.3%, entity 38.3%. 47.7% change the answer; mean context size 26.7.
-
 ### L3: two firms' change of view on one ticker (4 gold)
 
 ```text
@@ -106,8 +102,6 @@ Distractors (per firm, paired with its first or last gold report, whichever it f
 - **Date (boundary):** the firm's last report before `window_start` and first report after `window_end`.
 - **Series:** every report in the window by up to 6 third firms on the ticker (hash order).
 - **Entity:** the firm's first and last in-window report on up to 5 other tickers (different CIK, nearest report to `window_end` first) that have 2 distinct report dates in the window.
-
-Mix (synthetic): date inside 18.2%, date boundary 4.2%, series 45.0%, entity 32.5%. 47.3% change the answer; mean context size 32.0.
 
 ## EDGAR
 
@@ -134,8 +128,6 @@ Distractors (all pair with the one gold record):
 - **Series:** up to 20 other metric families for the same period in the same filing (hash order).
 - **Entity:** every version of the same metric family, unit and exact period from up to 15 other companies, nearest filing to the gold first.
 
-Mix (synthetic): entity 49.9%, series 39.5%, period 5.4%, version 5.3%. All change the answer; mean context size 12.3.
-
 ### L2: latest annual figure for two companies (2 gold)
 
 ```text
@@ -153,8 +145,6 @@ Distractors (per company, paired with its gold unless stated):
 - **Period:** the latest version as of the cutoff of the same concept for fiscal years `fy` − 1 and `fy` + 1, and of every quarterly or year-to-date period ending in `fy`.
 - **Series:** every version, as of the cutoff, of up to 20 other metric families with the identical fiscal-year period (hash order).
 - **Entity:** every version, as of the cutoff, of the same figure for up to 15 other companies, nearest filing to a gold first. Pairs with whichever gold it flips.
-
-Mix (synthetic): series 62.4%, entity 18.0%, period 16.8%, version 2.7%. 50.4% change the answer; mean context size 24.2.
 
 ### L3: two metrics' growth for one company (4 gold)
 
@@ -174,10 +164,3 @@ Distractors (per metric, paired with the start or end gold, whichever it flips):
 - **Post-cutoff (flag only):** the first version of each figure filed after the cutoff.
 - **Period:** the latest version of the same concept for `fy_start` − 1, `fy_end` + 1 and every year between, plus every quarterly or year-to-date period ending in `fy_start` or `fy_end`.
 - **Series:** every version, as of the cutoff, of up to 20 other metric families reported for both identical fiscal-year periods (hash order).
-
-Mix (synthetic): series 56.4%, period 36.9%, version 6.7%. 69.4% change the answer; mean context size 26.0.
-
-## Sources
-
-- [Financial-Agentic-Memory-V6 repository](https://github.com/henry09027/Financial-Agentic-Memory-V6)
-- [QUESTION\_DESIGN.md](https://github.com/henry09027/Financial-Agentic-Memory-V6/blob/main/QUESTION_DESIGN.md)
