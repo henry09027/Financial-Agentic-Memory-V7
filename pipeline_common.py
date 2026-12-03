@@ -48,6 +48,7 @@ from __future__ import annotations
 
 import argparse
 from contextlib import contextmanager
+from dataclasses import dataclass
 from datetime import date, datetime, timezone
 from decimal import Decimal, localcontext
 from fractions import Fraction
@@ -718,7 +719,12 @@ def retriever_payload(example: dict, schema: dict) -> dict:
 # Benchmark generator conventions
 # ---------------------------------------------------------------------------
 LEVELS = (1, 2, 3)
-DEFAULT_RADII = (0, 7, 14, 30, 60, 90, 180, 300, 365, 600, 730, 900)
+# Anchor radii. 380/750 sit just past the one/two-year filing cycle, so last year's report is inside them.
+DEFAULT_RADII = (0, 14, 180, 380, 750)
+# Fill contexts (rule-ordered trims of the distractor ladder) for strata still below target.
+DEFAULT_MAX_FILLS_PER_FAMILY = 2
+DEFAULT_FILL_SPACING = 3
+DEFAULT_MAX_PER_FACET = 4
 DEFAULT_ID_WIDTH = 12
 DEFAULT_MAX_CONTEXT_SIZE = 60
 # Balanced subset: per_size examples per difficulty x context size, for sizes min_size..max_size every size_step.
@@ -740,7 +746,7 @@ def add_generator_arguments(parser: argparse.ArgumentParser, *, input_default: P
     parser.add_argument("--radii", type=int, nargs="+", default=list(DEFAULT_RADII), help="Neighborhood radii in days")
     parser.add_argument("--max-context-size", type=int, default=DEFAULT_MAX_CONTEXT_SIZE,
                         help=f"Largest context kept, in evidence records (default: {DEFAULT_MAX_CONTEXT_SIZE}); larger "
-                             "neighborhoods are rejected, never trimmed")
+                             "anchor neighborhoods are rejected; fills may trim the ladder down to it")
     parser.add_argument("--max-candidates-per-level", type=int, default=max_candidates,
                         help=f"Safety cap on candidates tried per difficulty (default: {max_candidates})")
     parser.add_argument("--target-per-size", type=int, default=None,
@@ -750,6 +756,17 @@ def add_generator_arguments(parser: argparse.ArgumentParser, *, input_default: P
     parser.add_argument("--stall-attempts", type=int, default=20000,
                         help="Also stop a difficulty after this many consecutive candidates add nothing toward the "
                              "target in sizes still below it (default: 20000; 0 = never)")
+    group = parser.add_argument_group("fill contexts (rule-ordered trims for strata below --target-per-size)")
+    group.add_argument("--max-fills-per-family", type=int, default=DEFAULT_MAX_FILLS_PER_FAMILY,
+                       help="Fill contexts a base question may add beyond its anchor radii "
+                            f"(default: {DEFAULT_MAX_FILLS_PER_FAMILY}; 0 = anchors only, the old behaviour)")
+    group.add_argument("--fill-spacing", type=int, default=DEFAULT_FILL_SPACING,
+                       help="Minimum context-size gap between any two variants (anchor or fill) of one base question "
+                            f"that a fill may create (default: {DEFAULT_FILL_SPACING})")
+    group.add_argument("--max-per-facet", type=int, default=DEFAULT_MAX_PER_FACET,
+                       help="A fill is refused when its difficulty x size stratum already holds this many examples sharing "
+                            "one of its facets (company, metric, firm, ticker) "
+                            f"(default: {DEFAULT_MAX_PER_FACET}; 0 = no cap)")
     parser.add_argument("--id-width", type=int, default=DEFAULT_ID_WIDTH, help="Hex characters in evidence IDs (12-64)")
     parser.add_argument("--allow-partial", action="store_true", help="Accept a raw download whose status is partial")
     add_filter_arguments(parser)
@@ -833,6 +850,182 @@ def validate_generator_args(parser: argparse.ArgumentParser, args: argparse.Name
         parser.error("--target-per-size must be nonnegative (0 = never stop early)")
     if getattr(args, "stall_attempts", 0) < 0:
         parser.error("--stall-attempts must be nonnegative (0 = never)")
+    for name in ("max_fills_per_family", "fill_spacing", "max_per_facet"):
+        if getattr(args, name, 0) < 0:
+            parser.error(f"--{name.replace('_', '-')} must be nonnegative")
+
+
+# ---------------------------------------------------------------------------
+# Context ladder: anchor radii plus rule-ordered fill contexts
+# ---------------------------------------------------------------------------
+ACCEPTED_REASONS = frozenset({"accepted", "accepted_fill"})
+LADDER_POLICY = ("Every checked distractor within the largest radius of a gold date is ranked by (smallest day gap to "
+                 "a gold date, evidence_id), with the nearest answer-flipping distractor moved to rank 1. Context size k "
+                 "is the gold plus the first k - gold_count ranks, so contexts nest and every context keeps a flipping "
+                 "distractor. Anchor contexts are the sizes the --radii produce (all distractors within r days); every "
+                 "other size is a fill: a deterministic trim that drops the farthest distractors first.")
+FILL_POLICY = ("Fills are emitted only for difficulty x size strata still below --target-per-size when the base question "
+               "is generated, largest shortfall first (ties by SHA-256 of base_id and size); at most "
+               "--max-fills-per-family per base question; each fill is at least --fill-spacing sizes from every other "
+               "variant of its base question; a fill is refused when its stratum already holds --max-per-facet examples "
+               "sharing one of its facets (company, metric or metric pair, firm, ticker); a facet type with only n values may hold "
+               "ceil(2 x target / n) instead. Fills are flagged diagnostics.variant = fill "
+               "and rank after anchors in the balanced subsets.")
+
+
+def facet_cap(cap: int, target: int, facet: str, universe: dict | None) -> int:
+    """Per-stratum cap of one facet ("type:value"). A facet type with only n possible values (e.g. the 8 EDGAR L3
+    metric pairs) may hold up to twice its even share, ceil(2 * target / n), so a small vocabulary cannot cap a
+    stratum below its target. 0 = no cap."""
+    if not cap:
+        return 0
+    size = (universe or {}).get(facet.split(":", 1)[0])
+    return max(cap, math.ceil(2 * target / size)) if size else cap
+
+
+def fill_config(args: argparse.Namespace) -> dict:
+    return {"max_fills_per_family": getattr(args, "max_fills_per_family", 0),
+            "fill_spacing": getattr(args, "fill_spacing", 0), "max_per_facet": getattr(args, "max_per_facet", 0),
+            "ladder_policy": LADDER_POLICY, "fill_policy": FILL_POLICY}
+
+
+def example_facets(example: dict) -> list[str]:
+    diagnostics = example.get("diagnostics")
+    return list(diagnostics.get("facets", [])) if isinstance(diagnostics, dict) else []
+
+
+def example_variant(example: dict) -> str:
+    diagnostics = example.get("diagnostics")
+    return diagnostics.get("variant", "anchor") if isinstance(diagnostics, dict) else "anchor"
+
+
+def _row_variant(row: dict) -> str:
+    """Variant of a filter row; its diagnostics may be absent, a dict, or the raw JSON text of the column."""
+    diagnostics = row.get("diagnostics")
+    if isinstance(diagnostics, str):
+        try:
+            diagnostics = json.loads(diagnostics)
+        except ValueError:
+            return "anchor"
+    return diagnostics.get("variant", "anchor") if isinstance(diagnostics, dict) else "anchor"
+
+
+@dataclass(frozen=True)
+class Ladder:
+    """Ranked distractors (pool entries with their day gap) and the anchor sizes the radii produce."""
+    ranked: list           # [(entry, gap_days)], flipping distractor first
+    anchors: dict          # context size -> smallest radius producing it
+    neighborhoods: list    # per-radius outcomes for the audit log
+    gold_count: int
+    max_size: int          # largest fill size: min(gold + ranked, max_context_size)
+
+    def chosen(self, size: int) -> list[dict]:
+        return [entry for entry, _ in self.ranked[:size - self.gold_count]]
+
+    def radius(self, size: int) -> int:
+        """Anchor: its configured radius. Fill: the largest day gap actually inside the context."""
+        if size in self.anchors:
+            return self.anchors[size]
+        return max(gap for _, gap in self.ranked[:size - self.gold_count])
+
+    def variant(self, size: int) -> str:
+        return "anchor" if size in self.anchors else "fill"
+
+    def fill_sizes(self) -> list[int]:
+        return [size for size in range(self.gold_count + 1, self.max_size + 1) if size not in self.anchors]
+
+
+def build_ladder(pool: list[dict], gold_days: list[int], day_of: Callable[[dict], int], radii: list[int],
+                 gold_count: int, max_context_size: int) -> Ladder:
+    """pool: checked-pool entries ({"record", "type", "slot", "flips"}); day_of(record) -> ordinal day."""
+    widest = max(radii)
+    gapped = []
+    for entry in pool:
+        gap = min(abs(day_of(entry["record"]) - day) for day in gold_days)
+        if gap <= widest:
+            gapped.append((entry, gap))
+    gapped.sort(key=lambda item: (item[1], item[0]["record"]["evidence_id"]))
+    first_flip = next((index for index, (entry, _) in enumerate(gapped) if entry["flips"]), None)
+    if first_flip is not None:
+        gapped.insert(0, gapped.pop(first_flip))
+    anchors, neighborhoods, seen = {}, [], set()
+    flip_gap = gapped[0][1] if first_flip is not None else None
+    for radius in sorted(radii):
+        count = sum(1 for _, gap in gapped if gap <= radius)
+        size = count + gold_count
+        outcome = {"radius_days": radius, "context_size": size}
+        neighborhoods.append(outcome)
+        if size in seen:
+            outcome["reason"] = "duplicate_neighborhood"
+            continue
+        seen.add(size)
+        if size > max_context_size:
+            outcome["reason"] = "context_too_large"
+        elif not count:
+            outcome["reason"] = "no_distractor"
+        elif flip_gap is None or flip_gap > radius:
+            outcome["reason"] = "no_flipping_distractor"
+        else:
+            outcome["reason"] = "pending"
+            anchors[size] = radius
+    max_size = min(len(gapped) + gold_count, max_context_size) if first_flip is not None else gold_count
+    return Ladder(gapped, anchors, neighborhoods, gold_count, max_size)
+
+
+def plan_fills(*, level: int, base_id: str, ladder: Ladder, taken: list[int], facets: list[str], sink: "ExampleSink",
+               target: "StratumTarget", args: argparse.Namespace, build: Callable[[int], dict | None],
+               facet_universe: dict | None = None) -> list[dict]:
+    """Fill examples for this base question: under-target strata only, largest shortfall first, with the per-family
+    budget, size spacing and per-stratum facet caps. build(size) returns the verified example or None."""
+    budget, spacing, cap = (getattr(args, "max_fills_per_family", 0), getattr(args, "fill_spacing", 0),
+                            getattr(args, "max_per_facet", 0))
+    if not budget or not target.target:
+        return []
+    wanted, chosen, occupied = set(target.sizes), [], list(taken)
+    options = []
+    for size in ladder.fill_sizes():
+        have = sink.counts.get((level, size), 0)
+        if size in wanted and have < target.target:
+            options.append((have - target.target, stable_hash([base_id, "fill", size]), size))
+    for _, _, size in sorted(options):
+        if len(chosen) >= budget:
+            break
+        if any(abs(size - other) < spacing for other in occupied):
+            continue
+        if cap and any(sink.facet_counts.get((level, size, facet), 0) >= facet_cap(cap, target.target, facet, facet_universe)
+                       for facet in facets):
+            continue
+        example = build(size)
+        if example is None:
+            continue
+        chosen.append(example)
+        occupied.append(size)
+    return sorted(chosen, key=lambda example: example["context_size"])
+
+
+
+def check_fill_rules(examples: list[dict], args: argparse.Namespace, facet_universe: dict | None = None) -> None:
+    """Fill rules: some fills exist, spacing holds within each family, facet caps hold per stratum."""
+    fills = [example for example in examples if example["diagnostics"]["variant"] == "fill"]
+    require(fills, "Self-test produced no fill contexts")
+    by_base: dict[str, list[dict]] = {}
+    for example in examples:
+        by_base.setdefault(example["base_id"], []).append(example)
+    for members in by_base.values():
+        sizes = sorted(member["context_size"] for member in members)
+        fill_sizes = [member["context_size"] for member in members if member["diagnostics"]["variant"] == "fill"]
+        require(len(fill_sizes) <= args.max_fills_per_family, "Fill budget exceeded")
+        for size in fill_sizes:
+            require(all(abs(size - other) >= args.fill_spacing for other in sizes if other != size), "Fill spacing violated")
+    # A fill is admitted only while every facet of its stratum is below the cap (anchors and fills counted), so the
+    # fills sharing one facet in one stratum can never exceed it.
+    fill_facets: dict = {}
+    for example in fills:
+        for facet in example["diagnostics"]["facets"]:
+            key = (example["difficulty"], example["context_size"], facet)
+            fill_facets[key] = fill_facets.get(key, 0) + 1
+    require(all(not args.max_per_facet or count <= facet_cap(args.max_per_facet, args.target_per_size, key[2], facet_universe)
+                for key, count in fill_facets.items()), "Facet cap exceeded by fills")
 
 
 class StratumTarget:
@@ -898,6 +1091,7 @@ class StratumTarget:
 def generator_config(args: argparse.Namespace, **extra: Any) -> dict:
     return {"radii": list(args.radii), "max_context_size": args.max_context_size,
             "max_candidates_per_level": args.max_candidates_per_level,
+            "fills": fill_config(args),
             "target_per_size": getattr(args, "target_per_size", None),
             "stall_attempts": getattr(args, "stall_attempts", None), "id_width": args.id_width,
             "filter": dict(filter_options(args), per_size=filter_per_sizes(args)), "ordering": ORDERING_POLICY, **extra}
@@ -990,7 +1184,8 @@ def verify_common_example(example: dict, schema: dict, max_context_size: int | N
 
 
 class FamilyChecker:
-    """Context variants of one base question must share question, cutoff and gold; contexts nest by radius."""
+    """Context variants of one base question must share question, cutoff and gold; contexts nest by size (anchors
+    by radius, fills as prefixes of the same distractor ladder, so a smaller context is always a subset)."""
 
     def __init__(self):
         self.families: dict[str, list] = {}
@@ -1006,8 +1201,8 @@ class FamilyChecker:
             require(len({member[1] for member in members}) == len(members), "Repeated context size within a family")
             require(len({member[2:5] for member in members}) == 1, "Inconsistent question/cutoff/gold within a family")
             previous: frozenset = frozenset()
-            for member in sorted(members):
-                require(previous <= member[5], "Family contexts do not nest by radius")
+            for member in sorted(members, key=lambda member: member[1]):
+                require(previous <= member[5], "Family contexts do not nest by size")
                 previous = member[5]
         return len(self.families)
 
@@ -1025,6 +1220,8 @@ class ExampleSink:
         self.schema, self.verify, self.emit, self.observe = schema, verify, emit, observe
         self.max_context_size = max_context_size
         self.counts: dict[tuple[int, int], int] = {}
+        self.facet_counts: dict[tuple[int, int, str], int] = {}  # (difficulty, size, facet) -> examples
+        self.variants: dict[str, int] = {}
         self.templates: dict[str, int] = {}
         self.bases: set[str] = set()
         self.total = 0
@@ -1047,6 +1244,10 @@ class ExampleSink:
             self.emit(example)
             key = (example["difficulty"], example["context_size"])
             self.counts[key] = self.counts.get(key, 0) + 1
+            for facet in example_facets(example):
+                self.facet_counts[key + (facet,)] = self.facet_counts.get(key + (facet,), 0) + 1
+            kind = example_variant(example)
+            self.variants[kind] = self.variants.get(kind, 0) + 1
             self.templates[example["template_id"]] = self.templates.get(example["template_id"], 0) + 1
             self.total += 1
             if self.observe is not None:
@@ -1374,7 +1575,7 @@ class AuditLog:
     def outcome(self, level: int, template_id: str, attempt: int, neighborhoods: list[dict], **details: Any) -> None:
         """Record a gold-resolving candidate. Detailed only when informative: something was accepted, or a
         neighborhood failed for a substantive reason (not merely a duplicate or an oversized context)."""
-        accepted = any(entry["reason"] == "accepted" for entry in neighborhoods)
+        accepted = any(entry["reason"] in ACCEPTED_REASONS for entry in neighborhoods)
         reason = "accepted" if accepted else "no_valid_neighborhood"
         if accepted or any(entry["reason"] not in self.ROUTINE_NEIGHBORHOOD_REASONS for entry in neighborhoods):
             self.add(level, template_id, attempt, reason, neighborhoods=neighborhoods, **details)
@@ -1435,8 +1636,8 @@ def _commit(staged: list[tuple[Path, Path]]) -> None:
 # Balanced subset: a fixed number of examples per difficulty x context size
 # ---------------------------------------------------------------------------
 FILTER_POLICY = ("Keep the full benchmark; separately keep up to per_size examples for every difficulty and every "
-                 "context size from min_size to max_size in steps of size_step. Within a stratum, examples are ranked by "
-                 "SHA-256 of their base_id, so the same base questions tend to win at every size (matched context "
+                 "context size from min_size to max_size in steps of size_step. Within a stratum, anchor contexts rank before fill "
+                 "contexts (diagnostics.variant), then by SHA-256 of their base_id, so the same base questions tend to win at every size (matched context "
                  "variants survive filtering) and a smaller per_size always gives a subset of a larger one. Strata with "
                  "fewer examples keep all of them and are listed as shortfalls.")
 
@@ -1460,7 +1661,8 @@ def select_balanced(rows: Iterable[dict], options: dict) -> tuple[set[str], list
             continue
         available[key] = available.get(key, 0) + 1
         pool = pools.setdefault(key, [])
-        pool.append((stable_hash([ORDER_SALT, "filter", row["base_id"]]), row["example_id"]))
+        fill = int(_row_variant(row) == "fill")
+        pool.append((fill, stable_hash([ORDER_SALT, "filter", row["base_id"]]), row["example_id"]))
         if len(pool) >= 2 * keep + 64:
             pool.sort()
             del pool[keep:]
@@ -1468,9 +1670,9 @@ def select_balanced(rows: Iterable[dict], options: dict) -> tuple[set[str], list
     for level in LEVELS:
         for size in sizes:
             chosen = sorted(pools.get((level, size), []))[:keep]
-            selected.update(example_id for _, example_id in chosen)
+            selected.update(entry[-1] for entry in chosen)
             report.append({"difficulty": level, "context_size": size, "available": available.get((level, size), 0),
-                           "selected": len(chosen), "requested": keep})
+                           "selected": len(chosen), "requested": keep, "fills": sum(entry[0] for entry in chosen)})
     return selected, report
 
 
@@ -1493,6 +1695,12 @@ def self_test_filter(logger: logging.Logger) -> None:
     bases = {size: {example_id.rsplit("_", 1)[0] for example_id in selected if example_id.startswith("b1")
                     and example_id.endswith(f"_{size}")} for size in (5, 50)}
     require(bases[5] == bases[50], "Matched base questions should be kept across sizes")
+    mixed = [dict(row, diagnostics={"variant": "fill"}) for row in rows if row["context_size"] == 5 and row["difficulty"] == 1]
+    mixed += [dict(row, example_id=row["example_id"] + "a", base_id=row["base_id"] + "a") for row in mixed[:10]]
+    for row in mixed[-10:]:
+        row["diagnostics"] = {"variant": "anchor"}
+    picked, _ = select_balanced(mixed, dict(options, per_size=10))
+    require(picked == {row["example_id"] for row in mixed[-10:]}, "Anchor contexts must outrank fills")
     stepped, report = select_balanced(rows, dict(options, size_step=5))
     require([entry["context_size"] for entry in report[:10]] == [5, 10, 15, 20, 25, 30, 35, 40, 45, 50], "Filter step ignored")
     logger.info("Filter self-test passed")
@@ -1526,7 +1734,8 @@ def filter_benchmark(*, source: Path, output: Path, options: dict, script: str |
     require(cap is None or options["max_size"] <= cap,
             f"Filter max_size {options['max_size']} exceeds the benchmark's max_context_size {cap}")
     selected, report = select_balanced(
-        _iter_parquet_columns(source, BENCHMARK_CODEC, ["difficulty", "context_size", "example_id", "base_id"]), options)
+        _iter_parquet_columns(source, BENCHMARK_CODEC, ["difficulty", "context_size", "example_id", "base_id",
+                                                     "diagnostics"]), options)
     domain = source_metadata["domain"]
     counts: dict[tuple[int, int], int] = {}
     templates: dict[str, int] = {}

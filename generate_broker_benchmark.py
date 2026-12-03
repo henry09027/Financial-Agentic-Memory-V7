@@ -32,8 +32,15 @@ contains at least one distractor that changes private_answer when swapped in for
   L3  date_inside: each firm's other reports inside the window | date_boundary: its last report before the window
       and first after it | series: every report of third firms in the window (--series-distractors firms) |
       entity: the same firm's first and last report on other tickers in the window (--entity-distractors tickers)
-Contexts: gold + every pool distractor dated within r days of a gold date, for each --radii value (nested
-by radius; larger than --max-context-size are rejected, never trimmed).
+Contexts (one distractor ladder per base question): the checked distractors dated within max(--radii) days of a
+gold report are ranked by (day gap to the nearest gold date, evidence_id), with the nearest answer-flipping
+distractor moved to rank 1; context size k = gold + the first k - gold_count ranks, so contexts nest.
+  anchor  the sizes the --radii produce (gold + every distractor within r days; default radii 0 14 180 380 750);
+          larger than --max-context-size are rejected
+  fill    any other size: a rule-ordered trim (farthest distractors dropped first), emitted only for strata still
+          below --target-per-size, largest shortfall first, <= --max-fills-per-family per base question, >=
+          --fill-spacing sizes from its other variants, and refused once --max-per-facet examples of its stratum share
+          one of its facets (firm / ticker). Flagged diagnostics.variant = "fill".
 
 Proposals use no random numbers: proposal n of a level derives its anchor, cutoff, firms, tickers and window
 from SHA-256 of (level, n); --max-candidates-per-level proposals are tried per level.
@@ -55,17 +62,17 @@ import tempfile
 from typing import Any
 
 from pipeline_common import (BENCHMARK_CODEC, BROKER_EVIDENCE_SCHEMA as SCHEMA, DEFAULT_PATHS, GOLD_CONTRACT_VERSION,
-                             LEVELS, AuditLog, CandidateRejected, DeterministicStream, ExampleSink, FamilyChecker,
+                             LEVELS, AuditLog, CandidateRejected, DeterministicStream, ExampleSink, FamilyChecker, Ladder,
                              ParquetSpoolWriter, PipelineError, add_generator_arguments, audit_path_for, base_identifier,
                              benchmark_metadata, check_output, check_parquet_support, compose_question, decimal_text,
-                             exclusive_lock, filter_all, StratumTarget, filtered_paths, generator_config, get_logger, make_example,
+                             build_ladder, check_fill_rules, exclusive_lock, filter_all, plan_fills, StratumTarget, filtered_paths, generator_config, get_logger, make_example,
                              metadata_path_for, open_raw_input, publish_benchmark, quiet, reference, require, run_main,
                              self_test_filter, setup_logging, short_id, stable_hash, stable_index, stable_order,
                              stable_pick, stable_sample, validate_generator_args, verify_common_example)
 
 LOG = get_logger("generate_broker_benchmark")
 DOMAIN = "broker"
-GENERATOR_VERSION = "broker-generator-v4-3level"
+GENERATOR_VERSION = "broker-generator-v5-ladder"
 QUESTION_WINDOW_DAYS = (30, 90, 180, 365)
 DEFAULT_ENTITY_DISTRACTORS = 5
 DEFAULT_SERIES_DISTRACTORS = 6
@@ -553,9 +560,17 @@ class Benchmark:
         return pool
 
     @staticmethod
-    def context(pool: list[dict], slots: list[dict], radius: int) -> list[dict]:
-        days = [ordinal(slot["date"]) for slot in slots]
-        return [entry for entry in pool if any(abs(ordinal(entry["record"]["date"]) - day) <= radius for day in days)]
+    def facets(level: int, params: dict) -> list[str]:
+        """Diversity keys capped per difficulty x size stratum when fills are chosen."""
+        if level == 1:
+            return [f"firm:{params['firm']}", f"ticker:{params['ticker']}"]
+        if level == 2:
+            return [f"firm:{params['firm']}"] + [f"ticker:{ticker}" for ticker in params["tickers"]]
+        return [f"ticker:{params['ticker']}"] + [f"firm:{firm}" for firm in params["firms"]]
+
+    def ladder(self, level: int, params: dict, slots: list[dict]) -> Ladder:
+        return build_ladder(self.checked_pool(level, params, slots), [ordinal(slot["date"]) for slot in slots],
+                            lambda record: ordinal(record["date"]), self.args.radii, len(slots), self.args.max_context_size)
 
     def context_problem(self, level: int, params: dict, contract: dict, gold_ids: list[str], rows: list[dict],
                         chosen: list[dict]) -> str | None:
@@ -572,52 +587,57 @@ class Benchmark:
             return str(error)
         return None
 
-    def build_examples(self, level: int, params: dict, slots: list[dict], base_id: str, contract: dict, answer: dict,
-                       history: list[dict], radius_filter=None) -> tuple[list[dict], list[dict]]:
+    def variant(self, level: int, params: dict, slots: list[dict], base_id: str, contract: dict, history: list[dict],
+                ladder: Ladder, size: int, frozen: list) -> tuple[dict | None, str]:
+        """The context of `size` on the ladder (anchor or fill), or None and the rejection reason."""
         gold_ids = [slot["evidence_id"] for slot in slots]
-        pool = self.checked_pool(level, params, slots)
-        cutoff = params["cutoff"] or self.data_end
-        entity_ciks = sorted({self.ciks[slot["ticker"]] for slot in slots})
-        neighborhoods, sizes, family = [], set(), []
+        chosen = ladder.chosen(size)
+        rows = slots + [entry["record"] for entry in chosen]
+        problem = self.context_problem(level, params, contract, gold_ids, rows, chosen)
+        if problem:
+            return None, problem
+        diagnostics = {
+            "variant": ladder.variant(size), "facets": self.facets(level, params),
+            "distractor_types": {entry["record"]["evidence_id"]: entry["type"] for entry in chosen},
+            "paired_gold": {entry["record"]["evidence_id"]: gold_ids[entry["slot"]] for entry in chosen},
+            "flipping_ids": sorted(entry["record"]["evidence_id"] for entry in chosen if entry["flips"]),
+            "post_cutoff_ids": sorted(entry["record"]["evidence_id"] for entry in chosen if entry["type"] == "post_cutoff"),
+            "type_counts": dict(sorted(Counter(entry["type"] for entry in chosen).items())),
+            "gold_slots": gold_ids, "source_history_count": len(history)}
+        return make_example(
+            example_id=f"{base_id}_{size}", base_id=base_id, domain=DOMAIN, difficulty=level,
+            template_id=TEMPLATE_BY_LEVEL[level], entity_ciks=sorted({self.ciks[slot["ticker"]] for slot in slots}),
+            question=question_text(level, params), cutoff=params["cutoff"] or self.data_end, context_size=size,
+            gold_count=len(slots), gold_fraction=len(slots) / size, adjacency_radius_days=ladder.radius(size),
+            evidence_list=stable_order([dict(row) for row in rows], lambda row: [base_id, size, row["evidence_id"]]),
+            golden_evidence_ids=sorted(gold_ids),
+            distractor_ids=sorted(entry["record"]["evidence_id"] for entry in chosen),
+            parameters=frozen[0], golden_conditions=frozen[1], private_answer=frozen[2],
+            snapshot_hash=self.snapshot, diagnostics=diagnostics), "accepted"
+
+    def build_examples(self, level: int, params: dict, slots: list[dict], base_id: str, contract: dict, answer: dict,
+                       history: list[dict], sink: ExampleSink | None = None,
+                       target: StratumTarget | None = None) -> tuple[list[dict], list[dict]]:
+        """Anchors (one per distinct radius size), then, with a sink and target, the planned fills."""
+        ladder = self.ladder(level, params, slots)
         frozen = copy.deepcopy([params, contract, answer])  # one copy per family, shared by its variants
-        for radius in self.args.radii:
-            if radius_filter is not None and radius != radius_filter:
-                continue
-            chosen = self.context(pool, slots, radius)
-            size = len(chosen) + len(slots)
-            outcome = {"radius_days": radius, "context_size": size}
-            neighborhoods.append(outcome)
-            if size in sizes:
-                outcome["reason"] = "duplicate_neighborhood"
-                continue
-            sizes.add(size)
-            if size > self.args.max_context_size:
-                outcome["reason"] = "context_too_large"
-                continue
-            rows = slots + [entry["record"] for entry in chosen]
-            problem = self.context_problem(level, params, contract, gold_ids, rows, chosen)
-            if problem:
-                outcome["reason"] = problem
-                continue
-            outcome["reason"] = "accepted"
-            post = sorted(entry["record"]["evidence_id"] for entry in chosen if entry["type"] == "post_cutoff")
-            diagnostics = {
-                "distractor_types": {entry["record"]["evidence_id"]: entry["type"] for entry in chosen},
-                "paired_gold": {entry["record"]["evidence_id"]: gold_ids[entry["slot"]] for entry in chosen},
-                "flipping_ids": sorted(entry["record"]["evidence_id"] for entry in chosen if entry["flips"]),
-                "post_cutoff_ids": post,
-                "type_counts": dict(sorted(Counter(entry["type"] for entry in chosen).items())),
-                "gold_slots": gold_ids, "source_history_count": len(history)}
-            family.append(make_example(
-                example_id=f"{base_id}_{size}", base_id=base_id, domain=DOMAIN, difficulty=level,
-                template_id=TEMPLATE_BY_LEVEL[level], entity_ciks=entity_ciks, question=question_text(level, params),
-                cutoff=cutoff, context_size=size, gold_count=len(slots), gold_fraction=len(slots) / size,
-                adjacency_radius_days=radius,
-                evidence_list=stable_order([dict(row) for row in rows], lambda row: [base_id, radius, row["evidence_id"]]),
-                golden_evidence_ids=sorted(gold_ids),
-                distractor_ids=sorted(entry["record"]["evidence_id"] for entry in chosen),
-                parameters=frozen[0], golden_conditions=frozen[1], private_answer=frozen[2],
-                snapshot_hash=self.snapshot, diagnostics=diagnostics))
+        family, neighborhoods = [], [dict(entry) for entry in ladder.neighborhoods]
+        for outcome in neighborhoods:
+            if outcome["reason"] == "pending":
+                example, outcome["reason"] = self.variant(level, params, slots, base_id, contract, history, ladder,
+                                                          outcome["context_size"], frozen)
+                if example is not None:
+                    family.append(example)
+        if sink is not None and target is not None:
+            def build(size):
+                return self.variant(level, params, slots, base_id, contract, history, ladder, size, frozen)[0]
+            fills = plan_fills(level=level, base_id=base_id, ladder=ladder,
+                               taken=[example["context_size"] for example in family], facets=self.facets(level, params),
+                               sink=sink, target=target, args=self.args, build=build)
+            for example in fills:
+                neighborhoods.append({"radius_days": example["adjacency_radius_days"],
+                                      "context_size": example["context_size"], "reason": "accepted_fill"})
+            family = sorted(family + fills, key=lambda example: example["context_size"])
         return family, neighborhoods
 
     def screen(self, level: int, params: dict) -> tuple[list[dict], list[dict], dict, dict]:
@@ -659,7 +679,8 @@ class Benchmark:
                     continue
                 seen_effective.add(effective)
                 base_id = base_identifier(DOMAIN, self.snapshot, template_id, [identity, gold])
-                family, neighborhoods = self.build_examples(level, params, slots, base_id, contract, answer, history)
+                family, neighborhoods = self.build_examples(level, params, slots, base_id, contract, answer, history,
+                                                            sink=sink, target=target)
                 if not family:
                     audit_log.outcome(level, template_id, attempt, neighborhoods, base_id=base_id)
                     continue
@@ -670,17 +691,21 @@ class Benchmark:
             LOG.info("L%d final: %d examples", level, sink.level_total(level))
 
     def verify_example(self, row: dict) -> None:
-        """Rebuilds the base question's whole family once (cached by base_id) and requires each variant to equal its
-        rebuilt counterpart field for field; both gold implementations are re-run on every context."""
+        """Rebuilds the base question's ladder once (cached by base_id) and requires the variant of this context size
+        (anchor or fill, decided by the rules) to equal the example field for field; both gold implementations are
+        re-run on every context. Which fills were emitted depends on run order; what each fill contains does not."""
         verify_common_example(row, SCHEMA)
         level, params = row["difficulty"], row["parameters"]
         require(row["template_id"] == TEMPLATE_BY_LEVEL[level], "Template mismatch")
         cache = getattr(self, "_verified", None)
         if cache is None or cache[0] != row["base_id"]:
             history, slots, contract, answer = self.screen(level, params)
-            family, _ = self.build_examples(level, params, slots, row["base_id"], contract, answer, history)
-            cache = self._verified = (row["base_id"], {item["adjacency_radius_days"]: item for item in family}, contract)
-        rebuilt = cache[1].get(row["adjacency_radius_days"])
+            cache = self._verified = (row["base_id"], (params, slots, history, self.ladder(level, params, slots),
+                                      copy.deepcopy([params, contract, answer])), contract)
+        params_, slots, history, ladder, frozen = cache[1]
+        size = row["context_size"]
+        require(ladder.gold_count < size <= ladder.max_size or size in ladder.anchors, "Context size not on the ladder")
+        rebuilt, _ = self.variant(level, params_, slots, row["base_id"], cache[2], history, ladder, size, frozen)
         require(rebuilt is not None and rebuilt == row, "Example differs from its rule-defined rebuild")
         records = row["evidence_list"]
         require([item["evidence_id"] for item in resolve_slots(records, level, params)] == row["diagnostics"]["gold_slots"]
@@ -705,16 +730,22 @@ POLICIES = {
                    "(names equal after removing case and punctuation) and share classes (same CIK) are excluded; the "
                    "context must resolve to the same gold; at least one distractor per context changes the answer "
                    "when swapped in for its paired gold. Types are recorded in diagnostics.distractor_types.",
-    "neighborhood": "Gold + every rule-defined distractor dated within radius days of a gold report, for each radius.",
+    "neighborhood": "Anchor: gold + every rule-defined distractor dated within radius days of a gold report, for each "
+                    "radius. Fill: a prefix of the same distance-ranked ladder (see config.fills.ladder_policy).",
+    "fills": "Fills target strata below --target-per-size; per-family budget, size spacing and per-stratum facet caps "
+             "keep them diverse (see config.fills.fill_policy); balanced subsets rank anchors first.",
     "deduplication": "Duplicate effective questions (same template, parameters except cutoff, and gold) are rejected.",
-    "context_size": "Contexts larger than max_context_size are rejected (context_too_large), never trimmed.",
+    "context_size": "Anchors larger than max_context_size are rejected (context_too_large); a fill may trim the ladder "
+                    "to any size up to max_context_size.",
     "revision_measure": "Revisions and changes are percentages of the earlier target, so they compare across stocks.",
     "splits": "L3 windows that contain a stock split of the ticker are rejected when broker_splits.json is present.",
 }
 LIMITATIONS = [
     "Report dates are not verified availability dates; targets are not split-adjusted (L3 windows spanning a split are rejected).",
     "Firm aliases are detected only when names match after removing case and punctuation; questions on aliased firms are rejected.",
-    "Context sizes follow the data, so their distribution is uneven; context variants of one base question are not independent.",
+    "Anchor sizes follow the data; fills even out the size distribution but are trims of an anchor's ladder, so "
+    "context variants of one base question are not independent.",
+    "Which fills are emitted depends on generation order (live stratum counts); each fill's content does not.",
     "Gold-centered contexts may reveal proximity cues; method neutrality is not guaranteed.",
 ]
 
@@ -779,9 +810,11 @@ def run_self_tests() -> None:
     require(utc_day("2020-01-01T23:30:00-05:00") == "2020-01-02", "UTC date conversion failed")
     # Alias handling: an alias of the gold firm on the ticker rejects the question.
     evidence, audit, ciks = prepare_evidence(synthetic_raw(), 12)
-    args = argparse.Namespace(radii=[0, 7, 14, 30, 60, 90, 180, 300, 365, 600, 730, 900], max_candidates_per_level=60, max_context_size=60,
+    args = argparse.Namespace(radii=[0, 14, 180, 380, 750], max_candidates_per_level=60, max_context_size=60,
                               entity_distractors=DEFAULT_ENTITY_DISTRACTORS, series_distractors=DEFAULT_SERIES_DISTRACTORS,
-                              include_post_cutoff=False)
+                              include_post_cutoff=False, target_per_size=3, stall_attempts=0, filter_per_size=[3],
+                              filter_min_size=5, filter_max_size=50, filter_size_step=1, max_fills_per_family=2,
+                              fill_spacing=3, max_per_facet=2)
     aliased = list(evidence) + [dict(evidence[0], evidence_id="e_alias000000", firm=evidence[0]["firm"].upper() + ".")]
     engine = Benchmark(aliased, audit, ciks, {}, args)
     try:
@@ -821,6 +854,7 @@ def run_self_tests() -> None:
                     or not example["parameters"]["window_start"] < "2020-06-15" <= example["parameters"]["window_end"],
                     "Split window accepted")
         type_mix = Counter(kind for example in examples for kind in example["diagnostics"]["distractor_types"].values())
+        check_fill_rules(examples, run_args)
         require({"date", "series", "entity"} <= set(type_mix), f"Distractor types not exercised: {dict(type_mix)}")
         if include_post:
             require(type_mix["post_cutoff"], "Post-cutoff distractors not exercised")
