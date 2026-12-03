@@ -67,7 +67,7 @@ from pipeline_common import (BENCHMARK_CODEC, DEFAULT_PATHS, EDGAR_EVIDENCE_SCHE
                              ParquetSpoolWriter, PipelineError, add_generator_arguments, audit_path_for, base_identifier,
                              benchmark_metadata, check_output, check_parquet_support, compose_question, decimal_text,
                              build_ladder, check_fill_rules, exclusive_lock, filter_all, plan_fills, StratumTarget, filtered_paths, generator_config, get_logger, make_example,
-                             metadata_path_for, open_raw_input, publish_benchmark, quiet, reference, require, run_main,
+                             metadata_path_for, open_raw_input, publish_benchmark, quiet, reference, require, retriever_payload, run_main,
                              self_test_filter, setup_logging, short_id, stable_hash, stable_order, stable_pick,
                              validate_generator_args, verify_common_example)
 
@@ -165,11 +165,8 @@ class Dataset:
                     raise ValueError("Missing ticker")
                 canonical = {"cik": cik, "ticker": row["ticker"], "entity_name": row.get("entity_name") or row["ticker"],
                              "taxonomy": "us-gaap", "concept": concept, "item": item,
-                             "label": row.get("label") if isinstance(row.get("label"), str) and row.get("label") else None,
                              "unit": unit, "start": start.isoformat(), "end": end.isoformat(), "val": row.get("val"),
-                             "accn": accession, "form": row.get("form"), "filed": filed.isoformat(),
-                             "source_url": f"https://www.sec.gov/Archives/edgar/data/{int(cik)}/"
-                                           f"{accession.replace('-', '')}/{accession}-index.html"}
+                             "accn": accession, "form": row.get("form"), "filed": filed.isoformat()}
                 number(canonical)
                 if canonical["form"] not in FORMS:
                     raise ValueError("Unsupported form")
@@ -846,6 +843,12 @@ def self_test() -> None:
         require({"version", "period", "series", "entity"} <= set(type_mix), f"Distractor types not exercised: {dict(type_mix)}")
         require(include_post == bool(type_mix["post_cutoff"]), "Post-cutoff flag not respected")
         for example in examples:
+            # concept is hidden from retrieval methods, so item must identify the series inside every context.
+            concepts = defaultdict(set)
+            for row in example["evidence_list"]:
+                concepts[(row["cik"], row["item"], row["unit"], row["start"], row["end"])].add(row["concept"])
+            require(all(len(found) == 1 for found in concepts.values()), "A context needs concept to tell series apart")
+            require("concept" not in retriever_payload(example, SCHEMA)["evidence_list"][0], "concept visible to retrievers")
             require(example["gold_count"] == {1: 1, 2: 2, 3: 4}[example["difficulty"]], "Gold count changed")
             require(example["diagnostics"]["flipping_ids"], "Context without an answer-flipping distractor")
             for row in example["evidence_list"]:  # no other concept of a gold metric family in any context

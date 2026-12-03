@@ -16,7 +16,7 @@ It is the single definition of:
 * identities ................. 10-digit CIK, listed ticker (BRK.B), Yahoo symbol (BRK-B)
 * determinism ................ no random numbers; every arbitrary choice or order is a SHA-256 of its inputs
 * evidence schemas ........... EDGAR_EVIDENCE_SCHEMA, BROKER_EVIDENCE_SCHEMA
-* retriever contract ......... retriever_payload(): question + whitelisted evidence only
+* retriever contract ......... retriever_payload(): question + visible evidence fields only
 * generator/downloader rules . shared CLI flags, coverage, audit log, retry policy
 
 Envelope layout (metadata always precedes the payload, one payload item per line):
@@ -598,8 +598,11 @@ def load_universe(path: Path) -> tuple[list[dict], dict]:
 # ---------------------------------------------------------------------------
 # Evidence schemas and the retriever contract
 # ---------------------------------------------------------------------------
-def _field(name: str, kind: str, description: str, nullable: bool = False, positive: bool = False) -> dict:
-    return {"name": name, "type": kind, "nullable": nullable, "positive": positive, "description": description}
+def _field(name: str, kind: str, description: str, nullable: bool = False, positive: bool = False,
+           visible: bool = True) -> dict:
+    """visible=False: kept in stored evidence (generation, verification, audits) but never shown to retrieval methods."""
+    return {"name": name, "type": kind, "nullable": nullable, "positive": positive, "description": description,
+            "visible": visible}
 
 
 BROKER_EVIDENCE_SCHEMA = {
@@ -619,7 +622,7 @@ BROKER_EVIDENCE_SCHEMA = {
               "Targets are not split-adjusted."],
 }
 EDGAR_EVIDENCE_SCHEMA = {
-    "name": "edgar-evidence-v2", "domain": "edgar", "id_field": "evidence_id", "date_field": "filed",
+    "name": "edgar-evidence-v3", "domain": "edgar", "id_field": "evidence_id", "date_field": "filed",
     "history_key": ["cik", "taxonomy", "concept", "unit", "start", "end"],
     "fields": [
         _field("evidence_id", "string", "Stable evidence identifier."),
@@ -627,9 +630,9 @@ EDGAR_EVIDENCE_SCHEMA = {
         _field("ticker", "string", "Primary listed ticker symbol of the company."),
         _field("entity_name", "string", "Company name."),
         _field("taxonomy", "string", "XBRL taxonomy, always us-gaap."),
-        _field("concept", "string", "XBRL concept name, e.g. Revenues."),
+        _field("concept", "string", "XBRL concept name, e.g. Revenues. Stored only; retrieval methods see item.",
+               visible=False),
         _field("item", "string", "Metric family, e.g. revenue, net_income, diluted_eps, gross_profit or interest_expense; one family groups one or more XBRL concepts."),
-        _field("label", "string", "Human-readable XBRL concept label.", nullable=True),
         _field("unit", "string", "Unit of val: USD or USD/shares."),
         _field("start", "date", "First day of the measured period, YYYY-MM-DD."),
         _field("end", "date", "Last day of the measured period, YYYY-MM-DD."),
@@ -637,18 +640,24 @@ EDGAR_EVIDENCE_SCHEMA = {
         _field("accn", "string", "SEC accession number of the filing that reported the value."),
         _field("form", "string", "Filing form: 10-K, 10-K/A, 10-Q or 10-Q/A."),
         _field("filed", "date", "Filing date, YYYY-MM-DD."),
-        _field("source_url", "string", "SEC filing index URL."),
     ],
     "notes": ["One row is one value of one concept for one measured period, as reported in one filing.",
               "filed is when the value was reported; start and end define the measured period.",
               "The same period can be reported again by later filings, possibly with a revised value.",
-              "Values are as reported (not split-adjusted) and may be negative."],
+              "Values are as reported (not split-adjusted) and may be negative.",
+              "The SEC filing index is https://www.sec.gov/Archives/edgar/data/<int(cik)>/<accn without dashes>/<accn>-index.html."],
 }
 EVIDENCE_SCHEMAS = {"broker": BROKER_EVIDENCE_SCHEMA, "edgar": EDGAR_EVIDENCE_SCHEMA}
 
 
 def evidence_fields(schema: dict) -> list[str]:
+    """Every stored evidence field."""
     return [field["name"] for field in schema["fields"]]
+
+
+def visible_fields(schema: dict) -> list[str]:
+    """The evidence fields a retrieval method sees (schemas without the flag show every field)."""
+    return [field["name"] for field in schema["fields"] if field.get("visible", True)]
 
 
 def validate_evidence_schema(schema: Any) -> dict:
@@ -659,6 +668,8 @@ def validate_evidence_schema(schema: Any) -> dict:
     for field in schema["fields"]:
         require(field.get("type") in {"string", "date", "number", "integer"}, f"Unsupported evidence type {field.get('type')}")
         require(re.fullmatch(r"[A-Za-z_][A-Za-z0-9_]*", field["name"]), f"Unsafe evidence field name {field['name']!r}")
+        require(isinstance(field.get("visible", True), bool), f"Evidence field {field['name']!r}: visible must be boolean")
+    require(schema["id_field"] in visible_fields(schema), "The evidence id field must be visible")
     return schema
 
 
@@ -686,7 +697,7 @@ def validate_evidence_row(row: Any, schema: dict) -> None:
 
 
 RETRIEVER_CONTRACT = {
-    "visible": ["question", "evidence_list (evidence_schema fields only)"],
+    "visible": ["question", "evidence_list (evidence_schema fields with visible = true only)"],
     "hidden": ["golden_evidence_ids", "distractor_ids", "private_answer", "golden_conditions", "parameters",
                "diagnostics", "template_id", "difficulty", "adjacency_radius_days"],
     "cutoff": "When a question states an as-of date, evidence_list contains no evidence dated after it, except "
@@ -710,7 +721,7 @@ def compose_question(preamble: str, body: str) -> str:
 
 def retriever_payload(example: dict, schema: dict) -> dict:
     """The ONLY example content a retrieval method may see."""
-    fields = evidence_fields(schema)
+    fields = visible_fields(schema)
     return {"question": example["question"],
             "evidence_list": [{name: row[name] for name in fields} for row in example["evidence_list"]]}
 
