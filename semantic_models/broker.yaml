@@ -1,0 +1,21 @@
+format_version: portable-evidence-semantics-v1
+domain: broker
+physical_table: evidence
+dialect: sqlite
+description: One row = one broker report on one ticker, with its price target before and after the report.
+grain:
+  row: one report per firm, ticker and date
+  version_history_key: [ticker, firm]  # rows sharing this key are one firm's reports on one ticker
+  version_order: date
+columns:
+  evidence_id: {data_type: TEXT, nullable: false, description: Record ID; return these.}
+  date: {data_type: DATE, nullable: false, description: Report date (UTC).}
+  ticker: {data_type: TEXT, nullable: false, description: "Ticker, exact match, e.g. BRK.B."}
+  firm: {data_type: TEXT, nullable: false, description: Broker name, exact and case-sensitive match.}
+  currentPriceTarget: {data_type: REAL, nullable: false, description: USD target after the report; positive.}
+  priorPriceTarget: {data_type: REAL, nullable: false, description: USD target before the report; positive.}
+rules:
+  revision_pct: 100 * (currentPriceTarget - priorPriceTarget) / priorPriceTarget
+  as_of: "As of D = rows with date <= D; latest report = greatest date as of D."
+  window: "Between A and B = A <= date <= B; first / last report = least / greatest date in it."
+  split_adjustment: none

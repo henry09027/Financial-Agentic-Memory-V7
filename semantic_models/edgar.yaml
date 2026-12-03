@@ -1,0 +1,27 @@
+format_version: portable-evidence-semantics-v1
+domain: edgar
+physical_table: evidence
+dialect: sqlite
+description: One row = one value of one financial metric, for one company and one period, as reported in one SEC filing.
+grain:
+  row: one metric value per company, period and filing
+  version_history_key: [cik, item, unit, start, end]  # rows sharing this key are versions of one figure
+  version_order: filed
+columns:
+  evidence_id: {data_type: TEXT, nullable: false, description: Record ID; return these.}
+  cik: {data_type: TEXT, nullable: false, description: SEC company ID, 10 digits.}
+  ticker: {data_type: TEXT, nullable: false, description: Company ticker.}
+  entity_name: {data_type: TEXT, nullable: false, description: Company name.}
+  taxonomy: {data_type: TEXT, nullable: false, description: Always us-gaap.}
+  item: {data_type: TEXT, nullable: false, description: "Metric, e.g. revenue, net_income, operating_cash_flow."}
+  unit: {data_type: TEXT, nullable: false, description: USD or USD/shares.}
+  start: {data_type: DATE, nullable: false, description: First day of the measured period.}
+  end: {data_type: DATE, nullable: false, description: Last day of the measured period.}
+  val: {data_type: REAL, nullable: false, description: Reported value; may be negative.}
+  accn: {data_type: TEXT, nullable: false, description: Accession number of the reporting filing.}
+  form: {data_type: TEXT, nullable: false, description: 10-K, 10-K/A, 10-Q or 10-Q/A.}
+  filed: {data_type: DATE, nullable: false, description: Filing date; orders versions.}
+rules:
+  fiscal_year: "Fiscal year ending in YYYY = a period of 350-378 days (julianday(end) - julianday(start) + 1) whose end is in YYYY."
+  as_of: "As of D = rows with filed <= D."
+  latest_version: For one version_history_key, the row with the greatest filed as of the cutoff.
